@@ -41,7 +41,10 @@
     <main>
       <section id="morning">
         <h2>AI 早报｜2026 年 11 月 26 日</h2>
-        <p class="lede">覆盖北京时间 <strong>11 月 26 日全天</strong>。17 个固定源已全部分页采完，入选内容已对照官方页、官方帖或一手记录；视频未完整观看，赛博禅心没读到。</p>
+        <details class="coverage-note">
+          <summary>采集说明<span class="chevron" aria-hidden="true"></span></summary>
+          <p class="lede">覆盖北京时间 <strong>11 月 26 日全天</strong>。17 个固定源已全部分页采完，入选内容已对照官方页、官方帖或一手记录；视频未完整观看，赛博禅心没读到。</p>
+        </details>
         <div class="item-list">
           <details class="item has-num">
             <summary>
@@ -325,7 +328,7 @@
   </nav>
 
   <script>
-    const entries = document.querySelectorAll('main details');
+    const entries = document.querySelectorAll('main details.item');
 
     function setAll(open) {
       entries.forEach((entry) => { entry.open = open; });

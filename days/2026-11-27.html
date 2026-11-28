@@ -41,7 +41,10 @@
     <main>
       <section id="morning">
         <h2>AI 早报｜2026 年 11 月 27 日</h2>
-        <p class="lede">覆盖北京时间 11 月 27 日全日（UTC 11 月 26 日 16:00—27 日 16:00）；17 个固定订阅源已采完，入选内容已按官方页、官方帖或作者原帖核对。7 条视频类材料均未完整观看，本期不另发；赛博禅心没读到，不计作已扫空转。</p>
+        <details class="coverage-note">
+          <summary>采集说明<span class="chevron" aria-hidden="true"></span></summary>
+          <p class="lede">覆盖北京时间 11 月 27 日全日（UTC 11 月 26 日 16:00—27 日 16:00）；17 个固定订阅源已采完，入选内容已按官方页、官方帖或作者原帖核对。7 条视频类材料均未完整观看，本期不另发；赛博禅心没读到，不计作已扫空转。</p>
+        </details>
         <div class="item-list">
           <details class="item has-num">
             <summary>
@@ -216,7 +219,7 @@
   </nav>
 
   <script>
-    const entries = document.querySelectorAll('main details');
+    const entries = document.querySelectorAll('main details.item');
 
     function setAll(open) {
       entries.forEach((entry) => { entry.open = open; });
