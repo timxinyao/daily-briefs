@@ -1,15 +1,25 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="day-page">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>每日简报 · 2026年11月26日</title>
+  <meta name="theme-color" content="#F6F4F0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="每日资讯站">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>每日资讯站 · 2026年11月26日</title>
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
   <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/drawer.js" defer></script>
+  <script src="../assets/tabs.js" defer></script>
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <div class="brand">
+      <a class="brand" href="../index.html" aria-label="打开目录">
         <svg class="badge" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
           <circle cx="14" cy="14" r="14" fill="#FF6B35"/>
           <g fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="butt">
@@ -18,12 +28,11 @@
             <path d="M8 18h12"/>
           </g>
         </svg>
-        <span class="kicker">每日简报</span>
-      </div>
+        <span class="kicker">每日资讯站</span>
+      </a>
       <div class="top-actions">
         <button type="button" id="expand-all" hidden>全部展开</button>
         <button type="button" id="collapse-all" hidden>全部收起</button>
-        <a href="../index.html">目录</a>
       </div>
     </div>
   </header>
@@ -32,13 +41,6 @@
     <div class="masthead">
       <h1>2026年11月26日 · 上海时区</h1>
       <p class="counts">早报 9 条 · 深读 2 篇 · Grok Bot 5 条</p>
-      <nav class="jump" aria-label="页内跳转">
-        <a href="#morning">早报要点</a>
-        <span class="sep" aria-hidden="true">|</span>
-        <a href="#depth">深读</a>
-        <span class="sep" aria-hidden="true">|</span>
-        <a href="#grokbot">Grok Bot</a>
-      </nav>
     </div>
 
     <main>
@@ -321,6 +323,12 @@
     <footer class="site-footer">正文为当日交付原文，未改写。</footer>
   </div>
 
+  <nav class="tabbar" aria-label="板块">
+    <a href="#morning">早报</a>
+    <a href="#depth">深读</a>
+    <a href="#grokbot">Grok Bot</a>
+  </nav>
+
   <script>
     const entries = document.querySelectorAll('main details');
 
@@ -334,17 +342,6 @@
     collapse.addEventListener('click', () => setAll(false));
     expand.hidden = false;
     collapse.hidden = false;
-
-    document.querySelectorAll('.jump a').forEach((link) => {
-      link.addEventListener('click', (event) => {
-        const target = document.getElementById(link.hash.slice(1));
-        if (!target || event.defaultPrevented || event.metaKey || event.ctrlKey ||
-            event.shiftKey || event.altKey) return;
-        event.preventDefault();
-        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        target.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
-      });
-    });
   </script>
 </body>
 </html>

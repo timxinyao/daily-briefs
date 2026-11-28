@@ -3,13 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>每日简报 · 按日期归档</title>
+  <meta name="theme-color" content="#F6F4F0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="每日资讯站">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>每日资讯站</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
   <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/drawer.js" defer></script>
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <div class="brand">
+      <a class="brand" href="#archive" aria-label="打开目录">
         <svg class="badge" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
           <circle cx="14" cy="14" r="14" fill="#FF6B35"/>
           <g fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="butt">
@@ -18,18 +27,18 @@
             <path d="M8 18h12"/>
           </g>
         </svg>
-        <span class="kicker">每日简报</span>
-      </div>
+        <span class="kicker">每日资讯站</span>
+      </a>
     </div>
   </header>
 
   <div class="wrap">
     <main>
       <div class="masthead">
-        <h1>按日期归档</h1>
-        <p class="archive-intro">AI 早报与 Grok Bot 动态</p>
+        <h1>每日资讯站</h1>
+        <p class="archive-intro">AI 早报、深读与 Grok Bot 动态</p>
       </div>
-      <ul class="archive-list">
+      <ul class="archive-list" id="archive">
         <li>
           <a class="archive-row" href="days/2026-11-26.html">
             <span class="summary-text">
