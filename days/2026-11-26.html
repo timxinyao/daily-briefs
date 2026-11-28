@@ -15,29 +15,41 @@
   <link rel="stylesheet" href="../assets/site.css">
   <script src="../assets/drawer.js" defer></script>
   <script src="../assets/tabs.js" defer></script>
+  <script src="../assets/app.js" defer></script>
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="../index.html" aria-label="打开目录">
-        <svg class="toc-mark" width="18" height="14" viewBox="0 0 18 14" aria-hidden="true">
-          <path fill="none" stroke="#1A1A1A" stroke-width="2" stroke-linecap="butt" d="M1 2h16M1 7h12M1 12h8"/>
+        <svg class="bar-icon" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+          <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 6h14M4 11h14M4 16h9"/>
         </svg>
-        <span class="kicker">目录</span>
       </a>
+      <div class="nav-title">2026年11月26日</div>
       <div class="top-actions">
-        <button type="button" id="expand-all" hidden>全部展开</button>
-        <button type="button" id="collapse-all" hidden>全部收起</button>
+        <button type="button" id="toggle-expand" class="bar-btn" hidden aria-label="全部展开">
+          <svg class="bar-icon icon-expand" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 8 11 3 16 8M6 14 11 19 16 14"/>
+          </svg>
+          <svg class="bar-icon icon-collapse" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" hidden>
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 5 11 10 16 5M6 17 11 12 16 17"/>
+          </svg>
+        </button>
+        <button type="button" class="bar-btn" data-action="refresh" aria-label="刷新">
+          <svg class="bar-icon" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M16.8 7.2A6.5 6.5 0 1 0 18 11.5M16 3.8V8h4.2"/>
+          </svg>
+        </button>
       </div>
     </div>
   </header>
 
   <div class="wrap">
     <div class="masthead">
-      <h1>2026年11月26日 · 上海时区</h1>
+      <h1 class="large-title">2026年11月26日</h1>
+      <p class="masthead-sub">上海时区</p>
       <p class="counts">早报 9 条 · 深读 2 篇 · Grok Bot 5 条</p>
     </div>
-
     <main>
       <section id="morning">
         <h2>AI 早报｜2026 年 11 月 26 日</h2>
@@ -48,7 +60,8 @@
         <div class="item-list">
           <details class="item has-num">
             <summary>
-              <span class="num">01</span><span class="summary-text"><span class="item-title">GPT-6.2 修复用量少计问题，致歉 banked reset 已上线</span><span class="blurb">修复后同样工作会消耗更多额度；Go、Plus、Pro、Business 已获一次 banked reset</span></span>
+              <span class="num">01</span>
+              <span class="summary-text"><span class="item-title">GPT-6.2 修复用量少计问题，致歉 banked reset 已上线</span><span class="blurb">修复后同样工作会消耗更多额度；Go、Plus、Pro、Business 已获一次 banked reset</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -62,7 +75,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">02</span><span class="summary-text"><span class="item-title">Anthropic：Messages API 从 Python 迁至 Rust，每请求 CPU 约降 70%</span><span class="blurb">每请求 CPU 约降 70%；转述中的「内存省 80%」未获该博文支持</span></span>
+              <span class="num">02</span>
+              <span class="summary-text"><span class="item-title">Anthropic：Messages API 从 Python 迁至 Rust，每请求 CPU 约降 70%</span><span class="blurb">每请求 CPU 约降 70%；转述中的「内存省 80%」未获该博文支持</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -76,7 +90,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">03</span><span class="summary-text"><span class="item-title">AA-Robotics-Sim 新预览：Astra 领先，但精细操作仍难</span><span class="blurb">Astra 71.0 领先，但洗碗机 90 次里仅 5 个盘子入架</span></span>
+              <span class="num">03</span>
+              <span class="summary-text"><span class="item-title">AA-Robotics-Sim 新预览：Astra 领先，但精细操作仍难</span><span class="blurb">Astra 71.0 领先，但洗碗机 90 次里仅 5 个盘子入架</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -90,7 +105,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">04</span><span class="summary-text"><span class="item-title">FrontierPhysics：Fable 5.2 max 以 32% 领先</span><span class="blurb">Fable 5.2 max 32%，高于 Astra max 26%</span></span>
+              <span class="num">04</span>
+              <span class="summary-text"><span class="item-title">FrontierPhysics：Fable 5.2 max 以 32% 领先</span><span class="blurb">Fable 5.2 max 32%，高于 Astra max 26%</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -104,7 +120,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">05</span><span class="summary-text"><span class="item-title">Qwen-Audio-3.1 增强多语言能力，重点补中文方言</span><span class="blurb">ASR 59 种语言 / 8 种方言，TTS 65 / 6，Realtime 53 / 6</span></span>
+              <span class="num">05</span>
+              <span class="summary-text"><span class="item-title">Qwen-Audio-3.1 增强多语言能力，重点补中文方言</span><span class="blurb">ASR 59 种语言 / 8 种方言，TTS 65 / 6，Realtime 53 / 6</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -127,7 +144,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">06</span><span class="summary-text"><span class="item-title">Codex／桌面客户端跟进：修复之外，注意 worktree 清理风险</span><span class="blurb">Mac、Windows 客户端修复；清理机制可能删除未推送的 worktree</span></span>
+              <span class="num">06</span>
+              <span class="summary-text"><span class="item-title">Codex／桌面客户端跟进：修复之外，注意 worktree 清理风险</span><span class="blurb">Mac、Windows 客户端修复；清理机制可能删除未推送的 worktree</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -143,7 +161,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">07</span><span class="summary-text"><span class="item-title">黎曼证明代码压缩跟进：约 1,700 万行缩至 7.6 万行</span><span class="blurb">Waterloo 约 1,700 万行，compact 版约 7.6 万行</span></span>
+              <span class="num">07</span>
+              <span class="summary-text"><span class="item-title">黎曼证明代码压缩跟进：约 1,700 万行缩至 7.6 万行</span><span class="blurb">Waterloo 约 1,700 万行，compact 版约 7.6 万行</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -157,7 +176,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">08</span><span class="summary-text"><span class="item-title">Antigravity 感恩节再次重置 Gemini 配额</span><span class="blurb">感恩节再次重置所有 Antigravity 用户的 Gemini 配额</span></span>
+              <span class="num">08</span>
+              <span class="summary-text"><span class="item-title">Antigravity 感恩节再次重置 Gemini 配额</span><span class="blurb">感恩节再次重置所有 Antigravity 用户的 Gemini 配额</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -170,7 +190,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">09</span><span class="summary-text"><span class="item-title">1Password 披露后台安全事件：部分账户信息被复制，称密码库未受影响</span><span class="blurb">部分账户信息被复制；公司称密码库未被访问</span></span>
+              <span class="num">09</span>
+              <span class="summary-text"><span class="item-title">1Password 披露后台安全事件：部分账户信息被复制，称密码库未受影响</span><span class="blurb">部分账户信息被复制；公司称密码库未被访问</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -182,7 +203,6 @@
               <p class="source">来源：<a href="https://1password.com/blog/update-on-nov-2026-security-incident" target="_blank" rel="noopener">1Password 安全公告</a></p>
             </div>
           </details>
-          <hr>
           <details class="item">
             <summary>
               <span class="summary-text"><span class="item-title">来源说明</span><span class="blurb">本期 9 条主简报、2 篇深读；17 源、331 帖。</span></span>
@@ -201,7 +221,8 @@
         <div class="item-list">
           <details class="item has-num">
             <summary>
-              <span class="num">01</span><span class="summary-text"><span class="item-title">深读｜别只让 AI 讲解，让它帮你逐层建立理解</span><span class="blurb">卡尔的AI沃茨：把陌生知识变成可理解、可复习的学习工作流</span></span>
+              <span class="num">01</span>
+              <span class="summary-text"><span class="item-title">深读｜别只让 AI 讲解，让它帮你逐层建立理解</span><span class="blurb">卡尔的AI沃茨：把陌生知识变成可理解、可复习的学习工作流</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -226,7 +247,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">02</span><span class="summary-text"><span class="item-title">深读｜不求 AI 给人生下定义，先让它帮你看见具体的生活</span><span class="blurb">卡兹克：把“人生意义”改写成一次具体的自我访谈</span></span>
+              <span class="num">02</span>
+              <span class="summary-text"><span class="item-title">深读｜不求 AI 给人生下定义，先让它帮你看见具体的生活</span><span class="blurb">卡兹克：把“人生意义”改写成一次具体的自我访谈</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -268,7 +290,8 @@
         <div class="item-list">
           <details class="item has-num">
             <summary>
-              <span class="num">01</span><span class="summary-text"><span class="item-title">1.3.0 开始推送，不是新一轮功能首发。</span><span class="blurb">官方更新日志仍停留在标注 11 月 24 日的 v1.3.0</span></span>
+              <span class="num">01</span>
+              <span class="summary-text"><span class="item-title">1.3.0 开始推送，不是新一轮功能首发。</span><span class="blurb">官方更新日志仍停留在标注 11 月 24 日的 v1.3.0</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -277,7 +300,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">02</span><span class="summary-text"><span class="item-title">官方确认有黑五优惠，但具体条款仍待核实。</span><span class="blurb">官方帖未写折扣、档位或截止时间</span></span>
+              <span class="num">02</span>
+              <span class="summary-text"><span class="item-title">官方确认有黑五优惠，但具体条款仍待核实。</span><span class="blurb">官方帖未写折扣、档位或截止时间</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -286,7 +310,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">03</span><span class="summary-text"><span class="item-title">入站邮件故障：团队成员称已修复。</span><span class="blurb">尚无独立核验确认邮件接收已恢复</span></span>
+              <span class="num">03</span>
+              <span class="summary-text"><span class="item-title">入站邮件故障：团队成员称已修复。</span><span class="blurb">尚无独立核验确认邮件接收已恢复</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -298,7 +323,8 @@
         <div class="item-list">
           <details class="item has-num">
             <summary>
-              <span class="num">04</span><span class="summary-text"><span class="item-title">iPhone 操作按钮一键启动语音。</span><span class="blurb">既有用法，不是本期新上线功能</span></span>
+              <span class="num">04</span>
+              <span class="summary-text"><span class="item-title">iPhone 操作按钮一键启动语音。</span><span class="blurb">既有用法，不是本期新上线功能</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -307,7 +333,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">05</span><span class="summary-text"><span class="item-title">黑五比价提示词：让 Bot 做研究，购买留给自己。</span><span class="blurb">社区模板，不代表能核实全部历史价格</span></span>
+              <span class="num">05</span>
+              <span class="summary-text"><span class="item-title">黑五比价提示词：让 Bot 做研究，购买留给自己。</span><span class="blurb">社区模板，不代表能核实全部历史价格</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -317,29 +344,28 @@
         </div>
       </section>
     </main>
-
     <footer class="site-footer">正文为当日交付原文，未改写。</footer>
   </div>
 
   <nav class="tabbar" aria-label="板块">
-    <a href="#morning">早报</a>
-    <a href="#depth">深读</a>
-    <a href="#grokbot">Grok Bot</a>
+    <a href="#morning">
+      <svg class="tab-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 5.5h14v14H5zM8 9h8M8 12.5h8M8 16h5"/>
+      </svg>
+      <span class="tab-label">早报</span>
+    </a>
+    <a href="#depth">
+      <svg class="tab-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 6.5c2.2-.8 4.2-1 6.5-1v13c-2.3 0-4.3.2-6.5 1-2.2-.8-4.2-1-6.5-1v-13c2.3 0 4.3.2 6.5 1zM12 6.5v13"/>
+      </svg>
+      <span class="tab-label">深读</span>
+    </a>
+    <a href="#grokbot">
+      <svg class="tab-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3.5 13.4 9l5.6 1.5-5.6 1.5L12 17.5 10.6 12 5 10.5 10.6 9z"/>
+      </svg>
+      <span class="tab-label">Grok Bot</span>
+    </a>
   </nav>
-
-  <script>
-    const entries = document.querySelectorAll('main details.item');
-
-    function setAll(open) {
-      entries.forEach((entry) => { entry.open = open; });
-    }
-
-    const expand = document.getElementById('expand-all');
-    const collapse = document.getElementById('collapse-all');
-    expand.addEventListener('click', () => setAll(true));
-    collapse.addEventListener('click', () => setAll(false));
-    expand.hidden = false;
-    collapse.hidden = false;
-  </script>
 </body>
 </html>

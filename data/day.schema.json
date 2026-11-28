@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timxinyao.github.io/daily-briefs/data/day.schema.json",
+  "title": "每日资讯站 day content",
+  "description": "Coverage-date content for one day page. Chrome lives in templates/day.html; this file is text and HTML only.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["date", "morning", "depth", "grokbot"],
+  "properties": {
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "Coverage date in Asia/Shanghai, YYYY-MM-DD. Must match the file name."
+    },
+    "morning": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["coverage_note", "items"],
+      "properties": {
+        "heading": {
+          "type": "string",
+          "description": "Optional. Defaults to “AI 早报｜Y 年 M 月 D 日”."
+        },
+        "coverage_note": {
+          "type": "string",
+          "description": "Morning collection/process note as HTML. Rendered inside a closed 采集说明 disclosure."
+        },
+        "items": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/item" }
+        }
+      }
+    },
+    "depth": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lede", "items"],
+      "properties": {
+        "heading": { "type": "string", "description": "Optional. Defaults to “深读”." },
+        "lede": { "type": "string", "description": "Short HTML lede, shown as-is under the section heading." },
+        "items": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/item" }
+        }
+      }
+    },
+    "grokbot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lede", "groups"],
+      "properties": {
+        "heading": {
+          "type": "string",
+          "description": "Optional. Defaults to “每日 Grok Bot 动态｜YYYY-MM-DD”."
+        },
+        "lede": { "type": "string", "description": "Coverage-time HTML lede, shown as-is." },
+        "groups": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/group" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "group": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "items"],
+      "properties": {
+        "title": { "type": "string" },
+        "items": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/item" }
+        }
+      }
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "body"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "description": "Plain text. Escaped on write." },
+        "blurb": { "type": "string", "description": "Plain text one-line summary. Escaped on write." },
+        "body": { "type": "string", "minLength": 1, "description": "Item body as HTML, including links and markup." },
+        "numbered": {
+          "type": "boolean",
+          "description": "If false, the item is not numbered and is omitted from archive counts. Defaults to true."
+        }
+      }
+    }
+  }
+}

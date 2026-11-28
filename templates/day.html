@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN" class="day-page">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F6F4F0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="每日资讯站">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>每日资讯站 · {{title_date}}</title>
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/drawer.js" defer></script>
+  <script src="../assets/tabs.js" defer></script>
+  <script src="../assets/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html" aria-label="打开目录">
+        <svg class="bar-icon" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+          <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 6h14M4 11h14M4 16h9"/>
+        </svg>
+      </a>
+      <div class="nav-title">{{title_date}}</div>
+      <div class="top-actions">
+        <button type="button" id="toggle-expand" class="bar-btn" hidden aria-label="全部展开">
+          <svg class="bar-icon icon-expand" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 8 11 3 16 8M6 14 11 19 16 14"/>
+          </svg>
+          <svg class="bar-icon icon-collapse" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" hidden>
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 5 11 10 16 5M6 17 11 12 16 17"/>
+          </svg>
+        </button>
+        <button type="button" class="bar-btn" data-action="refresh" aria-label="刷新">
+          <svg class="bar-icon" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M16.8 7.2A6.5 6.5 0 1 0 18 11.5M16 3.8V8h4.2"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="masthead">
+      <h1 class="large-title">{{title_date}}</h1>
+      <p class="masthead-sub">上海时区</p>
+      <p class="counts">{{counts}}</p>
+    </div>
+    <main>
+{{content}}
+    </main>
+    <footer class="site-footer">正文为当日交付原文，未改写。</footer>
+  </div>
+
+  <nav class="tabbar" aria-label="板块">
+    <a href="#morning">
+      <svg class="tab-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 5.5h14v14H5zM8 9h8M8 12.5h8M8 16h5"/>
+      </svg>
+      <span class="tab-label">早报</span>
+    </a>
+    <a href="#depth">
+      <svg class="tab-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 6.5c2.2-.8 4.2-1 6.5-1v13c-2.3 0-4.3.2-6.5 1-2.2-.8-4.2-1-6.5-1v-13c2.3 0 4.3.2 6.5 1zM12 6.5v13"/>
+      </svg>
+      <span class="tab-label">深读</span>
+    </a>
+    <a href="#grokbot">
+      <svg class="tab-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3.5 13.4 9l5.6 1.5-5.6 1.5L12 17.5 10.6 12 5 10.5 10.6 9z"/>
+      </svg>
+      <span class="tab-label">Grok Bot</span>
+    </a>
+  </nav>
+</body>
+</html>

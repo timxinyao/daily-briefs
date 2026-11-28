@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-27",
+  "morning": {
+    "heading": "AI 早报｜2026 年 11 月 27 日",
+    "coverage_note": "覆盖北京时间 11 月 27 日全日（UTC 11 月 26 日 16:00—27 日 16:00）；17 个固定订阅源已采完，入选内容已按官方页、官方帖或作者原帖核对。7 条视频类材料均未完整观看，本期不另发；赛博禅心没读到，不计作已扫空转。",
+    "items": [
+      {
+        "title": "Codex／ChatGPT 客户端跟进：iOS 语音入口、未读同步与桌面 MCP 共享",
+        "blurb": "这是产品负责人回复口径，不是完整发版说明",
+        "body": "<p>安德鲁·安布罗西诺在本期回复中补充：</p>\n<ul>\n  <li><strong>iOS <code>1.2026.321</code></strong>：Codex Home 点 <code>⋯ → Switch to Voice</code> 可进入语音；他说该版本应能接收 Mac 上的未读标记，Priority 也应显示 Mac 上未读及运行中的聊天，<strong>但不包含项目名称同步</strong>。</li>\n  <li><strong>桌面 <code>26.1117.31558</code> 起</strong>：兼容的本地 MCP 服务可由多个聊天共享，<strong>部分服务仍需每个聊天单独运行一个进程</strong>；没有给出完整兼容清单。</li>\n</ul>\n<p><strong>这是产品负责人回复口径，不是完整发版说明。</strong>回复日期不等于功能当天上线；<code>26.1117.31558</code> 是对 <strong>11 月 25 日已报版本的补充，不是新版本首发</strong>。账户及部署覆盖范围尚未进一步确认。</p>\n<p class=\"source\">来源：<a href=\"https://x.com/ajambrosino/status/2126335788912890360\" target=\"_blank\" rel=\"noopener\">安德鲁的语音入口回复</a> · <a href=\"https://x.com/ajambrosino/status/2126335928348393901\" target=\"_blank\" rel=\"noopener\">未读同步回复</a> · <a href=\"https://x.com/ajambrosino/status/2126336061563687373\" target=\"_blank\" rel=\"noopener\">Priority 回复</a> · <a href=\"https://x.com/ajambrosino/status/2126336194854477940\" target=\"_blank\" rel=\"noopener\">MCP 共享回复</a></p>"
+      },
+      {
+        "title": "Inworld 语音项目：采样率与许可证不能一概而论",
+        "blurb": "不是所有项目都采用 Apache-2.0，48 kHz 也不是整套工具统一的输入规格",
+        "body": "<p>戈登介绍的语音项目已核到具体仓库：</p>\n<ul>\n  <li><strong>Voice Isolator</strong>：支持 <strong>48 kHz</strong> 录音及实时音频语音分离；离线模型 <strong>64M</strong> 参数，实时流式模型 <strong>58M</strong> 参数、前瞻 <strong>20 ms</strong>，许可证为 <strong>Apache-2.0</strong>。</li>\n  <li><strong>SAVA</strong>：将流式语音活动与发言结束检测合在一个模型中，输入为 <strong>16 kHz 单声道</strong>，不是 48 kHz；每 <strong>40 ms</strong> 输出 speech／turn 两个概率，代码与权重均为 <strong>Apache-2.0</strong>。</li>\n  <li><strong>TTS-1／TTS-1-Max</strong>：已确认公开训练与建模代码，<strong>许可证为 MIT</strong>；不能据此写成相关模型权重已全部开放。另有评估工具仓库，本次未深读其许可全文。</li>\n</ul>\n<p><strong>纠正线索口径：不是所有项目都采用 Apache-2.0，48 kHz 也不是整套工具统一的输入规格。</strong>本期为集中介绍，不认定各仓库均在当天首次开放。</p>\n<p class=\"source\">来源：<a href=\"https://x.com/Gorden_Sun/status/2126265050881257784\" target=\"_blank\" rel=\"noopener\">戈登原帖</a> · <a href=\"https://github.com/inworld-ai/voice-isolator\" target=\"_blank\" rel=\"noopener\">Voice Isolator 官方仓库</a> · <a href=\"https://github.com/inworld-ai/sava\" target=\"_blank\" rel=\"noopener\">SAVA 官方仓库</a> · <a href=\"https://github.com/inworld-ai/tts\" target=\"_blank\" rel=\"noopener\">TTS 训练代码</a> · <a href=\"https://github.com/inworld-ai/open-tts-eval\" target=\"_blank\" rel=\"noopener\">语音评估工具</a></p>"
+      },
+      {
+        "title": "GigaChat 4：708B 总参数，base 与指令微调版须分清",
+        "blurb": "708B 总参数、每 token 激活 41B 参数；技术报告日期为 2026 年 11 月 26 日",
+        "body": "<p>本期戈登介绍了 GigaChat 4。官方技术报告日期为 <strong>2026 年 11 月 26 日</strong>，不能写成 27 日首次发布；本窗内模型页有更新。</p>\n<p>已核规格为：<strong>708B 总参数、每 token 激活 41B 参数</strong>；指令微调模型卡标注最大上下文 <strong>1,048,576 tokens</strong>，许可证为 <strong>MIT</strong>。</p>\n<p>需要区分检查点：</p>\n<ul>\n  <li>原帖所链的 <strong>BF16 base</strong> 面向原始文本提示。</li>\n  <li>对话、工具调用及按请求选择 instant／reasoning 模式，应使用最终的 <strong>FP8 或 BF16 指令微调版</strong>，不能把这些能力直接归给 base。</li>\n</ul>\n<p>原帖的总体性能比较缺乏单一总分支持，本期删除，不将某个基准成绩冒充综合排名。</p>\n<p class=\"source\">来源：<a href=\"https://x.com/Gorden_Sun/status/2126273697946484867\" target=\"_blank\" rel=\"noopener\">戈登原帖</a> · <a href=\"https://giga.chat/blog/en/posts/gigachat-4-tech-report\" target=\"_blank\" rel=\"noopener\">官方技术报告</a> · <a href=\"https://huggingface.co/ai-sage/GigaChat4-708B-A41B\" target=\"_blank\" rel=\"noopener\">指令微调模型卡</a> · <a href=\"https://huggingface.co/ai-sage/GigaChat4-708B-A41B-base\" target=\"_blank\" rel=\"noopener\">base 模型卡</a></p>"
+      },
+      {
+        "title": "Tripo Studio MCP：个人用户可用，Team 暂不支持",
+        "blurb": "所有 Tripo Studio 个人用户均可使用，包含免费账户；Team 用户暂不支持",
+        "body": "<p>Tripo 官方宣布将 3D 创建能力接入 ChatGPT、Manus、Cursor、Claude 等 Agent，通过 <strong>OAuth 一键连接，无需密钥</strong>，也可与 Blender MCP 等工具串联。</p>\n<p>官方文档明确了使用边界：</p>\n<ul>\n  <li><strong>所有 Tripo Studio 个人用户均可使用，包含免费账户；Team 用户暂不支持。</strong></li>\n  <li>消耗与网页端相同的 Studio 积分池，同类任务的积分成本一致；多个 Agent 连接后共用同一账户额度。</li>\n  <li><strong>网页端免费试用次数、免费重试不适用于 MCP</strong>，不能把“免费账户可接入”理解为“MCP 任务免费”。</li>\n</ul>\n<p>戈登称已布置体验任务，但尚不能据此确认执行效果；本期也不采纳“任意 Agent 都能安装”的泛化说法。官方演示视频未完整观看，只采用文字及文档证据。</p>\n<p class=\"source\">来源：<a href=\"https://x.com/Gorden_Sun/status/2126345262977392948\" target=\"_blank\" rel=\"noopener\">戈登体验帖</a> · <a href=\"https://x.com/tripoai/status/2126330210714862005\" target=\"_blank\" rel=\"noopener\">Tripo 官方公告</a> · <a href=\"https://studio.tripo3d.ai/mcp\" target=\"_blank\" rel=\"noopener\">官方 MCP 文档</a> · <a href=\"https://www.tripo3d.ai/blog/tripo-studio-mcp\" target=\"_blank\" rel=\"noopener\">官方介绍与限制</a></p>"
+      },
+      {
+        "title": "实用短讯｜Raycast 黑五：分档优惠，不是全线七折",
+        "blurb": "仅限新订阅、仅限年付",
+        "body": "<p>歸藏转述的优惠已按官方博客核对：</p>\n<div class=\"table-wrap\">\n  <table>\n    <thead>\n      <tr><th>年付方案</th><th>优惠</th><th>优惠码</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>Individual Pro、Teams Pro</td><td>减 30%，即七折</td><td><code>BFPRO</code></td></tr>\n      <tr><td>Individual Pro+</td><td>减 15%，即八五折</td><td><code>BFPROPLUS</code></td></tr>\n    </tbody>\n  </table>\n</div>\n<p><strong>仅限新订阅、仅限年付</strong>；月付、所有 Max 方案及 Teams Pro+ 不参加。现有订阅升级、有效订阅切换账单周期也不适用；每次结账只能用一个优惠码，不能与学生折扣、推广推荐等优惠叠加。</p>\n<p>截止 <strong>2026 年 12 月 1 日 23:59 UTC，即北京时间 12 月 2 日 07:59</strong>；结账须选择 Yearly。</p>\n<p class=\"source\">来源：<a href=\"https://x.com/op7418/status/2126251542890393931\" target=\"_blank\" rel=\"noopener\">歸藏原帖</a> · <a href=\"https://www.raycast.com/blog/black-friday-2026\" target=\"_blank\" rel=\"noopener\">Raycast 官方活动说明</a> · <a href=\"https://www.raycast.com/pricing\" target=\"_blank\" rel=\"noopener\">订阅页面</a></p>"
+      },
+      {
+        "title": "源统计",
+        "blurb": "主简报 5 条，另发卡兹克文章摘要 1 条；扫过 17 个订阅源，合计 6/17",
+        "body": "<p><strong>源统计｜</strong>主简报入选 <strong>5 条</strong>，扫过 <strong>17 个订阅源</strong>，入选条数／订阅源数为 <strong>5/17</strong>；另发卡兹克文章摘要 <strong>1 条</strong>，合计 <strong>6 条、6/17</strong>。这是条目数与源数之比，不是命中源占比；每条只归一个主线索源，官方核证链接不重复计贡献。</p>\n<p>17 源贡献（主简报／另发）：歸藏 <strong>1／0</strong>；卡兹克 <strong>0／1</strong>；橘AI <strong>0／0</strong>；卡尔的AI沃茨 <strong>0／0</strong>；宝玉 <strong>0／0</strong>；戈登 <strong>3／0</strong>；向阳乔木 <strong>0／0</strong>；GitHub 日报 <strong>0／0</strong>；铁锤人 <strong>0／0</strong>；蒂博 <strong>0／0</strong>；安德鲁·安布罗西诺 <strong>1／0</strong>；西蒙·威利森 <strong>0／0</strong>；人工智能分析（AA）<strong>0／0</strong>；伊森·莫利克 <strong>0／0</strong>；本·托塞尔 <strong>0／0</strong>；Min Choi（@minchoi）<strong>0／0</strong>；杰克·克拉克 <strong>0／0</strong>。补充交叉线索：无重复计条。</p>\n<p>本期戈登的技术线索、安德鲁的产品答复及歸藏的优惠线索较可用，但仍须纠正许可、模型变体与折扣范围；卡兹克教程适合独立阅读，费率仍需保留核证限制。<strong>蒂博、卡尔、AA、杰克·克拉克窗口内均为 0 帖，属空转</strong>；其他未入选源不等于空转。安德鲁虽有 <strong>27 帖，也只计 1 个源</strong>；赛博禅心没读到，不纳入上述已扫空转统计。</p>",
+        "numbered": false
+      }
+    ]
+  },
+  "depth": {
+    "heading": "深读",
+    "lede": "另发 <strong>1 篇新 Article 深读</strong>。",
+    "items": [
+      {
+        "title": "另读｜卡兹克：如何用 SkillPay 出售 Skill",
+        "blurb": "作者教程与体验，不是支付宝今日首次发布 SkillPay 的公告",
+        "body": "<p>卡兹克这篇 <strong>X Article</strong>《手把手教你把Skill挂上支付宝挣钱，好手艺不该只有免费开源。》，介绍了从签约、上传、定价到分享购买指令的流程，并以买断和周期付费案例演示购买与使用。它是作者教程与体验，<strong>不是支付宝今日首次发布 SkillPay 的公告</strong>。</p>\n<p><a href=\"https://skillpay.alipay.com/\" target=\"_blank\" rel=\"noopener\">SkillPay 官方站</a>可印证的关键区别是：<strong>一次性付费后交付 Skill 明文；周期付费只提供当期使用权，不交付明文，也不会自动续费</strong>。上架前须签署 SkillPay 与即刻收协议；官方站也说明，付款成功后款项实时进入开发者支付宝账户。</p>\n<p><strong>费率和限额仍须保留：</strong>作者称平台免服务费至 <strong>2026 年底</strong>、即刻收费用 <strong>1%</strong>，买断定价 <strong>0.01–50 元</strong>，周／月／季度订阅上限各 <strong>50 元</strong>，开启试用最低 <strong>5 次</strong>。这些均为<strong>作者所述，未获公开官方费率页确认</strong>，不能当作所有商户统一规则；具体以登录后的条款、商户协议及当期确认为准。“前 5 次免费、第 6 次付费”只是作者的试验设置。</p>\n<p>作者描述了云端沙盒执行及一次未能绕过付款的尝试，但这不构成安全证明，也不能据此保证内容绝对无法提取。</p>\n<p><strong>阅读说明：正文来自已保存的 X API 文本，X Article 页面本次未能打开核对。</strong></p>\n<p><a href=\"https://x.com/i/article/2126161832415244288\" target=\"_blank\" rel=\"noopener\">阅读卡兹克的 SkillPay X Article 原文</a> · <a href=\"https://x.com/Khazix0918/status/2126163343023263893\" target=\"_blank\" rel=\"noopener\">作者发布帖</a></p>"
+      }
+    ]
+  },
+  "grokbot": {
+    "heading": "每日 Grok Bot 动态｜2026-11-27",
+    "lede": "覆盖时间：上海时区 11 月 27 日 <span class=\"nowrap\">00:00–24:00</span>。",
+    "groups": [
+      {
+        "title": "官方与团队更新",
+        "items": [
+          {
+            "title": "现有套餐用量提升，例行任务最多增加 50%。",
+            "blurb": "额外 11% 的使用量，例行任务最多增加 50%；尚未写入官方更新日志",
+            "body": "<p>Matt 转引 Sam Sokolin 的说明称，现有套餐可获得<strong>额外 11% 的使用量</strong>，例行任务（routines）使用量<strong>最多增加 50%</strong>，并非一律增加 50%。Sam 的简介自述参与建设 @bot；他称团队优化了例行任务执行机制，去除了简单、重复任务中的推理请求。这次变化尚未写入所核验的官方更新日志，不应视为新版本公告。<a href=\"https://x.com/SamSokolin/status/2126027973568466949\" target=\"_blank\" rel=\"noopener\">Sam 的完整说明</a>｜<a href=\"https://x.com/mattyp/status/2126135989492236756\" target=\"_blank\" rel=\"noopener\">Matt 的转引</a></p>"
+          }
+        ]
+      },
+      {
+        "title": "实用教程 / 社区分享",
+        "items": [
+          {
+            "title": "Kin 发布「视频号下载 · 口播稿转录」社区模板。",
+            "blurb": "社区模板说明，不是官方产品保证；仅限个人学习研究",
+            "body": "<p>按作者教程，添加模板后，先依指引完成下载组件初始化与飞书文档配置，再发送微信视频号分享链接，即可备份视频、转写口播稿并写入飞书文档。模板页说明“默认不需要 Cookie”，这是社区模板的说明，不是官方产品保证；作者限定用于个人学习和研究，不用于商业化牟利。<a href=\"https://x.com/KinGao476942/status/2126134405148373345\" target=\"_blank\" rel=\"noopener\">Kin 的使用教程</a>｜<a href=\"https://x.ai/bot/rcEZTOnczv65aMT4hdfxK\" target=\"_blank\" rel=\"noopener\">模板与说明</a></p>"
+          },
+          {
+            "title": "Webhook 403／Cloudflare 1010 的社区排障线索。",
+            "blurb": "作者实测，不是官方确认的故障或修复方案",
+            "body": "<p>铁柱AGI称，使用 Python <code>urllib</code> 等客户端调用 Grok Bot Webhook 时，若遇上述报错，在请求头补充 Chrome/120 桌面浏览器的 <code>User-Agent</code> 后，以原密钥重新发送 POST 请求，其实测可恢复调用。类似情况可参考这一请求头检查方向，但这只是作者实测，尚无独立核验，也不是官方确认的故障或修复方案。<a href=\"https://x.com/cgnot996/status/2126114351539269701\" target=\"_blank\" rel=\"noopener\">作者的排障记录</a></p>"
+          }
+        ]
+      }
+    ]
+  }
+}

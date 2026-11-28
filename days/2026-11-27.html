@@ -15,29 +15,41 @@
   <link rel="stylesheet" href="../assets/site.css">
   <script src="../assets/drawer.js" defer></script>
   <script src="../assets/tabs.js" defer></script>
+  <script src="../assets/app.js" defer></script>
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="../index.html" aria-label="打开目录">
-        <svg class="toc-mark" width="18" height="14" viewBox="0 0 18 14" aria-hidden="true">
-          <path fill="none" stroke="#1A1A1A" stroke-width="2" stroke-linecap="butt" d="M1 2h16M1 7h12M1 12h8"/>
+        <svg class="bar-icon" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+          <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 6h14M4 11h14M4 16h9"/>
         </svg>
-        <span class="kicker">目录</span>
       </a>
+      <div class="nav-title">2026年11月27日</div>
       <div class="top-actions">
-        <button type="button" id="expand-all" hidden>全部展开</button>
-        <button type="button" id="collapse-all" hidden>全部收起</button>
+        <button type="button" id="toggle-expand" class="bar-btn" hidden aria-label="全部展开">
+          <svg class="bar-icon icon-expand" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 8 11 3 16 8M6 14 11 19 16 14"/>
+          </svg>
+          <svg class="bar-icon icon-collapse" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" hidden>
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 5 11 10 16 5M6 17 11 12 16 17"/>
+          </svg>
+        </button>
+        <button type="button" class="bar-btn" data-action="refresh" aria-label="刷新">
+          <svg class="bar-icon" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M16.8 7.2A6.5 6.5 0 1 0 18 11.5M16 3.8V8h4.2"/>
+          </svg>
+        </button>
       </div>
     </div>
   </header>
 
   <div class="wrap">
     <div class="masthead">
-      <h1>2026年11月27日 · 上海时区</h1>
+      <h1 class="large-title">2026年11月27日</h1>
+      <p class="masthead-sub">上海时区</p>
       <p class="counts">早报 5 条 · 深读 1 篇 · Grok Bot 3 条</p>
     </div>
-
     <main>
       <section id="morning">
         <h2>AI 早报｜2026 年 11 月 27 日</h2>
@@ -48,7 +60,8 @@
         <div class="item-list">
           <details class="item has-num">
             <summary>
-              <span class="num">01</span><span class="summary-text"><span class="item-title">Codex／ChatGPT 客户端跟进：iOS 语音入口、未读同步与桌面 MCP 共享</span><span class="blurb">这是产品负责人回复口径，不是完整发版说明</span></span>
+              <span class="num">01</span>
+              <span class="summary-text"><span class="item-title">Codex／ChatGPT 客户端跟进：iOS 语音入口、未读同步与桌面 MCP 共享</span><span class="blurb">这是产品负责人回复口径，不是完整发版说明</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -63,7 +76,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">02</span><span class="summary-text"><span class="item-title">Inworld 语音项目：采样率与许可证不能一概而论</span><span class="blurb">不是所有项目都采用 Apache-2.0，48 kHz 也不是整套工具统一的输入规格</span></span>
+              <span class="num">02</span>
+              <span class="summary-text"><span class="item-title">Inworld 语音项目：采样率与许可证不能一概而论</span><span class="blurb">不是所有项目都采用 Apache-2.0，48 kHz 也不是整套工具统一的输入规格</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -79,7 +93,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">03</span><span class="summary-text"><span class="item-title">GigaChat 4：708B 总参数，base 与指令微调版须分清</span><span class="blurb">708B 总参数、每 token 激活 41B 参数；技术报告日期为 2026 年 11 月 26 日</span></span>
+              <span class="num">03</span>
+              <span class="summary-text"><span class="item-title">GigaChat 4：708B 总参数，base 与指令微调版须分清</span><span class="blurb">708B 总参数、每 token 激活 41B 参数；技术报告日期为 2026 年 11 月 26 日</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -96,7 +111,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">04</span><span class="summary-text"><span class="item-title">Tripo Studio MCP：个人用户可用，Team 暂不支持</span><span class="blurb">所有 Tripo Studio 个人用户均可使用，包含免费账户；Team 用户暂不支持</span></span>
+              <span class="num">04</span>
+              <span class="summary-text"><span class="item-title">Tripo Studio MCP：个人用户可用，Team 暂不支持</span><span class="blurb">所有 Tripo Studio 个人用户均可使用，包含免费账户；Team 用户暂不支持</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -113,7 +129,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">05</span><span class="summary-text"><span class="item-title">实用短讯｜Raycast 黑五：分档优惠，不是全线七折</span><span class="blurb">仅限新订阅、仅限年付</span></span>
+              <span class="num">05</span>
+              <span class="summary-text"><span class="item-title">实用短讯｜Raycast 黑五：分档优惠，不是全线七折</span><span class="blurb">仅限新订阅、仅限年付</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -134,7 +151,6 @@
               <p class="source">来源：<a href="https://x.com/op7418/status/2126251542890393931" target="_blank" rel="noopener">歸藏原帖</a> · <a href="https://www.raycast.com/blog/black-friday-2026" target="_blank" rel="noopener">Raycast 官方活动说明</a> · <a href="https://www.raycast.com/pricing" target="_blank" rel="noopener">订阅页面</a></p>
             </div>
           </details>
-          <hr>
           <details class="item">
             <summary>
               <span class="summary-text"><span class="item-title">源统计</span><span class="blurb">主简报 5 条，另发卡兹克文章摘要 1 条；扫过 17 个订阅源，合计 6/17</span></span>
@@ -155,7 +171,8 @@
         <div class="item-list">
           <details class="item has-num">
             <summary>
-              <span class="num">01</span><span class="summary-text"><span class="item-title">另读｜卡兹克：如何用 SkillPay 出售 Skill</span><span class="blurb">作者教程与体验，不是支付宝今日首次发布 SkillPay 的公告</span></span>
+              <span class="num">01</span>
+              <span class="summary-text"><span class="item-title">另读｜卡兹克：如何用 SkillPay 出售 Skill</span><span class="blurb">作者教程与体验，不是支付宝今日首次发布 SkillPay 的公告</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -177,7 +194,8 @@
         <div class="item-list">
           <details class="item has-num">
             <summary>
-              <span class="num">01</span><span class="summary-text"><span class="item-title">现有套餐用量提升，例行任务最多增加 50%。</span><span class="blurb">额外 11% 的使用量，例行任务最多增加 50%；尚未写入官方更新日志</span></span>
+              <span class="num">01</span>
+              <span class="summary-text"><span class="item-title">现有套餐用量提升，例行任务最多增加 50%。</span><span class="blurb">额外 11% 的使用量，例行任务最多增加 50%；尚未写入官方更新日志</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -189,7 +207,8 @@
         <div class="item-list">
           <details class="item has-num">
             <summary>
-              <span class="num">02</span><span class="summary-text"><span class="item-title">Kin 发布「视频号下载 · 口播稿转录」社区模板。</span><span class="blurb">社区模板说明，不是官方产品保证；仅限个人学习研究</span></span>
+              <span class="num">02</span>
+              <span class="summary-text"><span class="item-title">Kin 发布「视频号下载 · 口播稿转录」社区模板。</span><span class="blurb">社区模板说明，不是官方产品保证；仅限个人学习研究</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -198,7 +217,8 @@
           </details>
           <details class="item has-num">
             <summary>
-              <span class="num">03</span><span class="summary-text"><span class="item-title">Webhook 403／Cloudflare 1010 的社区排障线索。</span><span class="blurb">作者实测，不是官方确认的故障或修复方案</span></span>
+              <span class="num">03</span>
+              <span class="summary-text"><span class="item-title">Webhook 403／Cloudflare 1010 的社区排障线索。</span><span class="blurb">作者实测，不是官方确认的故障或修复方案</span></span>
               <span class="chevron" aria-hidden="true"></span>
             </summary>
             <div class="entry-body">
@@ -208,29 +228,28 @@
         </div>
       </section>
     </main>
-
     <footer class="site-footer">正文为当日交付原文，未改写。</footer>
   </div>
 
   <nav class="tabbar" aria-label="板块">
-    <a href="#morning">早报</a>
-    <a href="#depth">深读</a>
-    <a href="#grokbot">Grok Bot</a>
+    <a href="#morning">
+      <svg class="tab-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 5.5h14v14H5zM8 9h8M8 12.5h8M8 16h5"/>
+      </svg>
+      <span class="tab-label">早报</span>
+    </a>
+    <a href="#depth">
+      <svg class="tab-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 6.5c2.2-.8 4.2-1 6.5-1v13c-2.3 0-4.3.2-6.5 1-2.2-.8-4.2-1-6.5-1v-13c2.3 0 4.3.2 6.5 1zM12 6.5v13"/>
+      </svg>
+      <span class="tab-label">深读</span>
+    </a>
+    <a href="#grokbot">
+      <svg class="tab-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3.5 13.4 9l5.6 1.5-5.6 1.5L12 17.5 10.6 12 5 10.5 10.6 9z"/>
+      </svg>
+      <span class="tab-label">Grok Bot</span>
+    </a>
   </nav>
-
-  <script>
-    const entries = document.querySelectorAll('main details.item');
-
-    function setAll(open) {
-      entries.forEach((entry) => { entry.open = open; });
-    }
-
-    const expand = document.getElementById('expand-all');
-    const collapse = document.getElementById('collapse-all');
-    expand.addEventListener('click', () => setAll(true));
-    collapse.addEventListener('click', () => setAll(false));
-    expand.hidden = false;
-    collapse.hidden = false;
-  </script>
 </body>
 </html>

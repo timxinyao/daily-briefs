@@ -20,23 +20,31 @@
     }
   </script>
   <script src="assets/drawer.js" defer></script>
+  <script src="assets/app.js" defer></script>
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="#archive" aria-label="打开目录">
-        <svg class="toc-mark" width="18" height="14" viewBox="0 0 18 14" aria-hidden="true">
-          <path fill="none" stroke="#1A1A1A" stroke-width="2" stroke-linecap="butt" d="M1 2h16M1 7h12M1 12h8"/>
+        <svg class="bar-icon" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+          <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 6h14M4 11h14M4 16h9"/>
         </svg>
-        <span class="kicker">目录</span>
       </a>
+      <div class="nav-title">每日资讯站</div>
+      <div class="top-actions">
+        <button type="button" class="bar-btn" data-action="refresh" aria-label="刷新">
+          <svg class="bar-icon" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M16.8 7.2A6.5 6.5 0 1 0 18 11.5M16 3.8V8h4.2"/>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
   <div class="wrap">
     <main>
       <div class="masthead">
-        <h1>每日资讯站</h1>
+        <h1 class="large-title">每日资讯站</h1>
         <p class="archive-intro">AI 早报、深读与 Grok Bot 动态</p>
       </div>
       <ul class="archive-list" id="archive">

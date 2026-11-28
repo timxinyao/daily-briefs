@@ -1,0 +1,44 @@
+{
+  "date": "2026-01-01",
+  "morning": {
+    "coverage_note": "覆盖北京时间 <strong>1 月 1 日全天</strong>。示例采集说明，不会出现在已发布目录里，除非把本文件另存为 <code>YYYY-MM-DD.json</code> 并运行发布命令。",
+    "items": [
+      {
+        "title": "条目标题",
+        "blurb": "一行提要",
+        "body": "<p>正文 HTML，可含 <a href=\"https://example.com\">链接</a> 与 <strong>强调</strong>。</p>"
+      },
+      {
+        "title": "源统计",
+        "blurb": "示例小结",
+        "body": "<p>源统计或来源说明。这类条目请将 <code>numbered</code> 设为 <code>false</code>，不计入条数。</p>",
+        "numbered": false
+      }
+    ]
+  },
+  "depth": {
+    "lede": "另发 <strong>1 篇新 Article 深读</strong>。",
+    "items": [
+      {
+        "title": "深读｜示例标题",
+        "blurb": "一行提要",
+        "body": "<p>深读正文 HTML。</p>"
+      }
+    ]
+  },
+  "grokbot": {
+    "lede": "覆盖时间：上海时区 1 月 1 日 <span class=\"nowrap\">00:00–24:00</span>。",
+    "groups": [
+      {
+        "title": "官方与团队更新",
+        "items": [
+          {
+            "title": "示例动态标题。",
+            "blurb": "一行提要",
+            "body": "<p>Grok Bot 条目正文 HTML。</p>"
+          }
+        ]
+      }
+    ]
+  }
+}
