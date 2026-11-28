@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="每日资讯站">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <title>每日资讯站 · {{title_date}}</title>
   <link rel="manifest" href="../manifest.webmanifest">
   <link rel="apple-touch-icon" href="../assets/icon-180.png">
@@ -20,12 +20,12 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="../index.html" aria-label="打开目录">
+      <a class="brand bar-btn" href="../index.html" aria-label="打开目录">
         <svg class="bar-icon" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
-          <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 6h14M4 11h14M4 16h9"/>
+          <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M1 6h19M1 11h19M1 16h13"/>
         </svg>
       </a>
-      <div class="nav-title">{{title_date}}</div>
+      <div class="nav-title" aria-hidden="true">{{nav_date}}</div>
       <div class="top-actions">
         <button type="button" id="toggle-expand" class="bar-btn" hidden aria-label="全部展开">
           <svg class="bar-icon icon-expand" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
@@ -35,9 +35,9 @@
             <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 5 11 10 16 5M6 17 11 12 16 17"/>
           </svg>
         </button>
-        <button type="button" class="bar-btn" data-action="refresh" aria-label="刷新">
+        <button type="button" class="bar-btn" data-action="refresh" hidden aria-label="刷新">
           <svg class="bar-icon" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
-            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M16.8 7.2A6.5 6.5 0 1 0 18 11.5M16 3.8V8h4.2"/>
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M17 7.8A7.5 7.5 0 1 0 18 12M17 3.8V8h4"/>
           </svg>
         </button>
       </div>
@@ -47,7 +47,6 @@
   <div class="wrap">
     <div class="masthead">
       <h1 class="large-title">{{title_date}}</h1>
-      <p class="masthead-sub">上海时区</p>
       <p class="counts">{{counts}}</p>
     </div>
     <main>

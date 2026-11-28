@@ -12,20 +12,70 @@
   drawer.className = 'drawer';
   drawer.setAttribute('aria-labelledby', 'drawer-title');
   drawer.innerHTML = `
-    <div class="drawer-inner">
-      <div class="drawer-header">
+    <header class="drawer-header">
+      <div class="topbar-inner">
         <h2 id="drawer-title">目录</h2>
-        <button type="button" class="drawer-close" aria-label="关闭目录" autofocus>×</button>
+        <button type="button" class="bar-btn drawer-close" aria-label="关闭目录" autofocus>
+          <svg class="bar-icon" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M1 1l20 20M21 1 1 21"/>
+          </svg>
+        </button>
       </div>
-    </div>`;
+    </header>
+    <div class="drawer-inner"></div>`;
   document.body.append(drawer);
   brand.setAttribute('aria-haspopup', 'dialog');
   brand.setAttribute('aria-controls', drawer.id);
   brand.setAttribute('aria-expanded', 'false');
 
   const drawerInner = drawer.querySelector('.drawer-inner');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let scrollY = 0;
   let loading = false;
+  let slide = null;
+  let closing = false;
+
+  function openDrawer() {
+    scrollY = window.scrollY;
+    drawer.showModal();
+    drawer.scrollTop = 0;
+    root.style.setProperty('--drawer-scroll-offset', `${-scrollY}px`);
+    root.classList.add('drawer-open');
+    brand.setAttribute('aria-expanded', 'true');
+
+    if (!reducedMotion.matches && drawer.animate) {
+      slide = drawer.animate([
+        { transform: 'translateX(-100%)' },
+        { transform: 'translateX(0)' },
+      ], {
+        duration: 240,
+        easing: getComputedStyle(root).getPropertyValue('--motion-curve').trim(),
+        fill: 'both',
+      });
+    }
+  }
+
+  function closeDrawer() {
+    if (!drawer.open || closing) return;
+    closing = true;
+    if (!slide || reducedMotion.matches) {
+      drawer.close();
+      return;
+    }
+
+    // Reverse from the current position if the opening motion is still running.
+    slide.reverse();
+    slide.onfinish = () => {
+      if (slide?.playbackRate < 0) drawer.close();
+    };
+  }
+
+  reducedMotion.addEventListener('change', () => {
+    if (!reducedMotion.matches || !slide) return;
+    slide.cancel();
+    slide = null;
+    if (closing) drawer.close();
+  });
 
   async function loadArchive() {
     const homepageList = document.querySelector('main .archive-list');
@@ -63,11 +113,7 @@
         drawerInner.append(list);
       }
 
-      scrollY = window.scrollY;
-      drawer.showModal();
-      root.style.setProperty('--drawer-scroll-offset', `${-scrollY}px`);
-      root.classList.add('drawer-open');
-      brand.setAttribute('aria-expanded', 'true');
+      openDrawer();
     } catch {
       location.assign(brand.href);
     } finally {
@@ -75,25 +121,30 @@
     }
   });
 
+  drawer.querySelector('.drawer-close').addEventListener('click', closeDrawer);
+  drawer.addEventListener('cancel', (event) => {
+    event.preventDefault();
+    closeDrawer();
+  });
   drawer.addEventListener('click', (event) => {
-    if (event.target === drawer || event.target.closest('.drawer-close')) {
-      drawer.close();
-      return;
-    }
-
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||
         event.shiftKey || event.altKey) return;
     if (event.target.closest('.archive-row[aria-current="page"]')) {
       event.preventDefault();
-      drawer.close();
+      closeDrawer();
     }
   });
 
   drawer.addEventListener('close', () => {
+    slide?.cancel();
+    slide = null;
+    closing = false;
     root.classList.remove('drawer-open');
     root.style.removeProperty('--drawer-scroll-offset');
     brand.setAttribute('aria-expanded', 'false');
-    window.scrollTo(0, scrollY);
+    const y = scrollY;
     brand.focus({ preventScroll: true });
+    window.scrollTo(0, y);
+    requestAnimationFrame(() => window.scrollTo(0, y));
   });
 })();

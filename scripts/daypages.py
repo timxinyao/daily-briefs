@@ -159,15 +159,6 @@ def title_date(date_str: str) -> str:
     return f"{d.year}年{d.month}月{d.day}日"
 
 
-def default_morning_heading(date_str: str) -> str:
-    d = parse_iso_date(date_str)
-    return f"AI 早报｜{d.year} 年 {d.month} 月 {d.day} 日"
-
-
-def default_grokbot_heading(date_str: str) -> str:
-    return f"每日 Grok Bot 动态｜{date_str}"
-
-
 def is_numbered(item: dict) -> bool:
     return item.get("numbered", True)
 
@@ -230,37 +221,34 @@ def _render_item_list(items: list, start_number: int = 1) -> tuple[str, int]:
 
 
 def render_content(data: dict) -> str:
-    date_str = data["date"]
     morning = data["morning"]
     depth = data["depth"]
     grokbot = data["grokbot"]
 
-    morning_heading = morning.get("heading") or default_morning_heading(date_str)
-    depth_heading = depth.get("heading") or "深读"
-    grok_heading = grokbot.get("heading") or default_grokbot_heading(date_str)
-
-    chunks = [
-        '      <section id="morning">',
-        f"        <h2>{escape(morning_heading)}</h2>",
-        '        <details class="coverage-note">',
-        '          <summary>采集说明<span class="chevron" aria-hidden="true"></span></summary>',
-        f'          <p class="lede">{morning.get("coverage_note", "")}</p>',
-        "        </details>",
-    ]
+    chunks = ['      <section id="morning">', '        <h2>早报</h2>']
+    if morning["coverage_note"].strip():
+        chunks.extend([
+            '        <details class="coverage-note">',
+            '          <summary>采集说明<span class="chevron" aria-hidden="true"></span></summary>',
+            f'          <p class="lede">{morning["coverage_note"]}</p>',
+            '        </details>',
+        ])
     list_html, _ = _render_item_list(morning["items"])
     chunks.append(list_html)
     chunks.append("      </section>")
     chunks.append("")
     chunks.append('      <section id="depth">')
-    chunks.append(f"        <h2>{escape(depth_heading)}</h2>")
-    chunks.append(f'        <p class="lede">{depth.get("lede", "")}</p>')
+    chunks.append('        <h2>深读</h2>')
+    if depth["lede"].strip():
+        chunks.append(f'        <p class="lede">{depth["lede"]}</p>')
     list_html, _ = _render_item_list(depth["items"])
     chunks.append(list_html)
     chunks.append("      </section>")
     chunks.append("")
     chunks.append('      <section id="grokbot">')
-    chunks.append(f"        <h2>{escape(grok_heading)}</h2>")
-    chunks.append(f'        <p class="lede">{grokbot.get("lede", "")}</p>')
+    chunks.append('        <h2>Grok Bot</h2>')
+    if grokbot["lede"].strip():
+        chunks.append(f'        <p class="lede">{grokbot["lede"]}</p>')
     next_number = 1
     for group in grokbot["groups"]:
         chunks.append(f'        <p class="group-title">{escape(group["title"])}</p>')
@@ -271,8 +259,10 @@ def render_content(data: dict) -> str:
 
 
 def render_day(data: dict, template: str) -> str:
+    day = parse_iso_date(data["date"])
     html = template
     html = html.replace("{{title_date}}", escape(title_date(data["date"])))
+    html = html.replace("{{nav_date}}", f"{day.month}月{day.day}日")
     html = html.replace("{{counts}}", escape(counts_label(data)))
     content = render_content(data)
     if "{{content}}" not in html:

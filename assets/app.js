@@ -3,6 +3,7 @@
     button.addEventListener('click', () => {
       location.reload();
     });
+    button.hidden = false;
   });
 
   const toggle = document.getElementById('toggle-expand');
@@ -48,16 +49,30 @@
   const largeTitle = document.querySelector('.large-title');
   const navTitle = document.querySelector('.nav-title');
   const topbar = document.querySelector('.topbar');
-  if (largeTitle && navTitle && topbar && 'IntersectionObserver' in window) {
-    const apply = (visible) => {
-      document.documentElement.classList.toggle('compact-title', !visible);
-    };
-    const observer = new IntersectionObserver((entries) => {
-      apply(entries[0].isIntersecting);
-    }, {
-      threshold: 0,
-      rootMargin: `-${Math.ceil(topbar.getBoundingClientRect().bottom)}px 0px 0px 0px`,
-    });
-    observer.observe(largeTitle);
+  if (largeTitle && navTitle && topbar) {
+    const root = document.documentElement;
+    let frame = 0;
+
+    function updateTitle() {
+      frame = 0;
+      if (root.classList.contains('drawer-open')) return;
+      const titleBottom = largeTitle.getBoundingClientRect().bottom;
+      const barBottom = topbar.getBoundingClientRect().bottom;
+      root.classList.toggle('compact-title', titleBottom <= barBottom);
+    }
+
+    function scheduleTitleUpdate() {
+      if (!frame) frame = requestAnimationFrame(updateTitle);
+    }
+
+    window.addEventListener('scroll', scheduleTitleUpdate, { passive: true });
+    window.addEventListener('resize', scheduleTitleUpdate);
+    window.addEventListener('pageshow', scheduleTitleUpdate);
+    if ('ResizeObserver' in window) {
+      const observer = new ResizeObserver(scheduleTitleUpdate);
+      observer.observe(topbar);
+      observer.observe(largeTitle);
+    }
+    scheduleTitleUpdate();
   }
 })();
