@@ -11,10 +11,11 @@ Daily News (每日资讯站) is a public, mobile-first site for a daily AI morni
 ## Features
 
 - A home page catalog organized by coverage date
+- Opening the site takes you to today's issue in the Asia/Shanghai time zone, or to the latest published day if today's page is not up yet
 - One page per day, with three sections: the morning briefing, in-depth reads, and Grok Bot updates
 - Items collapsed by default, so you can scan titles and a one-line summary, then open only what you need
 - A fixed bottom bar on day pages to jump between the three sections without leaving the page
-- A date drawer from the badge in the top-left corner, so you can switch days without opening a separate catalog page
+- A date drawer from the catalog button in the top-left corner, so you can switch days without opening a separate catalog page
 - Add to Home Screen on iPhone to use it as a standalone web app
 - Plain static HTML, CSS, and a little JavaScript: no build step, no bundler, and no external fonts, scripts, or analytics
 
@@ -24,7 +25,7 @@ Open the [live site](https://timxinyao.github.io/daily-briefs/) in a browser.
 
 On iPhone, open the site in Safari, tap Share, then Add to Home Screen. The home screen name is 每日资讯站.
 
-Tap the badge in the top-left corner to open the date list. On a day page, use **早报**, **深读**, and **Grok Bot** at the bottom to scroll to that section. Use **全部展开** / **全部收起** in the top bar to expand or collapse every item.
+The site root opens today's page, or the latest published day if today has not been published yet. Tap **目录** in the top-left corner to open the date list. On a day page, use **早报**, **深读**, and **Grok Bot** at the bottom to scroll to that section. Use **全部展开** / **全部收起** in the top bar to expand or collapse every item.
 
 ## Running locally
 
@@ -33,13 +34,13 @@ git clone https://github.com/timxinyao/daily-briefs.git
 cd daily-briefs
 ```
 
-You can open `index.html` directly in a browser, or serve the folder:
+You can open `index.html` directly in a browser to browse the catalog (the automatic redirect is skipped on the `file:` protocol), or serve the folder:
 
 ```bash
 python3 -m http.server 8080
 ```
 
-Then visit [http://127.0.0.1:8080/](http://127.0.0.1:8080/).
+Then visit [http://127.0.0.1:8080/](http://127.0.0.1:8080/). A local server follows the same rule as the live site: the root opens today's page, or the latest published day if today is missing.
 
 ## Adding a day
 
