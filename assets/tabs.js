@@ -26,8 +26,8 @@
   }
 
   function hasVisibleHeading(item, line) {
-    const heading = item.section.querySelector('h2') || item.section;
-    const bounds = heading.getBoundingClientRect();
+    // Section headings are visually hidden; use the section itself.
+    const bounds = item.section.getBoundingClientRect();
     return bounds.bottom > line && bounds.top < tabbar.getBoundingClientRect().top;
   }
 

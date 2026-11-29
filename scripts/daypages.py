@@ -174,6 +174,19 @@ def counts_label(data: dict) -> str:
     return f"早报 {morning} 条 · 深读 {depth} 篇 · Grok Bot {grok} 条"
 
 
+def counts_html(data: dict) -> str:
+    morning = count_numbered(data["morning"]["items"])
+    depth = count_numbered(data["depth"]["items"])
+    grok = sum(count_numbered(group["items"]) for group in data["grokbot"]["groups"])
+    return (
+        f'<span class="count"><span class="count-num">{morning}</span> 条</span>'
+        '<span class="count-sep" aria-hidden="true">·</span>'
+        f'<span class="count"><span class="count-num">{depth}</span> 篇</span>'
+        '<span class="count-sep" aria-hidden="true">·</span>'
+        f'<span class="count"><span class="count-num">{grok}</span> 条</span>'
+    )
+
+
 def iter_data_files(data_dir: Path = DATA_DIR) -> list[Path]:
     return sorted(
         path for path in data_dir.glob("*.json") if DAY_FILE_RE.match(path.name)
@@ -226,6 +239,8 @@ def render_content(data: dict) -> str:
     grokbot = data["grokbot"]
 
     chunks = ['      <section id="morning">', '        <h2>早报</h2>']
+    list_html, _ = _render_item_list(morning["items"])
+    chunks.append(list_html)
     if morning["coverage_note"].strip():
         chunks.extend([
             '        <details class="coverage-note">',
@@ -233,8 +248,6 @@ def render_content(data: dict) -> str:
             f'          <p class="lede">{morning["coverage_note"]}</p>',
             '        </details>',
         ])
-    list_html, _ = _render_item_list(morning["items"])
-    chunks.append(list_html)
     chunks.append("      </section>")
     chunks.append("")
     chunks.append('      <section id="depth">')
@@ -261,9 +274,13 @@ def render_content(data: dict) -> str:
 def render_day(data: dict, template: str) -> str:
     day = parse_iso_date(data["date"])
     html = template
+    month_day = f"{day.month}月{day.day}日"
     html = html.replace("{{title_date}}", escape(title_date(data["date"])))
-    html = html.replace("{{nav_date}}", f"{day.month}月{day.day}日")
-    html = html.replace("{{counts}}", escape(counts_label(data)))
+    html = html.replace("{{title_year}}", f"{day.year}年")
+    html = html.replace("{{title_md}}", month_day)
+    html = html.replace("{{nav_date}}", month_day)
+    html = html.replace("{{counts_label}}", escape(counts_label(data)))
+    html = html.replace("{{counts}}", counts_html(data))
     content = render_content(data)
     if "{{content}}" not in html:
         raise DayPageError("templates/day.html is missing {{content}}")

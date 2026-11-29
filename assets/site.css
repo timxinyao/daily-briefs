@@ -1,11 +1,11 @@
 :root {
   --tint: #FF6B35;
-  --label: #1C1C1E;
-  --secondary: #8E8E93;
+  --label: #1A1814;
+  --secondary: #8A847C;
   --paper: #F6F4F0;
   --group: #FFFFFF;
-  --separator: rgba(60, 60, 67, 0.12);
-  --separator-solid: #E5E5EA;
+  --separator: rgba(40, 32, 24, 0.10);
+  --separator-solid: #E8E4DE;
   --hairline: 1px;
 
   --measure: 40rem;
@@ -29,6 +29,8 @@
   --tabbar-height: calc(var(--tab-size) + var(--safe-bottom));
   --motion-curve: cubic-bezier(0.32, 0.72, 0, 1);
   --motion-fast: 180ms;
+  --press-in: 100ms;
+  --press-out: 200ms;
 }
 @media (min-resolution: 2dppx) {
   :root { --hairline: 0.5px; }
@@ -127,10 +129,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   color: var(--label);
   cursor: pointer;
   appearance: none;
-  transition: background-color var(--motion-fast) var(--motion-curve);
-}
-.bar-btn:active, .tabbar a:active, .archive-row:active, .item > summary:active {
-  background-color: var(--separator-solid);
 }
 .bar-icon {
   width: var(--bar-icon-size);
@@ -157,22 +155,32 @@ html.compact-title .nav-title { opacity: 1; }
 
 .wrap { padding-bottom: calc(28px + var(--safe-bottom)); }
 .day-page .wrap { padding-bottom: calc(28px + var(--tabbar-height)); }
-.masthead { padding: 24px 0 4px; }
+.masthead { padding: 12px 0 0; }
 .large-title {
   margin: 0;
-  font-size: 34px;
+  font-size: 28px;
   font-weight: 600;
-  line-height: 1.18;
-  letter-spacing: 0;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
 }
-/* Offset the date's leading digit side bearing while keeping its box on the axis. */
+.archive-title { white-space: nowrap; }
+/* Offset the month-day's leading digit side bearing while keeping its box on the axis. */
 .day-page .large-title { text-indent: -0.05em; }
-.counts, .archive-intro {
-  margin: 8px 0 0;
-  font-size: 13px;
+.title-year, .title-md { display: block; }
+.title-year {
+  margin-bottom: 3px;
+  color: var(--secondary);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.08em;
+  text-indent: 0;
+}
+.archive-intro {
+  margin: 4px 0 0;
+  font-size: 15px;
   color: var(--secondary);
 }
-.archive-intro { font-size: 15px; }
 
 /* Extend the white group around the text axis. Rows all use the same internal inset. */
 .item-list, .archive-list {
@@ -182,7 +190,7 @@ html.compact-title .nav-title { opacity: 1; }
   background: var(--group);
 }
 .archive-list {
-  margin-block: 16px 0;
+  margin-block: 12px 0;
   padding: 0;
   list-style: none;
 }
@@ -191,7 +199,6 @@ html.compact-title .nav-title { opacity: 1; }
   display: flex;
   gap: var(--number-gap);
   min-height: var(--control-size);
-  transition: background-color var(--motion-fast) var(--motion-curve);
 }
 .archive-row {
   align-items: center;
@@ -208,6 +215,8 @@ html.compact-title .nav-title { opacity: 1; }
 .archive-date {
   display: block;
   font-size: 17px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
 }
 .archive-counts {
   display: block;
@@ -218,36 +227,56 @@ html.compact-title .nav-title { opacity: 1; }
 .archive-row[aria-current="page"] .archive-date { color: var(--tint); }
 .archive-row .chevron { margin-block-start: 0; }
 
-.day-page main > section { padding-top: 28px; }
-.day-page main > section > h2, .group-title {
+.day-page main > section { padding-top: 12px; }
+.day-page main > section + section {
+  margin-top: 4px;
+  padding-top: 20px;
+  border-top: var(--hairline) solid var(--separator);
+}
+/* Tab labels already name these sections; keep the headings for assistive tech only. */
+.day-page main > section > h2 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.group-title {
   margin: 0 0 8px;
   font-size: 13px;
   font-weight: 600;
   color: var(--secondary);
 }
 .lede {
-  margin: 0 0 12px;
-  font-size: 15px;
-  line-height: 1.5;
+  margin: 0 0 10px;
+  color: var(--secondary);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.45;
 }
 .item-list + .group-title { margin-top: 16px; }
+.lede + .group-title { margin-top: 20px; }
 
-.coverage-note { margin: -8px 0 4px; }
+.coverage-note { margin: 8px 0 0; }
 .coverage-note > summary {
   list-style: none;
-  display: inline-flex;
+  display: flex;
+  width: fit-content;
   align-items: center;
   gap: 8px;
-  min-height: var(--control-size);
-  padding-right: 10px;
+  min-height: 28px;
+  padding: 0 10px 0 0;
   cursor: pointer;
   font-size: 13px;
   color: var(--secondary);
-  transition: color var(--motion-fast) var(--motion-curve);
 }
-.coverage-note > summary:active, .coverage-note > summary:focus-visible { color: var(--label); }
+.coverage-note > summary:focus-visible { color: var(--label); }
 .coverage-note > summary .chevron { margin-block-start: 0; }
-.coverage-note > .lede { margin-bottom: 12px; }
+.coverage-note > .lede { margin: 4px 0 0; }
 
 .item > summary {
   list-style: none;
@@ -271,8 +300,10 @@ html.compact-title .nav-title { opacity: 1; }
 .item-title {
   display: block;
   font-size: 17px;
-  line-height: 1.3;
+  font-weight: 500;
+  line-height: 1.28;
   overflow-wrap: anywhere;
+  text-wrap: pretty;
 }
 .blurb {
   display: -webkit-box;
@@ -280,10 +311,11 @@ html.compact-title .nav-title { opacity: 1; }
   -webkit-line-clamp: 2;
   line-clamp: 2;
   overflow: hidden;
-  margin-top: 3px;
+  margin-top: 4px;
   font-size: 15px;
   line-height: 1.4;
   color: var(--secondary);
+  text-wrap: pretty;
 }
 .item[open] > summary .blurb { display: none; }
 .chevron {
@@ -392,7 +424,6 @@ details[open] > summary .chevron { transform: rotate(45deg); }
   font-size: 10px;
   font-weight: 600;
   line-height: 1;
-  transition: background-color var(--motion-fast) var(--motion-curve);
 }
 .tabbar a[aria-current="true"] { color: var(--tint); }
 .tab-icon {
@@ -442,8 +473,39 @@ details[open] > summary .chevron { transform: rotate(45deg); }
   from { opacity: 0; }
   to { opacity: 1; }
 }
+:where(a[href], button, summary) {
+  --press-duration: var(--press-out);
+  transition: background-color var(--press-duration) var(--motion-curve);
+}
+:where(a[href], button, summary).is-pressed {
+  --press-duration: var(--press-in);
+  background-color: var(--separator-solid);
+}
+.bar-btn.is-refreshing { background-color: var(--separator-solid); }
+.wrap.is-refreshing { animation: refresh-out 200ms var(--motion-curve) both; }
+@keyframes refresh-out {
+  from { opacity: 1; }
+  to { opacity: 0.45; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .bar-icon, .tab-icon { transition: transform var(--press-duration) var(--motion-curve); }
+  .is-pressed > :is(.bar-icon, .tab-icon) { transform: scale(0.92); }
+  .bar-btn.is-refreshing .bar-icon > path {
+    transform-origin: center;
+    transform-box: view-box;
+    animation: refresh-spin 320ms linear both;
+  }
+  .wrap.is-refreshed { animation: refresh-in 240ms var(--motion-curve) both; }
+}
+@keyframes refresh-spin { to { transform: rotate(1turn); } }
+@keyframes refresh-in {
+  from { opacity: 0.55; }
+  to { opacity: 1; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .item[open] > .entry-body, .coverage-note[open] > .lede { animation: none; }
-  .bar-btn, .nav-title, .archive-row, .tabbar a,
-  .item > summary, .coverage-note > summary, .chevron { transition: none; }
+  .nav-title, .chevron { transition: none; }
+  .wrap.is-refreshing { animation-duration: 100ms; }
 }
