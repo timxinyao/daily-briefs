@@ -106,10 +106,10 @@ def validate_day(data: dict, *, source: Path | None = None) -> None:
     if source is not None:
         if not DAY_FILE_RE.match(source.name):
             raise DayPageError(
-                f"{source.name} must be named YYYY-MM-DD.json to match the coverage date"
+                f"{source.name} must be named YYYY-MM-DD.json to match the publish date (date field)"
             )
         if source.stem != date_str:
-            raise DayPageError(f"date {date_str} does not match file name {source.name}")
+            raise DayPageError(f"Publish date (date field) {date_str} does not match file name {source.name}")
 
     morning = _expect_dict(data.get("morning"), "morning")
     _unexpected(morning, {"heading", "coverage_note", "items"}, "morning")
@@ -326,11 +326,16 @@ def _parse_archive_rows(list_html: str) -> list[dict]:
     return rows
 
 
-def upsert_index(data: dict, *, index_path: Path = INDEX_PATH) -> bool:
+def _read_archive(index_path: Path) -> tuple[str, re.Match[str]]:
     html = index_path.read_text(encoding="utf-8")
     match = ARCHIVE_LIST_RE.search(html)
     if not match:
         raise DayPageError(f"{index_path} is missing ul.archive-list#archive")
+    return html, match
+
+
+def upsert_index(data: dict, *, index_path: Path = INDEX_PATH) -> bool:
+    html, match = _read_archive(index_path)
     rows = _parse_archive_rows(match.group(2))
     date_str = data["date"]
     counts = counts_label(data)
@@ -342,7 +347,11 @@ def upsert_index(data: dict, *, index_path: Path = INDEX_PATH) -> bool:
             break
     if not found:
         rows.append({"date": date_str, "counts": counts})
-    rows.sort(key=lambda row: row["date"], reverse=True)
+    return _write_archive(index_path, html, match, rows)
+
+
+def _write_archive(index_path: Path, html: str, match: re.Match[str], rows: list[dict]) -> bool:
+    rows = sorted(rows, key=lambda row: row["date"], reverse=True)
     inner = "\n" + "\n".join(_archive_row(row["date"], row["counts"]) for row in rows) + "\n      "
     new_list = match.group(1) + inner + match.group(3)
     new_html = html[: match.start()] + new_list + html[match.end() :]
@@ -350,6 +359,16 @@ def upsert_index(data: dict, *, index_path: Path = INDEX_PATH) -> bool:
         return False
     index_path.write_text(new_html, encoding="utf-8")
     return True
+
+
+def rebuild_index(*, data_dir: Path = DATA_DIR, index_path: Path = INDEX_PATH) -> bool:
+    """Regenerate the catalog from dated data files, dropping stale rows."""
+    html, match = _read_archive(index_path)
+    rows = []
+    for path in iter_data_files(data_dir):
+        data = load_day(path)
+        rows.append({"date": data["date"], "counts": counts_label(data)})
+    return _write_archive(index_path, html, match, rows)
 
 
 def publish_day(path: Path) -> dict:

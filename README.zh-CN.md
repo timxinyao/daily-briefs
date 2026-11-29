@@ -4,14 +4,14 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-每日资讯站是一个面向手机阅读的公开站点，发布每日 AI 早报、深读和 Grok Bot 动态。每一期对应上海时区前一个自然日（覆盖日），页面上的正文是当日交付的原文，不会为上网而改写。
+每日资讯站是一个面向手机阅读的公开站点，发布每日 AI 早报、深读和 Grok Bot 动态。每一期以亚洲／上海时区（`Asia/Shanghai`）的发布日期标识，采集范围仍是该时区前一个完整的自然日；页面上的正文是当日交付的原文，不会为上网而改写。
 
 **在线地址：** [https://timxinyao.github.io/daily-briefs/](https://timxinyao.github.io/daily-briefs/)
 
 ## 功能
 
-- 首页按覆盖日排列目录
-- 打开站点时会进入上海时区当天的日页；如果当天尚未发布，则进入最近已发布的一天
+- 首页按发布日期排列目录
+- 打开站点时会进入发布日期为上海时区今天的日页；如果今天尚未发布，则进入最近已发布的一期
 - 每天一页，包含三个栏目：早报、深读、Grok Bot 动态
 - 条目默认收起，先看标题和一行提要，再按需展开
 - 早报的采集说明仍保留在日页中，放在「采集说明」下，默认收起，点击后才显示
@@ -46,9 +46,9 @@ python3 -m http.server 8080
 
 ## 每日发布
 
-日常发布只需要为当天的覆盖日撰写内容，不必手改模板、样式或日页框架。
+日常发布的采集范围仍是上海时区的前一个完整自然日，不必手改模板、样式或日页框架。
 
-1. 按上海时区的覆盖日（不要用发布当天的日期）撰写 `data/YYYY-MM-DD.json`，字段以 `data/day.schema.json` 为准，完整示例见 `data/day.example.json`；发布前请另存为 `data/YYYY-MM-DD.json`，因为命令要求文件名与覆盖日一致。把早报采集说明写在 `morning.coverage_note` 里（HTML），它会出现在默认关闭的「采集说明」中。条目标题和提要用纯文本，正文用 HTML，以便一次性放入终稿和链接，不必再改写一遍。
+1. 撰写 `data/YYYY-MM-DD.json` 时，文件名和 `date` 字段均使用发布日期（上海时区的今天）。字段以 `data/day.schema.json` 为准，完整示例见 `data/day.example.json`。把早报采集说明写在 `morning.coverage_note` 里（HTML），它会出现在默认关闭的「采集说明」中。`grokbot.lede` 也描述覆盖时段，而不是发布日期。条目标题和提要用纯文本，正文用 HTML，以便一次性放入终稿和链接，不必再改写一遍。
 2. 在仓库根目录运行：
 
 ```bash
@@ -68,7 +68,7 @@ python3 scripts/build-days.py
 
 | 字段 | 作用 |
 | --- | --- |
-| `date` | 覆盖日，`YYYY-MM-DD`，须与文件名一致。 |
+| `date` | 上海时区的发布日期，`YYYY-MM-DD`，须与文件名一致。 |
 | `morning.coverage_note` | 采集说明，HTML，默认收在「采集说明」里。 |
 | `morning.items` | 早报条目。 |
 | `depth.lede` | 深读栏目下的短导语，HTML。 |
@@ -81,9 +81,9 @@ python3 scripts/build-days.py
 ## 目录结构
 
 ```
-index.html              首页目录（已发布日期的唯一数据来源）
-days/                   按覆盖日生成的日页
-data/                   日页内容（YYYY-MM-DD.json）和 JSON 模式
+index.html              首页目录，按发布日期排列
+days/                   按发布日期生成的日页
+data/                   日页内容（文件名 YYYY-MM-DD.json 使用发布日期）和 JSON 模式
 templates/day.html      共用的日页模板
 scripts/publish-day.py  每日发布：校验、生成一页、更新目录
 scripts/build-days.py   模板变更后重新生成全部日页

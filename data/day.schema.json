@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://timxinyao.github.io/daily-briefs/data/day.schema.json",
   "title": "每日资讯站 day content",
-  "description": "Coverage-date content for one day page. Chrome lives in templates/day.html; this file is text and HTML only.",
+  "description": "Content for one day page, identified by its Asia/Shanghai publish date (YYYY-MM-DD), which must match the file name. Collection covers the previous full Shanghai calendar day, as described in morning.coverage_note and grokbot.lede. Chrome lives in templates/day.html; this file is text and HTML only.",
   "type": "object",
   "additionalProperties": false,
   "required": ["date", "morning", "depth", "grokbot"],
@@ -10,7 +10,7 @@
     "date": {
       "type": "string",
       "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
-      "description": "Coverage date in Asia/Shanghai, YYYY-MM-DD. Must match the file name."
+      "description": "Publish date in Asia/Shanghai, YYYY-MM-DD. Must match the file name."
     },
     "morning": {
       "type": "object",

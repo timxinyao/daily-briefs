@@ -10,8 +10,8 @@ Daily News (每日资讯站) is a public, mobile-first site for a daily AI morni
 
 ## Features
 
-- A home page catalog organized by coverage date
-- Opening the site takes you to today's issue in the Asia/Shanghai time zone, or to the latest published day if today's page is not up yet
+- A home page catalog organized by publish date
+- Opening the site takes you to the issue dated today in Asia/Shanghai, or to the latest published issue if today's is not up yet
 - One page per day, with three sections: the morning briefing, in-depth reads, and Grok Bot updates
 - Items collapsed by default, so you can scan titles and a one-line summary, then open only what you need
 - The morning collection note is kept on the day page, collapsed under **采集说明** until you open it
@@ -46,9 +46,9 @@ Then visit [http://127.0.0.1:8080/](http://127.0.0.1:8080/). A local server foll
 
 ## Daily publish
 
-A daily run should only author content for that coverage date. Do not hand-edit the template, stylesheet, or day-page chrome.
+A daily run covers the previous full calendar day in Asia/Shanghai. Do not hand-edit the template, stylesheet, or day-page chrome.
 
-1. Write `data/YYYY-MM-DD.json` for the coverage date in Asia/Shanghai (not the date the issue is published). Follow `data/day.schema.json`. A short filled-in example is in `data/day.example.json`; save it as `data/YYYY-MM-DD.json` before publishing, because the command requires the file name to match the coverage date. Put the morning collection note in `morning.coverage_note` as HTML; it lands in the closed **采集说明** disclosure. Keep item titles and blurbs as plain text, and item bodies as HTML so the final copy and links can be placed without a second rewrite.
+1. Write `data/YYYY-MM-DD.json` using the publish date (today in Asia/Shanghai) for both the file name and the `date` field. Follow `data/day.schema.json`; see `data/day.example.json` for a filled-in example. Put the morning collection note in `morning.coverage_note` as HTML; it lands in the closed **采集说明** disclosure. `grokbot.lede` also describes the coverage window, not the publish date. Keep item titles and blurbs as plain text, and item bodies as HTML so the final copy and links can be placed without a second rewrite.
 2. From the repository root, run:
 
 ```bash
@@ -68,7 +68,7 @@ python3 scripts/build-days.py
 
 | Field | Role |
 | --- | --- |
-| `date` | Coverage date, `YYYY-MM-DD`. Must match the file name. |
+| `date` | Publish date in Asia/Shanghai, `YYYY-MM-DD`. Must match the file name. |
 | `morning.coverage_note` | Collection/process note, HTML, collapsed under **采集说明**. |
 | `morning.items` | Morning briefing items. |
 | `depth.lede` | Short HTML lede under 深读. |
@@ -81,9 +81,9 @@ Each item has `title`, optional `blurb`, and `body` (HTML). Set `"numbered": fal
 ## Repository layout
 
 ```
-index.html              Home page catalog (source of truth for published dates)
-days/                   Generated HTML, one page per coverage date
-data/                   Day content (YYYY-MM-DD.json) and the JSON schema
+index.html              Home page catalog, ordered by publish date
+days/                   Generated HTML, one page per publish date
+data/                   Day content (publish date in YYYY-MM-DD.json) and the JSON schema
 templates/day.html      Shared day-page layout
 scripts/publish-day.py  Daily publish: validate, generate one page, update the catalog
 scripts/build-days.py   Rebuild every day page after a template change

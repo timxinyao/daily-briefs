@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="zh-CN" class="day-page">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F6F4F0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="每日资讯站">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>每日资讯站 · 2026年11月29日</title>
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/drawer.js" defer></script>
+  <script src="../assets/tabs.js" defer></script>
+  <script src="../assets/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand bar-btn" href="../index.html" aria-label="打开目录">
+        <svg class="bar-icon" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+          <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M1 6h19M1 11h19M1 16h13"/>
+        </svg>
+      </a>
+      <div class="nav-title" aria-hidden="true">11月29日</div>
+      <div class="top-actions">
+        <button type="button" id="toggle-expand" class="bar-btn" hidden aria-label="全部展开">
+          <svg class="bar-icon icon-expand" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 8 11 3 16 8M6 14 11 19 16 14"/>
+          </svg>
+          <svg class="bar-icon icon-collapse" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" hidden>
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 5 11 10 16 5M6 17 11 12 16 17"/>
+          </svg>
+        </button>
+        <button type="button" class="bar-btn" data-action="refresh" hidden aria-label="刷新">
+          <svg class="bar-icon" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M17 7.8A7.5 7.5 0 1 0 18 12M17 3.8V8h4"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="masthead">
+      <h1 class="large-title">
+        <span class="title-year">2026年</span>
+        <span class="title-md">11月29日</span>
+      </h1>
+    </div>
+    <main>
+      <section id="morning">
+        <h2>早报</h2>
+        <div class="item-list">
+          <details class="item has-num">
+            <summary>
+              <span class="num">01</span>
+              <span class="summary-text"><span class="item-title">Liquid AI d1.3-ultra：AA 决策指数得 76 分，并列第一</span><span class="blurb">Artificial Analysis（AA）公布 d1.3-ultra 的评测结果。其模型页列出 Decision Index 76 分、27 个模型中第 1</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <ul>
+                <li>Artificial Analysis（AA）公布 d1.3-ultra 的评测结果。其模型页列出 Decision Index <strong>76 分、27 个模型中第 1</strong>；AA 官方帖说明，它与 Bison 31B 并列，比 d1.2-ultra 高 1 分。</li>
+                <li>模型页列出的上下文为 <strong>66k</strong>，每任务耗时 <strong>191 毫秒</strong>，支持文本和图像输入。AA 原帖写的是 <strong>64K</strong> 上下文，这里采用模型页数值，并保留两处差异。</li>
+                <li>分项成绩按 AA 官方帖口径：AA-Paperclip <strong>77 分</strong>，AA-Omniscience-Decision <strong>66 分</strong>。这些是 AA 的评测结果；本次取得的 Liquid 官方文档仍只列 d1.2、d1.2-ultra，尚未列出 d1.3-ultra 的同款发布说明。</li>
+              </ul>
+              <p class="source">来源：<a href="https://artificialanalysis.ai/decision-models/d1-3-ultra" target="_blank" rel="noopener">AA 模型页</a> · <a href="https://x.com/ArtificialAnlys/status/2126382006506332456" target="_blank" rel="noopener">AA 官方评测帖</a> · <a href="https://docs.liquid.ai/api/models" target="_blank" rel="noopener">Liquid 模型文档</a></p>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">02</span>
+              <span class="summary-text"><span class="item-title">Antigravity 维护者确认：自定义 Agent 按更高费率扣减配额</span><span class="blurb">维护者 yaoshengzhe 在窗口内回复 GitHub issue #1890，称这一行为是“intentional, not a regression”（</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <ul>
+                <li>维护者 yaoshengzhe 在窗口内回复 GitHub issue #1890，称这一行为是“<strong>intentional, not a regression</strong>”（有意如此，并非回归缺陷）。适用范围包括 <code>.agents/agents/*</code>、插件 Agent 及其子 Agent；默认 Agent 和内置 Agent 保持不变。</li>
+                <li>issue 报告者测得：同一自定义 Agent 在 <strong>1.5.17</strong> 中，每 token 的配额消耗是 <strong>1.5.16 的 4.00 倍</strong>。这个倍率来自报告者测量，维护者回复只确认“高于默认 Agent”，没有公布统一的四倍倍率。</li>
+                <li>维护者给出的标准费率用法是：运行时不加 <code>--agent</code>，将指令放入 <code>AGENTS.md</code>、<code>GEMINI.md</code> 或 skills。另据窗口内版本汇总，CLI 的 <strong>v1.5.13 至 v1.5.18 共 6 个版本</strong>包含自动压缩阈值控制；铁锤人将 Neon 错误归因于桌面端压缩阈值过低，仍属<strong>推断</strong>。</li>
+              </ul>
+              <p class="source">来源：<a href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank" rel="noopener">官方 issue 与维护者回复</a> · <a href="https://x.com/lxfater/status/2126635997047783578" target="_blank" rel="noopener">铁锤人转述</a> · <a href="https://x.com/i/article/2126410111740694528" target="_blank" rel="noopener">CLI 六个版本的更新汇总</a></p>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">03</span>
+              <span class="summary-text"><span class="item-title">MopMonk 安全模型公开：ExploitGym 成绩为 24.2%</span><span class="blurb">MopMonk-DS-1.0-Preview 基于 DeepSeek V4.1 Flash，面向网络安全任务进行专项后训练。官方 X 预告发布于上海时间 11 </span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <ul>
+                <li>MopMonk-DS-1.0-Preview 基于 <strong>DeepSeek V4.1 Flash</strong>，面向网络安全任务进行专项后训练。官方 X 预告发布于上海时间 <strong>11 月 27 日</strong>；GitHub 仓库创建于 <strong>11 月 28 日</strong>，本期首次写入。</li>
+                <li>官方 README 列出：在覆盖 <strong>869 个 userspace、V8 和 kernel 目标</strong>的 ExploitGym 上，模型成绩为 <strong>24.2%</strong>，基座为 <strong>15.3%</strong>。官方所称 <strong>58% 是相对增幅</strong>；铁锤人的“涨了 58%”应按这一含义理解，不能写成增加 58 个百分点。</li>
+                <li>这些是项目方公布的基准结果。README 注明采用 BF16/FP32 服务精度，并设置累计会话生成预算；比较和复测时需保持这些条件一致。本条仅报道模型与公开成绩，不展开漏洞利用方法。</li>
+              </ul>
+              <p class="source">来源：<a href="https://github.com/MopMonkAI/MopMonk-DS-1.0-Preview" target="_blank" rel="noopener">官方仓库与基准表</a> · <a href="https://x.com/MopMonkAI/status/2126259944718749956" target="_blank" rel="noopener">官方 X 预告</a> · <a href="https://x.com/lxfater/status/2126606469437215115" target="_blank" rel="noopener">铁锤人线索帖</a></p>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">04</span>
+              <span class="summary-text"><span class="item-title">蚂蚁 Ming-Image-0.2-Design：6B 设计图像模型，采用 MIT 许可</span><span class="blurb">Gorden 在窗口内介绍了 inclusionAI 的 Ming-Image-0.2-Design。模型卡确认它是 6B 参数的 DiT 模型，采用 MIT </span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <ul>
+                <li>Gorden 在窗口内介绍了 inclusionAI 的 Ming-Image-0.2-Design。模型卡确认它是 <strong>6B 参数的 DiT 模型</strong>，采用 <strong>MIT 许可证</strong>，重点改善复杂构图、光照和文字渲染。</li>
+                <li>Hugging Face 页面创建于 <strong>11 月 25 日</strong>、最近修改于 <strong>11 月 26 日</strong>，均早于本期窗口。因此，这是窗口内订阅源首次提到的模型，不是 11 月 28 日新发布。</li>
+                <li>模型卡称，11 月 23 日的初步评测显示其位居 AA 开源权重文生图总榜第一；本次未核对实时榜单，该排名保留为模型卡自述。Gorden 所说“没有任何护栏”属于作者评价，模型卡未见这一表述。</li>
+              </ul>
+              <p class="source">来源：<a href="https://huggingface.co/inclusionAI/Ming-Image-0.2-Design" target="_blank" rel="noopener">官方模型卡</a> · <a href="https://huggingface.co/spaces/inclusionAI/ming-image-0-2-design" target="_blank" rel="noopener">官方在线体验</a> · <a href="https://x.com/Gorden_Sun/status/2126347428031045979" target="_blank" rel="noopener">Gorden 原帖</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>
+              <span class="summary-text"><span class="item-title">源统计</span><span class="blurb">主简报 4 条，另发 Article 摘要 1 篇；扫过 17 个订阅源，合计 5/17。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p><strong>源统计：</strong>本期主简报 4 条、另发 Article 摘要 1 篇，共入选 <strong>5 项</strong>；扫过 <strong>17 个订阅源</strong>，入选／订阅比为 <strong>5／17，约 29.4%</strong>。每项只归一位主线索源，交叉引用不重复计数。</p>
+              <table>
+              <tr><th>贡献条数／源</th><th>固定订阅源</th></tr>
+              <tr><td>2</td><td>铁锤人</td></tr>
+              <tr><td>各 1</td><td>Artificial Analysis、Gorden、杰克·克拉克</td></tr>
+              <tr><td>各 0，有帖但未入选</td><td>歸藏、橘AI、宝玉、向阳乔木、GitHub Daily、Andrew Ambrosino、伊森·莫利克、Min Choi</td></tr>
+              <tr><td>各 0，窗口内无帖</td><td>卡兹克、卡尔的AI沃茨、Tibo、西蒙·威利森、Ben Tossell</td></tr>
+              </table>
+              <p>AA 和杰克·克拉克提供直接一手材料；铁锤人、Gorden 的线索经官方材料核对后入选。补充线索中，宝玉、铁锤人对克拉克文章的引用已合并。Andrew 的 2 条回复只计 1 个源，未提供产品更新；GitHub Daily 工具介绍、未完整观看的视频及缺少一手证据的争议不单独凑条。赛博禅心没读到，不计入上述 5 个空转源。</p>
+            </div>
+          </details>
+        </div>
+        <details class="coverage-note">
+          <summary>采集说明<span class="chevron" aria-hidden="true"></span></summary>
+          <p class="lede">覆盖上海时间 11 月 28 日全日（UTC 11 月 27 日 16:00—28 日 16:00）；17 个固定订阅源已采完，入选内容已按官方页、官方 issue 或作者原帖核对。6 条视频均未完整观看，本期不另发视频摘要；赛博禅心没读到，不计作已扫空转。本期主简报保留 4 条，另发杰克·克拉克的 X Article 摘要。</p>
+        </details>
+      </section>
+
+      <section id="depth">
+        <h2>深读</h2>
+        <p class="lede">另发 <strong>1 篇新 Article 深读</strong>。</p>
+        <div class="item-list">
+          <details class="item has-num">
+            <summary>
+              <span class="num">01</span>
+              <span class="summary-text"><span class="item-title">杰克·克拉克：当机器加速科研，人类如何理解它的成果？</span><span class="blurb">杰克·克拉克在一篇真正的 X Article《Machine architecture and the objectivity crisis of Machin</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p>杰克·克拉克在一篇真正的 <strong>X Article</strong>《Machine architecture and the objectivity crisis of Machine Hermeneutics》中提出：AI 加速科学发现后，人类可能需要投入更多精力理解机器产出的成果，由此形成一个新领域，称为“机器诠释学”（Machine Hermeneutics）。</p>
+              <p><strong>作者观点：理解成果可能成为新的瓶颈。</strong> 克拉克关心的是，人能否解释其中的概念、推理链条和实验依据。他估计，人类理解某些机器生成的数学论文，可能需要耗费机器生成时间的<strong>几十倍乃至几百倍</strong>。这是作者的估计，文中没有给出系统测量结果。</p>
+              <p>为展开这个问题，他引用了自己在 Import AI 第 482 期中写的一个<strong>设定于 2033 年的虚构故事</strong>。故事里，机器设计的新成果必须先得到人类充分解释，才能投入使用。随着发现越来越复杂，人们建造巨大的“教学建筑”，用空间、形状和感官体验帮助研究者理解机器科学。</p>
+              <p>故事最后提出了另一层疑问：这些建筑究竟是在帮助人类理解机器的成果，还是也在让人逐渐按照机器的方式思考？文中的协议、建筑、理解效率改善及相关学科发展，都属于小说设定，并非已发生的事件或实验结果。</p>
+              <p>克拉克还把“奇点已经开始”列为创作灵感之一。这是他的判断；他在后续回复中说明，自己已在 <strong>10 月的 IMF 演讲</strong>中表达过相关看法，并非本篇首次提出。</p>
+              <p>原文：<a href="https://x.com/i/article/2126379730517864448" target="_blank" rel="noopener">阅读 X Article 全文</a> · <a href="https://x.com/jackclarkSF/status/2126380579512057911" target="_blank" rel="noopener">作者发布帖</a> · <a href="https://x.com/jackclarkSF/status/2126402032802353575" target="_blank" rel="noopener">关于 10 月演讲的补充回复</a></p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section id="grokbot">
+        <h2>Grok Bot</h2>
+        <p class="lede">覆盖时间：上海时区 11 月 28 日 <span class="nowrap">00:00–24:00</span>。</p>
+        <p class="group-title">官方与团队更新</p>
+        <div class="item-list">
+          <details class="item has-num">
+            <summary>
+              <span class="num">01</span>
+              <span class="summary-text"><span class="item-title">马斯克回应使用限额：高用量升级流程需要简化</span><span class="blurb">马斯克回复用户对 Grok Bot 使用限额的反馈时表示，负毛利业务无法持续扩张；Muse 定位个人助手，而规模化经营公司需要更重的 AI 能力。如果 Grok</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <ul>
+                <li>马斯克回复用户对 Grok Bot 使用限额的反馈时表示，负毛利业务无法持续扩张；Muse 定位个人助手，而规模化经营公司需要更重的 AI 能力。如果 Grok Bots 能提供优秀员工级别的价值，较高月费也可能带来可观回报。</li>
+                <li>他同时强调：如果升级更高用量档的流程被做复杂了，就需要修正。Ivan 的转述概括了前三点，本条按原文补上升级流程这一点。这是商业模式与使用限额的回应，具体套餐、价格和调整时间尚未公布。</li>
+                <li>来源：<a href="https://x.com/elonmusk/status/2126413161607692773" target="_blank" rel="noopener">马斯克原帖</a> · <a href="https://x.com/ivanxsi/status/2126688304770977881" target="_blank" rel="noopener">Ivan 转述</a></li>
+              </ul>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">02</span>
+              <span class="summary-text"><span class="item-title">多 Bot 协作建议：专职分工，再由 manager bot 统筹</span><span class="blurb">马斯克建议像组织公司一样，为不同 Grok Bots 设置专职角色，再让 manager bot 监督、协调工作。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <ul>
+                <li>马斯克建议像组织公司一样，为不同 Grok Bots 设置专职角色，再让 manager bot 监督、协调工作。</li>
+                <li>已核原文完整支持上述分工建议，但在描述单个 Bot 超负荷的后果时截断。“会漏任务”见于 Mai Yang、蓝哥AI 等社区转述，按转述保留。</li>
+                <li>来源：<a href="https://x.com/elonmusk/status/2126413886576590925" target="_blank" rel="noopener">马斯克原帖</a> · <a href="https://x.com/MaiYangAI/status/2126453952686485731" target="_blank" rel="noopener">Mai Yang 转述</a> · <a href="https://x.com/0xlangeai/status/2126485885814554989" target="_blank" rel="noopener">蓝哥AI 转述</a></li>
+              </ul>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">03</span>
+              <span class="summary-text"><span class="item-title">模型选择方向：按任务使用更合适的模型</span><span class="blurb">马斯克表示，各模型各有长短，Grok Bot 的目标是选用最适合用户任务的模型；他称 Neon 尤其值得期待，Opus 在多数情况下也很出色。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <ul>
+                <li>马斯克表示，各模型各有长短，Grok Bot 的目标是选用最适合用户任务的模型；他称 Neon 尤其值得期待，Opus 在多数情况下也很出色。</li>
+                <li>这是产品负责人的模型选择方向表态，具体上线范围与切换方式仍待发布说明。</li>
+                <li>来源：<a href="https://x.com/elonmusk/status/2126397498071670827" target="_blank" rel="noopener">马斯克原帖</a> · <a href="https://x.com/MaiYangAI/status/2126471708467212622" target="_blank" rel="noopener">Mai Yang 引用帖</a></li>
+              </ul>
+            </div>
+          </details>
+        </div>
+        <p class="group-title">实用教程 / 社区分享</p>
+        <div class="item-list">
+          <details class="item has-num">
+            <summary>
+              <span class="num">04</span>
+              <span class="summary-text"><span class="item-title">用专职 Bot 每 24 小时搜集 GitHub 内容技能</span><span class="blurb">Miles Deutscher 分享了一种用法：单独创建一个 Grok Bot，扫描 GitHub 上有用的仓库。内容创作者可以让它每 24 小时查找新增或更新</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <ul>
+                <li>Miles Deutscher 分享了一种用法：单独创建一个 Grok Bot，扫描 GitHub 上有用的仓库。内容创作者可以让它每 24 小时查找新增或更新的写作、编辑、缩略图、切片等 content skills，再下载其中最好的。</li>
+                <li>这是社区任务安排示例；原帖给出了扫描周期和筛选方向，具体配置步骤、筛选标准与运行效果未展开。</li>
+                <li>来源：<a href="https://x.com/milesdeutscher/status/2126532032767697165" target="_blank" rel="noopener">Miles 完整原帖</a></li>
+              </ul>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">05</span>
+              <span class="summary-text"><span class="item-title">合肥 Meetup 结束，杭州场进入次日预告</span><span class="blurb">铁柱AGI 发帖称，合肥 Grok Bot Meetup 已在中科大的教室举行并结束，随后与嘉宾乘动车前往杭州，预告次日的杭州 Grok Bot Meetup。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <ul>
+                <li>铁柱AGI 发帖称，合肥 Grok Bot Meetup 已在中科大的教室举行并结束，随后与嘉宾乘动车前往杭州，预告次日的杭州 Grok Bot Meetup。</li>
+                <li>“千人场”是杭州活动的预告口径，实际出席人数尚待会后信息。麦当mdldm 另分享了线上参讲题目《Bot 不是越多越好》。</li>
+                <li>来源：<a href="https://x.com/cgnot996/status/2126688813825290419" target="_blank" rel="noopener">铁柱AGI 会后帖</a> · <a href="https://x.com/czzzzzzJ_/status/2126580619366805623" target="_blank" rel="noopener">麦当mdldm 参讲帖</a></li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">正文为当日交付原文，未改写。</footer>
+  </div>
+
+  <nav class="tabbar" aria-label="板块">
+    <a href="#morning">
+      <svg class="tab-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 5.5h14v14H5zM8 9h8M8 12.5h8M8 16h5"/>
+      </svg>
+      <span class="tab-label">早报</span>
+    </a>
+    <a href="#depth">
+      <svg class="tab-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 6.5c2.2-.8 4.2-1 6.5-1v13c-2.3 0-4.3.2-6.5 1-2.2-.8-4.2-1-6.5-1v-13c2.3 0 4.3.2 6.5 1zM12 6.5v13"/>
+      </svg>
+      <span class="tab-label">深读</span>
+    </a>
+    <a href="#grokbot">
+      <svg class="tab-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3.5 13.4 9l5.6 1.5-5.6 1.5L12 17.5 10.6 12 5 10.5 10.6 9z"/>
+      </svg>
+      <span class="tab-label">Grok Bot</span>
+    </a>
+  </nav>
+</body>
+</html>
