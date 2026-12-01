@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-01",
+  "morning": {
+    "heading": "AI 早报｜2026 年 12 月 1 日",
+    "coverage_note": "<p>本期覆盖上海时间 2026 年 11 月 30 日全日，18 个固定 X 源已采完；入选内容已依据本文件中的官方页面或作者原帖核对，并与近期台账去重。窗口内 19 条视频均未完整观看，本期不另发视频深读。赛博禅心在官方列表频控后改用公开 RSS 核对，窗口内 0 篇，记为空转；收藏／自推未读到，不计入覆盖。3 篇新 X Article 均通过近期台账去重，另列于本期深读。</p>",
+    "items": [
+      {
+        "title": "Google 正式说明账号停用误判，明确 AI 服务违规处理范围",
+        "blurb": "继上一期报道个案恢复后，Google 官方进一步确认：此次临时停用属于防护系统误判，与 Gemini 或 Antigravity 的使用无关。",
+        "body": "<ul>\n  <li>继上一期报道个案恢复后，Google 官方进一步确认：此次临时停用属于防护系统误判，与 Gemini 或 Antigravity 的使用无关。</li>\n  <li>对违反禁用政策的 Gemini 或 Antigravity 用户，官方称标准做法是先警告，再停用对应服务；停用该服务不会影响 Google 账号其余部分的访问。</li>\n  <li>Google 表示将扩大短信验证的使用范围，让更多用户自行完成恢复；账号临时锁定期间，邮件、照片和文件不会被删除。</li>\n  <li><strong>已核数字与限定：</strong>官方原帖发布于 2026 年 11 月 30 日 02:03:47 UTC，短信验证改进的原文表述是“从明天开始扩大推送”。本期沿用这一相对时间，不将媒体所写的“12 月 1 日”作为官方明确日期。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://x.com/NewsFromGoogle/status/2127222026578563134\" target=\"_blank\" rel=\"noopener\">Google 官方完整说明</a> · <a href=\"https://x.com/dotey/status/2127234876529119588\" target=\"_blank\" rel=\"noopener\">宝玉线索帖</a></p>"
+      },
+      {
+        "title": "Gemini Notebook API 与 MCP 已有公开预览，暂限个人账号",
+        "blurb": "窗口内有订阅源介绍 Gemini Notebook API。官方文档确认，API 可用于创建和管理笔记本、导入资料；配套远程 MCP 可接入兼容的 Agent ",
+        "body": "<ul>\n  <li>窗口内有订阅源介绍 Gemini Notebook API。官方文档确认，API 可用于创建和管理笔记本、导入资料；配套远程 MCP 可接入兼容的 Agent 或 IDE。</li>\n  <li>当前阶段为早期访问公开预览，仅支持个人 Google 账号，Google Workspace 账号暂不支持。</li>\n  <li>从笔记本检索信息、生成 artifacts 等仍列在路线图中。当前已列出的 MCP 工具集中于笔记本和资料管理，直接生成视频或播客尚未列为已上线能力。</li>\n  <li><strong>已核数字与限定：</strong>MCP 文档列出 7 个工具，文件上传需走 REST 接口。文档及路线图均标注最后更新于 2026 年 11 月 19 日 UTC，早于本期窗口；窗口内帖文的“开放了”不能作为当日首次开放的依据。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://developers.google.com/notebook/docs\" target=\"_blank\" rel=\"noopener\">API 官方概览</a> · <a href=\"https://developers.google.com/notebook/docs/mcp\" target=\"_blank\" rel=\"noopener\">MCP 工具与限制</a> · <a href=\"https://developers.google.com/notebook/docs/roadmap\" target=\"_blank\" rel=\"noopener\">官方路线图</a> · <a href=\"https://x.com/Gorden_Sun/status/2127301459582829041\" target=\"_blank\" rel=\"noopener\">Gorden 介绍帖</a></p>"
+      },
+      {
+        "title": "Verre 预览模型获窗口内介绍，14 GB 对应推荐 GGUF 量化文件",
+        "blurb": "Moeru AI 的首个 Verre 预览模型为 Verre-26B-A3B-Preview-1129，基于 Inkling-2-Mini 后训练，模型卡采用 ",
+        "body": "<ul>\n  <li>Moeru AI 的首个 Verre 预览模型为 <code>Verre-26B-A3B-Preview-1129</code>，基于 Inkling-2-Mini 后训练，模型卡采用 Apache 2.0 许可。</li>\n  <li>项目主打多语言聊天、角色扮演、创意写作和编程中的对话风格。博客提供了与底座的并排示例，效果说明来自项目方，本期未做独立评测。</li>\n  <li><strong>已核数字与限定：</strong>博客列出总参数 26.4B、激活参数 3.4B，完整模型标注为 20.2 GB；推荐的 <code>MXFP4_MOE</code> GGUF 文件为 14 GB。帖文提到的 14 GB 指该量化文件，不能据此推定完整权重体积或显存需求。</li>\n  <li><strong>时间限定：</strong>博客标注 11 月 29 日，Hugging Face 记录的最后修改时间为 11 月 29 日 10:09:32 UTC，早于本期窗口。本期报道的是窗口内介绍，不是 11 月 30 日新发布。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://blog.moeru.ai/introducing-verre/\" target=\"_blank\" rel=\"noopener\">Moeru AI 发布博客</a> · <a href=\"https://huggingface.co/moeru-ai/Verre-26B-A3B-Preview-1129/raw/main/README.md\" target=\"_blank\" rel=\"noopener\">模型卡与许可证</a> · <a href=\"https://huggingface.co/moeru-ai/Verre-26B-A3B-Preview-1129-GGUF\" target=\"_blank\" rel=\"noopener\">GGUF 文件规格</a> · <a href=\"https://x.com/dotey/status/2127141460021506415\" target=\"_blank\" rel=\"noopener\">宝玉介绍帖</a></p>"
+      },
+      {
+        "title": "声渡 SubCast 更新精选频道同步，隔离简繁体字幕与导读",
+        "blurb": "声渡 SubCast 在窗口内发布更新，为精选频道接入实时上游合并，并在后台检查更新后刷新当前打开的单集列表。",
+        "body": "<ul>\n  <li>声渡 SubCast 在窗口内发布更新，为精选频道接入实时上游合并，并在后台检查更新后刷新当前打开的单集列表。</li>\n  <li>共享导读、共享字幕和官方字幕按简繁体语言隔离，同时清理旧缓存中语言不匹配的内容；更新还补充了精选频道拉取超时控制。</li>\n  <li>官网和 README 确认提供 macOS、Windows、Linux 桌面端。声渡是播客与 YouTube 学习工具，与上一期已报的 Podbay 播客录制工作台分别属于两个产品。</li>\n  <li><strong>已核数字与限定：</strong>窗口内版本为 <strong>v0.3.16</strong>，发布于 11 月 30 日 04:22:39 UTC，采用 AGPL-3.0 许可；macOS 分 Apple 芯片与 Intel 安装包。发版说明标注 Windows、Linux 尚未实机验证。作者另称支持 iOS、安卓及 iCloud／WebDAV，这些保留为作者说法，已核下载区未列出移动端安装包。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://github.com/joeseesun/subcast/releases/tag/v0.3.16\" target=\"_blank\" rel=\"noopener\">v0.3.16 发版说明</a> · <a href=\"https://subcast.qiaomu.ai/\" target=\"_blank\" rel=\"noopener\">声渡官网</a> · <a href=\"https://github.com/joeseesun/subcast\" target=\"_blank\" rel=\"noopener\">仓库与 README</a> · <a href=\"https://x.com/vista8/status/2127087453685284918\" target=\"_blank\" rel=\"noopener\">向阳乔木更新帖</a></p>\n<p><strong>源统计：</strong>本期入选 7 条，其中主简报 4 条、Article 深读 3 篇。按每项只归一位主线索源统计，主简报贡献源／固定订阅源为 3／18，计入深读后为 5／18（27.8%）。贡献：宝玉 3 条（主简报 2、深读 1），Gorden 1 条，向阳乔木 1 条，卡兹克 1 篇深读，卡尔的AI沃茨 1 篇深读。18 个固定 X 源共采得 145 帖；空转源为大聪明、Tibo、Artificial Analysis、Jack Clark。另有赛博禅心空转，合计 5 个空转源；赛博禅心不计入 18 源分母。</p>"
+      },
+      {
+        "title": "源统计",
+        "blurb": "本期入选 7 条，其中主简报 4 条、Article 深读 3 篇。按每项只归一位主线索源统计，主简报贡献源／固定订阅源为 3／18，计入深读后为 5／18（2",
+        "body": "<p>本期入选 7 条，其中主简报 4 条、Article 深读 3 篇。按每项只归一位主线索源统计，主简报贡献源／固定订阅源为 3／18，计入深读后为 5／18（27.8%）。贡献：宝玉 3 条（主简报 2、深读 1），Gorden 1 条，向阳乔木 1 条，卡兹克 1 篇深读，卡尔的AI沃茨 1 篇深读。18 个固定 X 源共采得 145 帖；空转源为大聪明、Tibo、Artificial Analysis、Jack Clark。另有赛博禅心空转，合计 5 个空转源；赛博禅心不计入 18 源分母。</p>",
+        "numbered": false
+      }
+    ]
+  },
+  "depth": {
+    "lede": "<p>本期另列 3 篇新 X Article：一篇北京街头人物采访，一篇带上下文的视频 Agent 工作流体验，以及一篇陶哲轩访谈整理。三篇 status 均未见于近期深读台账；以下按文章性质保留采访、自述和整理的证据边界，原文均链接至作者发布帖。</p>",
+    "items": [
+      {
+        "title": "卡兹克：北京街头采访中的不同 AI 生活经验",
+        "blurb": "卡兹克在北京海淀采访了从业者、创业者和建筑工人。文章呈现了几条不同路径：商科毕业生借助 AI 与黑客松进入新行业；内容策划从业者在 AI 摄影创业受挫后，转向儿",
+        "body": "<p>卡兹克在北京海淀采访了从业者、创业者和建筑工人。文章呈现了几条不同路径：商科毕业生借助 AI 与黑客松进入新行业；内容策划从业者在 AI 摄影创业受挫后，转向儿童创作课程；传统 IT 创业者面对数据、客户关系与合作生态的整合难题。</p>\n<p>文章后半部分转向建筑工人。他们谈到的重点是工作、生活和子女就业，对周边 AI 企业聚集带来的变化感受有限。人物之间的差异构成了这篇特辑的主要内容。</p>\n<p>这些经历、经营结果和财务叙述均来自作者采访，适合作为人物故事阅读；采访地点与对象不构成代表性抽样，不能据此推算就业、收入或 AI 普及情况。</p>\n<p>原文：<a href=\"https://x.com/Khazix0918/status/2127239354338971897\" target=\"_blank\" rel=\"noopener\">卡兹克《我去了中国AI公司最密集的街头，看到了一个被折叠的真实世界》</a></p>"
+      },
+      {
+        "title": "卡尔：把 Seedance Managed Agents 接入常用 Agent，保留创作上下文",
+        "blurb": "卡尔的AI沃茨介绍了将 Seedance Managed Agents 接入常用 Agent 的个人实践。文章重点是复用参考素材、延续任务和修改局部片段：先确定",
+        "body": "<p>卡尔的AI沃茨介绍了将 Seedance Managed Agents 接入常用 Agent 的个人实践。文章重点是复用参考素材、延续任务和修改局部片段：先确定产品母图，再沿用素材制作海报与宣传片；某个镜头不符合要求时，在原项目中继续调整。</p>\n<p>这篇与此前 MAGI-2 工作流文章主题相邻，但本篇围绕 Seedance Managed Agents 的上下文延续和任务迭代展开，作为独立体验收录。作者还记录了一次提交生成失败：控制台显示欠费，充值后才在原任务中继续完成。</p>\n<p>文中的三方画质比较是作者个人体验，没有统一评测条件；“给任何常用 Agent 装上工作流”是文章标题的概括，正文仅记录了其尝试的客户端与接入方式，可用性仍取决于账号、授权、连接和计费条件。文中海报、广告与短剧属于创作案例，其中借用的现实新闻设定未在本期独立核实，不作为新闻事实转述。</p>\n<p>原文：<a href=\"https://x.com/aiwarts/status/2127376453482446954\" target=\"_blank\" rel=\"noopener\">卡尔《公开 1 个能给你任何常用 Agent 装上 AI 视频工作流的新技巧》</a></p>"
+      },
+      {
+        "title": "宝玉整理陶哲轩访谈：证明产出之外，如何保留数学理解",
+        "blurb": "宝玉依据 11 月 27 日 Hard Fork 对陶哲轩的访谈撰写整理文章，主要讨论 AI 生成证明后的理解、消化和学术评价问题。这是访谈整理，包含作者的组织",
+        "body": "<p>宝玉依据 11 月 27 日 Hard Fork 对陶哲轩的访谈撰写整理文章，主要讨论 AI 生成证明后的理解、消化和学术评价问题。这是访谈整理，包含作者的组织与转述，不能把全文句子逐一视作陶哲轩原话。</p>\n<p>按这篇整理，陶哲轩关注的区别在于：拿到答案，与理解问题为什么成立、周围还有哪些值得探索的结构，并不是同一件事。大量证明产出也会带来新的工作，包括检查问题表述、梳理推导、补足引用，以及把结果改写成他人能够吸收的知识。</p>\n<p>文章还谈到更大规模的人机协作，以及重新评价“消化与重塑”成果的价值。其落点是，当自动化能够显著提高解题和论文产量时，学术共同体需要重新审视这些指标与研究目标之间的关系。本期仅摘要该整理文章，未据此确认其中涉及的公司行为或具体成果争议。</p>\n<p>原文：<a href=\"https://x.com/dotey/status/2127150014069911865\" target=\"_blank\" rel=\"noopener\">宝玉《当科技巨头把数学证明变成大模型“副产品”，菲尔兹奖得主陶哲轩的隐忧、清醒与破局思考》</a></p>"
+      }
+    ]
+  },
+  "grokbot": {
+    "heading": "每日 Grok Bot 动态｜2026-12-01",
+    "lede": "<p>本期覆盖上海时间 2026 年 11 月 30 日全天。所采材料中未见新的官方功能公告；团队信息以同账号下从 Bot 向 Cursor 发消息的条件性说明、亲友使用观察为主。社区侧收录一篇 X／LinkedIn 运营指南译文，以及用 Bot 协助投放 X 广告的个人案例，相关能力与效果均未独立复现。</p>",
+    "groups": [
+      {
+        "title": "官方与团队更新",
+        "items": [
+          {
+            "title": "团队说明：同一账号下，应可从 Bot 直接向 Cursor 发消息",
+            "blurb": "本窗口官方 @bot 未发布根帖；本次未检查自动回复，不据此判断其全部活动。",
+            "body": "<p>本窗口官方 @bot 未发布根帖；本次未检查自动回复，不据此判断其全部活动。</p>\n<p>团队成员 matt palmer（@mattyp）在回复中表示：“如果使用的是同一个账号，你应该能够直接从 Bot 向 Cursor 发消息。”</p>\n<p>这是一条带有 <strong>“同一账号”前提及“应该能够”措辞</strong>的团队说明。材料未交代具体配置、支持范围或上线时间，不代表双向消息已普遍打通，也不是新功能发布公告。</p>\n<p class=\"source\">来源：<a href=\"https://x.com/mattyp/status/2127403449226813868\" target=\"_blank\" rel=\"noopener\">matt palmer 原帖</a></p>"
+          },
+          {
+            "title": "团队观察：帮助亲友设置 Bot，看到 AI 从回答问题转向办事",
+            "blurb": "Lee Robinson（@leerob）分享，他在假期帮助一些亲友设置了 Bot。这些用户来自美国中西部、非技术背景，平时较少使用 AI；他观察到，这是他们第",
+            "body": "<p>Lee Robinson（@leerob）分享，他在假期帮助一些亲友设置了 Bot。这些用户来自美国中西部、非技术背景，平时较少使用 AI；他观察到，这是他们第一次看到 AI 真正为自己“做事情”，而不只是更好的搜索工具。</p>\n<p>这是团队成员的个人观察，不是产品公告。所给文本在具体案例展开前截断，本期不补写场景。</p>\n<p class=\"source\">来源：<a href=\"https://x.com/leerob/status/2127123678395515084\" target=\"_blank\" rel=\"noopener\">Lee Robinson 原帖</a></p>"
+          }
+        ]
+      },
+      {
+        "title": "实用教程 / 社区分享",
+        "items": [
+          {
+            "title": "社区译文：让 Bot 做 X／LinkedIn 内容准备，发布与互动留给人",
+            "blurb": "Mai Yang（@MaiYangAI）发布 Logan Gott 的《用 Grok Bot 运营你的 X 和 LinkedIn》中文译文。可参考的流程是：",
+            "body": "<p>Mai Yang（@MaiYangAI）发布 Logan Gott 的《用 Grok Bot 运营你的 X 和 LinkedIn》中文译文。可参考的流程是：</p>\n<ul>\n  <li>用真实录音、逐字稿和历史帖子建立语气库，同时列出禁用表达。</li>\n  <li>安排领域扫描、每周选题、每日草稿与互动队列，由人修改、配图、发布和回复。</li>\n  <li>每周五导入 LinkedIn 数据，将私信与通话归因记入 CRM 或表格，再让 Bot 生成周报、更新写作规则。</li>\n</ul>\n<p><strong>人工发布是这套工作流的明确边界。</strong>按指南描述，X 草稿卡片只支持文字，图片需手动添加；LinkedIn 没有官方连接，主要依靠导出文件、粘贴内容或第三方数据服务，Bot 不登录 LinkedIn。私信与通话记录也由人补录。</p>\n<p>这是社区教程，不是官方能力或平台政策承诺；文件正文未提供可复制的完整设置提示词。</p>\n<p class=\"source\">来源：<a href=\"https://x.com/MaiYangAI/status/2127173429023354980\" target=\"_blank\" rel=\"noopener\">Mai Yang 译文，原作者 Logan Gott</a></p>"
+          },
+          {
+            "title": "个人案例：铁柱AGI 用 Bot 协助投放 X 广告",
+            "blurb": "铁柱AGI（@cgnot996）称，自己让 Grok Bot 在 X ADS 平台为一条活动帖投放广告，投放金额为其自述的 200 美元。",
+            "body": "<p>铁柱AGI（@cgnot996）称，自己让 Grok Bot 在 X ADS 平台为一条活动帖投放广告，投放金额为其自述的 <strong>200 美元</strong>。</p>\n<p>他给出的操作路径是：让 Bot 登录 ADS 后台，提供帖子链接，请它拟定投放方案；前提是后台已绑定扣费卡。材料未提供详细授权、审核步骤或投放结果。</p>\n<p>这是涉及付费操作的个人案例，非官方教程。复用前应自行核对账户权限、预算及扣费设置。</p>\n<p class=\"source\">来源：<a href=\"https://x.com/cgnot996/status/2127236405487407519\" target=\"_blank\" rel=\"noopener\">铁柱AGI 原帖</a></p>"
+          }
+        ]
+      }
+    ]
+  }
+}
