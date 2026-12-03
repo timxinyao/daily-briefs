@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-03",
+  "morning": {
+    "heading": "AI 早报｜2026 年 12 月 3 日",
+    "coverage_note": "<p>本期覆盖上海时间 2026 年 12 月 2 日全日（UTC 2026-12-01T16:00:00Z 至 2026-12-02T16:00:00Z，含起点不含终点），发布日为 2026 年 12 月 3 日。19 个固定 X 源（含 12 月 2 日新加入的 Varun Mohan @_mohansolo）全部翻完页，合计 189 条（根 59 / 回复 130；引用 38、X Article 1、视频 9、note 8，已排除转帖）。选题、数字与成文依据已采集的公开原帖和一手官方页。窗口内 9 条视频均未完整观看，不另发视频深读。新 X Article 对照近期台账去重后，卡兹克《AI管理学》列入本期深读；蓝哥AI 的 WayToBot 第三场 Space 长文复盘亦列入深读，不与上一期已交付的回放入口重复当作新活动首发。赛博禅心官方公众平台登录态已过期或无效，未重试登录或列表接口，改用公开 RSS，窗口内 1 篇《实测 PICO Space Pro：vibe 出一个世界，然后走进去》，正文可读，不记没读到，该文未纳入主简报；收藏／自推未读到。官方 @bot 根帖已完整检索（1 条事件触发公告及其官方说明帖）；自动回复仅完整翻到窗口末段较新的 1000 条（约 12:31–15:59 UTC），均为模板客服话术，不写入简报，也不在目录中罗列。</p>",
+    "items": [
+      {
+        "title": "亚马逊发布开放权重模型 Ergo：1.1T 总参数，Bedrock 标价输入 1 美元、输出 3 美元",
+        "blurb": "亚马逊 Frontier Model Research 于 2026 年 12 月 1 日发布 Amazon Ergo（Bedrock 文档中的型号为 Ergo",
+        "body": "<ul>\n  <li>亚马逊 Frontier Model Research 于 2026 年 12 月 1 日发布 Amazon Ergo（Bedrock 文档中的型号为 Ergo-1.0），面向软件工程和 agent 工作流。Jeff Bezos 亦在窗口内发帖介绍。</li>\n  <li>官方确认：混合专家结构，总参数 1.1 万亿，每个 token 激活 550 亿；上下文 100 万 token，单次最多输出 128K（131,072）token；只支持文本输入和文本输出；知识截止为 2026 年 5 月。</li>\n  <li>Bedrock 按量价格（每百万 token）：全球跨区标准档输入 1.00 美元、输出 3.00 美元、缓存命中读取 0.03 美元、缓存写入（TTL 30 分钟）1.25 美元；仅美国跨区标准档为 1.10 / 3.30 / 0.033 / 1.375 美元。Standard、Flex 与 Batch 同价。官方称 Bedrock 上输出速度超过每秒 400 个 token。Hugging Face 模型卡还写明 Turbo 模式可达每秒 2,200 个 token，目前为限量预览，价格待公布。</li>\n  <li>权重开放，可在自有硬件运行或微调。Hugging Face 给出三种精度的下载体积：MXFP4 为 626GB，MXFP8 为 1.17TB，BF16 为 2.22TB；并写明 SGLang 与 vLLM 首日支持。Bedrock 上采用零数据留存与零运维人员访问，不把提示词和输出用于训练。</li>\n  <li>许可证为免费的 Amazon Ergo Open-Weights License，允许运行、微调、修改、再分发并做进自己的产品。但若把该模型作为「模型即服务」向第三方提供推理或微调，且许可方及其关联公司连续 12 个月合计总收入超过 2,000 万美元，须先与亚马逊另签协议。内部使用、研究，或把模型作为自身产品功能的一部分，不受这一条限制。</li>\n  <li>官方自评：在其公布的 7 项编程测试中，Ergo 在美国公司的开放权重模型里全部第一；与所有对照的开放权重模型比，则为第一或第二。公开榜单并非全胜，例如 DeepSWE pass@1 为 74.2，低于 Kimi K3.1 Pro 的 77.9；内部 FMR-Bench AI SWE 为 65.4，官方标为开放权重里最高，但仍低于同表中的 Claude Opus 5.5（85.3）和 GPT-6 Astra（80.8）。这些对照数字来自亚马逊公告和模型卡，其中部分来自独立公开榜，部分为亚马逊自测，不能写成第三方已全部复核。</li>\n  <li>固定源中，宝玉、橘AI、Gorden、Min Choi 均在窗口内报道。宝玉整理的部分横向比价与地区细则，凡未在上述官方页核对的，不写入本条。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://www.aboutamazon.com/amazon-ergo\" target=\"_blank\" rel=\"noopener\">Amazon 官方介绍</a> · <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html\" target=\"_blank\" rel=\"noopener\">Bedrock 模型卡与价格</a> · <a href=\"https://huggingface.co/Amazon-FMR/Ergo\" target=\"_blank\" rel=\"noopener\">Hugging Face 模型卡</a> · <a href=\"https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md\" target=\"_blank\" rel=\"noopener\">开放权重许可证</a> · <a href=\"https://x.com/JeffBezos/status/2127828099622695164\" target=\"_blank\" rel=\"noopener\">Jeff Bezos 介绍帖</a> · <a href=\"https://x.com/dotey/status/2127885185647579533\" target=\"_blank\" rel=\"noopener\">宝玉报道</a></p>"
+      },
+      {
+        "title": "ChatGPT 的 Dots 已对 Plus 等套餐全球开放，欧洲经济区同步扩围",
+        "blurb": "OpenAI 于 2026 年 12 月 2 日宣布，把 proactive 个人助理 Dots 纳入更多 ChatGPT 套餐，并正在 ChatGPT 中滚动",
+        "body": "<ul>\n  <li>OpenAI 于 2026 年 12 月 2 日宣布，把 proactive 个人助理 Dots 纳入更多 ChatGPT 套餐，并正在 ChatGPT 中滚动推送。</li>\n  <li>官方博文写明：Dots 现已在全球的 Plus、Pro、Business Standard 和 Business Premium 套餐中提供，并在 ChatGPT Enterprise 上默认开启；同时把各套餐的可用性扩大到欧洲经济区（EEA）、英国和瑞士。OpenAI 官方账号补充提到冰岛、挪威、列支敦士登，这些国家属于 EEA，与博文的 EEA 表述一致，不另算一套地理范围。</li>\n  <li>博文称 Plus、Pro 和 Business 套餐包含 Dots，并暂时提高用量；若 Dots 要在 Codex 或 ChatGPT Work 中启动或管理工作（例如分析电脑上的文件），仍计入该套餐原有用量额度。Enterprise 团队可免费试用至 2027 年 1 月 13 日，并从 1 月 14 日起计费。</li>\n  <li>这是官方产品覆盖范围更新，不是新模型发布。Gorden 在窗口内转发了这一宣布。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://openai.com/index/bringing-dots-to-more-people-in-chatgpt\" target=\"_blank\" rel=\"noopener\">OpenAI 博文</a> · <a href=\"https://x.com/OpenAI/status/2128136924430991456\" target=\"_blank\" rel=\"noopener\">OpenAI 官方帖</a> · <a href=\"https://x.com/Gorden_Sun/status/2128138474184487334\" target=\"_blank\" rel=\"noopener\">Gorden 转发</a></p>"
+      },
+      {
+        "title": "NVIDIA 与 SpaceX 合作推出面向轨道数据中心的 Kyber Galaxy",
+        "blurb": "NVIDIA 于 2026 年 12 月 1 日在华盛顿特区 GTC 宣布 NVIDIA Space Computing，其中的 Kyber Galaxy 是与",
+        "body": "<ul>\n  <li>NVIDIA 于 2026 年 12 月 1 日在华盛顿特区 GTC 宣布 NVIDIA Space Computing，其中的 Kyber Galaxy 是与 SpaceX 共同设计的、面向轨道数据中心的加速计算基础设施。</li>\n  <li>官方新闻稿确认：Kyber Galaxy 以 Vera Rubin NVL72 为计算基础，将 72 个 NVIDIA Rubin GPU 与 36 个 NVIDIA Vera CPU 通过 NVLink 连成一套加速系统；空间合格设计强调抗辐射、单粒子翻转恢复和低放气材料，并称在同等计算密度下体积约为地面同类系统的三分之一。</li>\n  <li>新闻稿还写明：计划与 100% 太阳能供电、部署于近地轨道的 SpaceX 卫星集成，并用液冷回路和可展开辐射器向真空散热。官方定位包括为地面提供额外的 agent 推理容量，以及更靠近卫星传感器处理地球观测数据。</li>\n  <li>新闻稿同时声明，所述产品与功能仍处于不同阶段，将按「如有且何时提供」的原则推出，开发、发布和时间安排不构成承诺。Min Choi 帖文中的「2027 年首次发射」未在这份官方新闻稿中出现，本条不采用。Min Choi 所附视频未完整观看，数字与限定均以新闻稿为准。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\" target=\"_blank\" rel=\"noopener\">NVIDIA 新闻稿</a> · <a href=\"https://x.com/minchoi/status/2127895304817012955\" target=\"_blank\" rel=\"noopener\">Min Choi 报道</a></p>"
+      },
+      {
+        "title": "Google DeepMind 与 Google Research 开放 CellGemma，用于预测细胞对药物的反应",
+        "blurb": "Google Research 与 Google DeepMind 于 2026 年 12 月 1 日宣布开放生物学基础模型 CellGemma，用于预测人体细",
+        "body": "<ul>\n  <li>Google Research 与 Google DeepMind 于 2026 年 12 月 1 日宣布开放生物学基础模型 CellGemma，用于预测人体细胞对候选治疗的反应，以辅助早期虚拟筛选。官方博文日期为 Dec 01, 2026。</li>\n  <li>官方说明：该模型建立在 Gemma 4 的 E4B 架构上，可在单张现代工作站 GPU 上运行大规模虚拟筛选；训练数据超过 5.64 亿个细胞状态，覆盖小分子药物、细胞因子、CRISPR 扰动，以及来自患者肿瘤数据的真实治疗，并可为人类基因提供近 2 万个专用 token。</li>\n  <li>官方称，与学术合作方一道，已把虚拟筛选预测放到活体癌细胞中验证，并找到可使原先耐药的肿瘤细胞对 CAR T 治疗更敏感的候选药物。这是官方对合作实验结果的表述，不是本报独立复核。</li>\n  <li>博文写明以 Apache 2.0 许可开放。Gorden 在窗口内转发了相关介绍。这是视频帖的引用源之一，相关视频未完整观看，本条以官方文字为准。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/\" target=\"_blank\" rel=\"noopener\">Google 官方博文</a> · <a href=\"https://deepmind.google/models/gemma/cellgemma/\" target=\"_blank\" rel=\"noopener\">DeepMind 产品页</a> · <a href=\"https://x.com/GoogleResearch/status/2127838105776554461\" target=\"_blank\" rel=\"noopener\">Google Research 宣布帖</a> · <a href=\"https://x.com/Gorden_Sun/status/2128058416765808970\" target=\"_blank\" rel=\"noopener\">Gorden 转发</a></p>"
+      },
+      {
+        "title": "Seed TTS 3.0 在 AA Controlled Voice Arena 排第一，但与第二名统计上持平",
+        "blurb": "Artificial Analysis 在窗口内宣布，字节跳动 Seed 的 Seed TTS 3.0 登上 Controlled Voice Arena 首位",
+        "body": "<ul>\n  <li>Artificial Analysis 在窗口内宣布，字节跳动 Seed 的 Seed TTS 3.0 登上 Controlled Voice Arena 首位。该榜用同一组 8 个克隆音色（4 个美式英语、4 个英式英语）比较语音克隆效果。</li>\n  <li>一手榜单数字：Seed TTS 3.0 的 Elo 为 1216±17（95% 区间 1199–1233），样本 1,816，标注 2026 年 12 月发布，标价每百万字符 20.00 美元。第二名 Qwen-Audio-3.1-TTS-Plus 为 1209±17（1192–1226）。两名的排名范围都是 1–2，因此是统计上持平的并列第一区间，不能写成已经稳定甩开第二名。</li>\n  <li>AA 原帖还给出分项：美式英语第 1；英式英语第 5，紧随 HeyGen Voice Turbo 之后；普通话第 1，高于 Eleven v4 和 Eleven v4 Turbo；发音稳健性 81.7%，与 AssemblyAI-TTS-1 持平；速度与价格为每秒 194.5 个字符、每百万字符 20 美元，对照 Cartesia Sonic 3.6 的 182.4 字符/秒、49 美元，以及 Eleven v4 Turbo 的 135.2 字符/秒、40 美元。这些分项以 AA 官方帖为准；标价已与榜单页交叉核对。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice\" target=\"_blank\" rel=\"noopener\">AA Controlled Voice 榜</a> · <a href=\"https://x.com/ArtificialAnlys/status/2127986314566115655\" target=\"_blank\" rel=\"noopener\">Artificial Analysis 原帖</a></p>"
+      },
+      {
+        "title": "AA Progress Index：Google 近两个月加速，目前排第 3",
+        "blurb": "Artificial Analysis 称，Google 近两个月进度加快，现居 Progress Index 第 3，略落后于 Anthropic 和 Ope",
+        "body": "<ul>\n  <li>Artificial Analysis 称，Google 近两个月进度加快，现居 Progress Index 第 3，略落后于 Anthropic 和 OpenAI。</li>\n  <li>原帖给出的进度口径：从 Gemini 3.1 Pro（2 月 19 日）到 Gemini 3.8 Flash（9 月 2 日），当时最优模型大约每周提升 0.8 分；自 9 月 29 日以来，Gemini 4 的 Argon、Carbon、Hydrogen、Neon 四个模型把这一速度推到大约每周 4.5 分，超过此前 5 倍。</li>\n  <li>原帖给出的指数分数：Anthropic Claude Fable 5.2 为 368，OpenAI GPT-6.2 Astra 为 365，Gemini 4 Neon 为 361。以上均为 AA 官方帖中的指数与口径，不是本报自测。所附视频未完整观看，分数以帖文为准。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://x.com/ArtificialAnlys/status/2127816062058242310\" target=\"_blank\" rel=\"noopener\">Artificial Analysis 原帖</a></p>"
+      },
+      {
+        "title": "Codex：Tibo 确认上次重置已完成，并预告次日将再重置，时间改为当日结束前",
+        "blurb": "Tibo（@thsottiaux）在 2026-12-02 04:44 UTC（上海时间 12 月 2 日 12:44）发帖称，上次重置传播花了更长时间，但已经",
+        "body": "<ul>\n  <li>Tibo（@thsottiaux）在 2026-12-02 04:44 UTC（上海时间 12 月 2 日 12:44）发帖称，上次重置传播花了更长时间，但已经全部完成；「明天我们会再重置一次」。为留出弹性，他改口只说会在当天结束前（EOD）完成，不再给具体钟点。</li>\n  <li>发帖时间在上海时区 12 月 2 日中午，帖中的「明天」相对于发帖日，即上海时间 2026 年 12 月 3 日；EOD 未指定时区，不能改写成某个整点。这是 Tibo 的用量重置预告，不是完整发版说明。</li>\n  <li>他引用的上一则「全球重置，大约明天下午 4 点 PST」已在上一期简报中交付。宝玉转发了这则跟进。Andrew Ambrosino 本期没有可报的 Codex 应用更新。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://x.com/thsottiaux/status/2127987172976529572\" target=\"_blank\" rel=\"noopener\">Tibo 跟进帖</a> · <a href=\"https://x.com/dotey/status/2127991876347375636\" target=\"_blank\" rel=\"noopener\">宝玉转发</a></p>"
+      },
+      {
+        "title": "Claude Code：400k 自动压缩正在成为多数 1M 模型的默认值",
+        "blurb": "宝玉转发 Lydia Hallie 的帖子称：对多数 1M 上下文的模型，Claude Code 正在把 400k 自动压缩（auto-compact）作为默认",
+        "body": "<ul>\n  <li>宝玉转发 Lydia Hallie 的帖子称：对多数 1M 上下文的模型，Claude Code 正在把 400k 自动压缩（auto-compact）作为默认值滚动推送，以便拉长会话时节省用量；若要保留完整 1M 窗口，可以执行 /autocompact 1m，或在 /config 中设置。</li>\n  <li>这是 Lydia Hallie 的推送说明，不是 Anthropic 官方博客或产品文档中的条目，本条按作者说明记载，不写成已对全部账号或全部模型生效。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://x.com/lydiahallie/status/2127937350835806672\" target=\"_blank\" rel=\"noopener\">Lydia Hallie 原帖</a> · <a href=\"https://x.com/dotey/status/2127946475652968733\" target=\"_blank\" rel=\"noopener\">宝玉转发</a></p>"
+      },
+      {
+        "title": "源统计",
+        "blurb": "本期固定 X 源 19 个（含 12 月 2 日新加入的 Varun Mohan @_mohansolo），均已翻完页；赛博禅心走公开 RSS，正文可读。合计扫",
+        "body": "<p>本期固定 X 源 19 个（含 12 月 2 日新加入的 Varun Mohan @_mohansolo），均已翻完页；赛博禅心走公开 RSS，正文可读。合计扫过 20 个订阅源。主简报 8 条，入选／订阅比 8/20 = 40%。独立深读 1 篇，不计入主简报分子。</p>\n<p>窗口内固定 X 源共 189 帖（根帖 59、回复 130；另计引用 38、X Article 1、视频 9、note 8，标签可重叠）。空转（窗口内 0 帖）：卡尔的AI沃茨、大聪明、Jack Clark。赛博禅心窗口内有 1 篇《实测 PICO Space Pro：vibe 出一个世界，然后走进去》，未纳入主简报，故不记空转，也不记没读到。</p>\n<p>有贡献的固定 X 源：宝玉、橘AI、Gorden、Min Choi、Artificial Analysis、Tibo、卡兹克（深读，不计入上表分子）。GitHub Daily、歸藏、向阳乔木、铁锤人、Simon Willison、Ethan Mollick、Ben Tossell 窗口内有帖但未入选；Andrew Ambrosino、Varun Mohan 有帖，但本期没有符合专项口径的 Codex 应用更新或 Antigravity 配额／产品一手更新。</p>\n<p>完整分源表见站点页。主人收藏／自推未读（没读到）；量子位、机器之心未系统通读。</p>",
+        "numbered": false
+      }
+    ]
+  },
+  "depth": {
+    "lede": "<p>本期另列 2 篇新 X Article：一篇是卡兹克谈「AI管理学」的长文，一篇是蓝哥AI 对 WayToBot 第三场 Space 的复盘。两篇 status 均未见于近期深读台账。窗口内视频均未完整观看，不另发视频深读。</p>",
+    "items": [
+      {
+        "title": "卡兹克：Prompt 和 Skill 之后，我们可能都得学一点「AI管理学」",
+        "blurb": "这是卡兹克 2026 年 12 月 2 日发布的一篇新 X Article，全文近 7,000 字，不是普通新闻帖的展开。窗口内新 URL，近期台账中未见同一 ",
+        "body": "<ul>\n  <li>这是卡兹克 2026 年 12 月 2 日发布的一篇新 X Article，全文近 7,000 字，不是普通新闻帖的展开。窗口内新 URL，近期台账中未见同一 Article。</li>\n  <li>作者从「已经能指挥三五个、十几个 Agent」说起，做了一个思想实验：假如一个人可以同时调度 3,000 个 Agent，验收、决策和协同会先把人压垮。他的判断是：智能供给可以很快增加，人的驾驭能力增长却很慢，未来的瓶颈会更多出现在人身上，而不是再多开几个对话框。</li>\n  <li>文中把「智能组织能力」概括为几项：定义什么问题值得做、把复杂任务拆成可协作的结构、建立可核验的真值、配置智能资源、把经验写成可复用的制度，以及最后的价值治理——决定哪些事可以做、哪些事无论收益多高也不做。作者强调，这些是他的思考和能力画像，不是已验证的管理学定理，也不是某家产品的发布说明。</li>\n  <li>文内 3,000 个 Agent、1% 需拍板、验收一轮 50 小时等，都是作者为说明规模问题而设的假想数字，不能当成行业统计。前文提到他曾写过多模型协同，与 11 月 23 日已交付的那篇协同长文相关，但本期是单独讨论「管理学」的新文。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://x.com/Khazix0918/status/2127977232861974939\" target=\"_blank\" rel=\"noopener\">卡兹克 X Article 原帖</a></p>"
+      },
+      {
+        "title": "蓝哥AI 写了 WayToBot 第三场 Space 的长文复盘",
+        "blurb": "蓝哥AI（@0xlangeai）发布 X Article《WaytoBot 第三场 Space 回顾: 独立经营者用 $30/月跑通盈利业务全套秘诀》，回顾前一",
+        "body": "<ul>\n  <li>蓝哥AI（@0xlangeai）发布 X Article《WaytoBot 第三场 Space 回顾: 独立经营者用 $30/月跑通盈利业务全套秘诀》，回顾前一晚约两个多小时的 Space，主讲人为泛函。上一期已交付同一场活动的回放入口，本条只作长文复盘，不重复当作新活动首发，也不把文中「每月 30 美元跑通全套生意」写成已经核实的普遍成本。</li>\n  <li>这是社区教程／活动复盘，不是官方功能承诺。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://x.com/0xlangeai/status/2128106269026517243\" target=\"_blank\" rel=\"noopener\">蓝哥AI X Article</a></p>"
+      }
+    ]
+  },
+  "grokbot": {
+    "heading": "每日 Grok Bot 动态｜2026-12-03",
+    "lede": "<p>覆盖时间：上海时区 2026 年 12 月 2 日 00:00–24:00。只收录 Grok Bot 产品、官方／团队更新和可操作用法，不混入一般行业新闻。 蓝哥AI 的 WayToBot 第三场 Space 长文复盘见本页「深读」。</p>",
+    "groups": [
+      {
+        "title": "官方与团队更新",
+        "items": [
+          {
+            "title": "1. 官方推出事件触发：Bot 可在事件发生时立即开始工作，而不必按日程轮询",
+            "blurb": "官方账号 @bot 在窗口内宣布：Grok Bot 现在可以在事件发生时立刻行动。原帖举例包括潜在客户回复、发票入账、同事在 Slack 发消息，Bot 会马上",
+            "body": "<ul>\n  <li>官方账号 @bot 在窗口内宣布：Grok Bot 现在可以在事件发生时立刻行动。原帖举例包括潜在客户回复、发票入账、同事在 Slack 发消息，Bot 会马上开始工作，而不是按日程去检查应用。这是视频帖，时长约 25 秒，本条未完整观看，内容以帖文和后续说明为准。</li>\n  <li>官方后续说明：Bot 只在有工作要做时才唤醒，从而少消耗 token。官方举了自己的人力资源收件例行任务：从每天检查 285 次，变为有新邮件时才运行 12 次，token 用量减少 94%。这是官方账号给出的内部例子，不是对所有用户例程的实测中位数。</li>\n  <li>官方称事件触发正在向所有用户滚动推送；已有例程只要向 Bot 提出，即可改成事件触发。产品页为 <a href=\"https://grok.com/product/bot\" target=\"_blank\" rel=\"noopener\">grok.com/product/bot</a>。团队成员 eric zakariasson 把这一能力写入 Grok Bot 1.4.0，并建议用「@bot update my routines」迁移；lauren（@poteto）也作了同样提醒。matt palmer 补充：过去多为按时间醒来（例如每小时检查一次，或查看其他 Bot 的消息）；现在可被 Slack 或 Teams 消息、邮件、工单等事件唤醒，也更容易做成「如果这样就那样」的流程，例如收到带收据的邮件后再去 QuickBooks 填报销。他写明这类事以前也能做，现在更省用量、也更容易。</li>\n  <li>不要把模板客服自动回复（如转发到用户的 Grok Bot、给带视频或 GIF 的帖打标签尚不支持）写成新功能公告。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://x.com/bot/status/2127825509849743636\" target=\"_blank\" rel=\"noopener\">官方宣布帖</a> · <a href=\"https://x.com/bot/status/2127825511091179534\" target=\"_blank\" rel=\"noopener\">官方用量说明</a> · <a href=\"https://x.com/bot/status/2127825512253059333\" target=\"_blank\" rel=\"noopener\">官方推送说明</a> · <a href=\"https://x.com/ericzakariasson/status/2127826563123278297\" target=\"_blank\" rel=\"noopener\">eric zakariasson 1.4.0</a> · <a href=\"https://x.com/poteto/status/2127826975704088770\" target=\"_blank\" rel=\"noopener\">lauren 提醒</a> · <a href=\"https://x.com/mattyp/status/2127876249452511497\" target=\"_blank\" rel=\"noopener\">matt palmer 说明</a></p>"
+          },
+          {
+            "title": "2. Grok Bot 1.6.0 正在推送：例程更稳、结账改住更安全、Google 登录更干净、聊天加载更快",
+            "blurb": "eric zakariasson 宣布 Grok Bot 1.6.0 正在推送，并称这次「主要是可靠性和打磨」：例程更稳、结账时修改住宿更安全、Google 登",
+            "body": "<ul>\n  <li>eric zakariasson 宣布 Grok Bot 1.6.0 正在推送，并称这次「主要是可靠性和打磨」：例程更稳、结账时修改住宿更安全、Google 登录更干净，以及聊天加载更快。以上均为团队原帖中的功能说明，不是独立评测，也不应扩大为全面重做。</li>\n  <li>他在稍早时还说明，changelog 会在新版本稳定并推送到足够用户之后再发，因此本条以这条 1.6.0 推送说明为准，不把未核到的完整变更列表写进去。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://x.com/ericzakariasson/status/2127901427809095719\" target=\"_blank\" rel=\"noopener\">eric zakariasson 1.6.0</a></p>"
+          }
+        ]
+      },
+      {
+        "title": "实用教程 / 社区分享",
+        "items": [
+          {
+            "title": "3. matt palmer：Grok Build 的 /learn 会阅读过往会话并生成可勾选的报告",
+            "blurb": "matt palmer 介绍 TUI 提示：在 Grok Build 中使用 /learn，会阅读你过去的会话，找出你反复输入的内容；它会显示费用、写出报告，再",
+            "body": "<ul>\n  <li>matt palmer 介绍 TUI 提示：在 Grok Build 中使用 /learn，会阅读你过去的会话，找出你反复输入的内容；它会显示费用、写出报告，再由你选择要应用的部分，例如把常见模式做成 skill。这是视频帖，未完整观看，步骤以帖文为准。这是团队用法说明，不是单独的版本公告。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://x.com/mattyp/status/2128126835045400665\" target=\"_blank\" rel=\"noopener\">matt palmer 演示说明</a></p>"
+          },
+          {
+            "title": "4. 团队建议：日常事务用 Grok Bot，写代码用 Grok Build，二者有原生连接器",
+            "blurb": "matt palmer 在回复中建议：日常任务用 Grok Bot，写代码用 Grok Build；两者有原生连接器，可以用 Bot 在 Build 里按所选模",
+            "body": "<ul>\n  <li>matt palmer 在回复中建议：日常任务用 Grok Bot，写代码用 Grok Build；两者有原生连接器，可以用 Bot 在 Build 里按所选模型跑工作流。这是团队成员的使用建议，不是新功能发版说明。Grok Build 由 Cursor 更名而来，上一期已交付更名与 Agents Window 等说明，本条不重复当作首次宣布。</li>\n  <li>他在窗口开始后还发过一条 Grok Build 桌面应用重写后「切换聊天快 10 倍」的演示。这是团队性能表述，不是独立实测；与上一期已报的公开测试和响应速度说明属同一产品线跟进，不另开新首发条目。</li>\n</ul>\n<p class=\"source\">来源：<a href=\"https://x.com/mattyp/status/2128142591699058700\" target=\"_blank\" rel=\"noopener\">matt palmer 建议</a></p>"
+          }
+        ]
+      }
+    ]
+  }
+}
