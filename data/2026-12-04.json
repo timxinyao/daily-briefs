@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-04",
+  "morning": {
+    "heading": "AI 早报｜2026 年 12 月 4 日",
+    "coverage_note": "<p>本期覆盖上海时间 2026 年 12 月 3 日全日（UTC 2026-12-02T16:00:00Z 至 2026-12-03T16:00:00Z，含起点不含终点），发布日为 2026 年 12 月 4 日。19 个固定 X 源全部翻完页，合计 237 条（根 75 / 回复 162；引用 51、X Article 2、视频 14、note 17，已排除转帖）。选题、数字与成文依据已采集的公开原帖和一手官方页。窗口内 14 条视频均未完整观看，不另发视频深读。新 X Article 对照近期台账去重后，卡兹克《AI让VR再次伟大。》与卡尔的AI沃茨《实测字节新出的语音双模型，AI视频创作又有1条新工作流了》列入本期深读。赛博禅心使用公开订阅源，窗口内 1 篇《尘封 17 年的比特币，今天逐个苏醒》，正文可读，不记没读到，也不记空转；该文未纳入主简报。主人收藏／自推未读到。量子位、机器之心未系统通读。官方 @bot 根帖已完整检索（1 条小企业连接器公告）；自动回复仅抽样窗口末段较新的 500 条（约 12:27–15:59 UTC），均为回复，不写入简报。Jack Clark @jackclarkSF 窗口内 0 帖，记空转。Varun Mohan 与 Andrew Ambrosino 有帖，但无符合口径的专项更新，不记空转。</p>",
+    "items": [
+      {
+        "title": "Gemini 4 Live 发布：首次出声降至 0.39 秒，支持可调思考强度",
+        "blurb": "Google 推出 Gemini 4 Live 与 Gemini 4 Live Translate。按官方口径，Live 相较 Gemini 3.8 Live，",
+        "body": "<p>Google 推出 Gemini 4 Live 与 Gemini 4 Live Translate。按官方口径，Live 相较 Gemini 3.8 Live，首次出声时延改善超过 3 倍，降至 <strong>0.39 秒</strong>；开发者可以调整 thinking level，在响应速度与复杂任务处理之间取舍。Live Translate 支持 <strong>70 多种语言</strong>，初始翻译等待时间接近减半。</p>\n<p>开发者可使用 <strong>2,000 多种预设音色</strong>；自定义声音复刻仅面向 Gemini API <strong>Tier 3</strong> 项目，并要求口头同意验证及安全护栏。</p>\n<p><strong>可用性不是全线同步开放：</strong>Live 已在 Antigravity 和 Gemini 应用中提供，正在向 Search 推送；Google AI Studio 与 Gemini Live API 正在推出；Gemini for business 即将提供，相关智能眼镜计划于 <strong>12 月 10 日</strong>上市。</p>\n<p>线索归因：Artificial Analysis。参数与开放范围以 <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\" target=\"_blank\" rel=\"noopener\">Google 官方发布说明</a>为准；本条不采用未完整观看的视频作为实测依据。</p>"
+      },
+      {
+        "title": "MiniMax M4：2.74 万亿总参数、百万上下文，权重尚未开放",
+        "blurb": "MiniMax 官方公布 M4：原生多模态，2.74 万亿总参数、每 token 激活 660 亿参数、100 万 token 上下文。API 每百万 toke",
+        "body": "<p>MiniMax 官方公布 M4：原生多模态，<strong>2.74 万亿总参数、每 token 激活 660 亿参数、100 万 token 上下文</strong>。API 每百万 token 价格为：输入 <strong>0.80 美元</strong>、输出 <strong>3.10 美元</strong>、缓存输入 <strong>0.05 美元</strong>。</p>\n<p>官方还给出一项跨模型、跨硬件比较：在输出速度为 <strong>100 TPS</strong> 的条件下，部署于华为 950DT 的 M4，吞吐为部署于 NVIDIA GB300 的 Kimi K3.1 的 <strong>3 倍</strong>；其中 Kimi 数据引自 SemiAnalysis。这是 MiniMax 公布的特定配置比较，不能据此概括成芯片通用性能高下。</p>\n<p><strong>M4 尚未开放权重。</strong>官方表示，完成内部与第三方安全评估后将继续推进开放权重，希望在未来数周内完成；“处于中国模型与开源模型智能前沿”也是官方自我评价，并不意味着它已是开源模型。</p>\n<p>线索归因：Gorden。核对：<a href=\"https://www.minimax.io/blog/m4\" target=\"_blank\" rel=\"noopener\">MiniMax M4 官方介绍与定价</a>。</p>"
+      },
+      {
+        "title": "OpenAI 与 SpaceX 达成新协议：模型继续留在 Grok Build",
+        "blurb": "OpenAI 在原 Cursor 合作说明中新增更新：已与 SpaceX 达成新协议，OpenAI 模型将继续在 Grok Build（原 Cursor）中提供",
+        "body": "<p>OpenAI 在原 Cursor 合作说明中新增更新：已与 SpaceX 达成新协议，<strong>OpenAI 模型将继续在 Grok Build（原 Cursor）中提供</strong>，并将扩大 Astra 模型对更多开发者与企业的可用范围。</p>\n<p>官方同时称，协议加强了对模型及其输出使用方式的保护。材料未披露具体商业条款，也未给出 Astra 扩大访问的完整时间表，不据此推断独家安排或其他交易条件。</p>\n<p>来源归因：<a href=\"https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/\" target=\"_blank\" rel=\"noopener\">OpenAI 官方更新</a>；对应 <a href=\"https://x.com/OpenAI/status/2128275305320399293\" target=\"_blank\" rel=\"noopener\">OpenAI 官方公告帖</a>发布于本期窗口内。</p>"
+      },
+      {
+        "title": "AWS AI Factories 支持客户数据中心内推理，涉及 Claude 与 OpenAI 模型",
+        "blurb": "AWS 宣布，客户可以通过 AI Factories，在自己的数据中心使用经 Amazon Bedrock 提供的 Claude 与 OpenAI 模型。企业提",
+        "body": "<p>AWS 宣布，客户可以通过 AI Factories，在自己的数据中心使用经 Amazon Bedrock 提供的 Claude 与 OpenAI 模型。企业提供<strong>场地、电力和冷却</strong>，AWS 负责基础设施建设与运维。</p>\n<p>Anthropic 的说明明确：Claude 推理在客户数据中心内完成，<strong>prompts 和 outputs 留在本地</strong>；支持 Opus、Sonnet、Haiku，Fable 的可用性视地区而定。AWS 同样提示，模型可用性因地区而异。</p>\n<p>这不是向所有客户无条件提供全部模型权重，也不是企业自行安装即可运行的普通本地部署方案。</p>\n<p>来源归因：<a href=\"https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/\" target=\"_blank\" rel=\"noopener\">AWS 官方公告</a>；交叉核对：<a href=\"https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories\" target=\"_blank\" rel=\"noopener\">Anthropic 部署说明</a>。</p>"
+      },
+      {
+        "title": "Fish Audio S3 Pro：AA 发音稳健性第一，计价单位须看清 bytes",
+        "blurb": "Fish Audio 发布语音合成模型 S3 Pro，已在网页、应用与 API 提供，支持 68 种语言。Artificial Analysis 的 Pronu",
+        "body": "<p>Fish Audio 发布语音合成模型 S3 Pro，已在网页、应用与 API 提供，支持 <strong>68 种语言</strong>。Artificial Analysis 的 Pronunciation Robustness 评测给出 <strong>95.8%</strong>，在该基准排名第一。</p>\n<p>其他榜单须分开看：AA 原帖口径为 <strong>Provider Voice Arena 第 3</strong>，与 Qwen-Audio-3.1-TTS-Plus、Eleven v4 Turbo 统计上持平；<strong>Controlled Voice Arena 第 4</strong>。不把厂商博客的“并列总榜第一”直接写成 AA 各榜第一。</p>\n<p><strong>官方价格是每百万 UTF-8 bytes 15 美元，不是每百万字符。</strong>AA 帖使用 characters 表述，与官方计费单位不一致，本报以官方为准。另有免费入口 <code>s3-pro-free</code>，但不包含付费企业协议可提供的相关保障。</p>\n<p>线索归因：Artificial Analysis。核对：<a href=\"https://fish.audio/blog/fish-audio-s3-pro/\" target=\"_blank\" rel=\"noopener\">Fish Audio S3 Pro 官方说明</a>。</p>"
+      },
+      {
+        "title": "八家公司联合支持加速迁移至 NIST 后量子密码标准",
+        "blurb": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 联合声明，支持美国政府关于",
+        "body": "<p>Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 联合声明，支持美国政府关于尽快迁移至 <strong>NIST 后量子密码标准</strong>的指导，并协助组织与政府实施迁移。</p>\n<p><strong>签署名单没有 SpaceX，包含 Anthropic。</strong>本条已纠正线索帖的名单误差。所附声明正文没有“立即替换 RSA-2048 及 256 位椭圆曲线”的具体要求，也不能据此认定相关算法已被破解。</p>\n<p>线索归因：<a href=\"https://x.com/guizang/status/2128403912172753192\" target=\"_blank\" rel=\"noopener\">歸藏相关帖</a>。核对：<a href=\"https://openai.com/index/joint-statement-post-quantum-cryptography/\" target=\"_blank\" rel=\"noopener\">OpenAI 联合声明全文</a>与 <a href=\"https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/\" target=\"_blank\" rel=\"noopener\">Google 声明页</a>。</p>"
+      },
+      {
+        "title": "桑德斯呼吁暂停先进 AI、禁止超级智能：这是政治主张，不是已通过法律",
+        "blurb": "美国参议员伯尼·桑德斯在参议院讲话中，将 AI 称为他眼中的“国家紧急状态”，呼吁国会立法暂停先进 AI 研发并禁止超级智能。",
+        "body": "<p>美国参议员伯尼·桑德斯在参议院讲话中，将 AI 称为他眼中的“国家紧急状态”，呼吁国会立法暂停先进 AI 研发并禁止超级智能。</p>\n<p>本包一手材料是其办公室发布的 <strong>12 月 2 日预备讲话稿</strong>。这代表参议员的判断与立法诉求，<strong>不代表美国已宣布相应紧急状态，也不代表禁令已经通过</strong>。</p>\n<p>讲话提到的“81% 认为国会监管不足”未附民调机构与方法，“数以亿计”的竞选捐款和游说说法也未给出可核对数据；本条不将它们列为独立核实结论。</p>\n<p>线索归因：宝玉。核对：<a href=\"https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/\" target=\"_blank\" rel=\"noopener\">桑德斯办公室发布的预备讲话全文</a>。</p>"
+      },
+      {
+        "title": "源统计",
+        "blurb": "主简报：7 条，不含本统计；深读与 Grok Bot 栏目另计。",
+        "body": "<ul>\n  <li><strong>主简报：7 条</strong>，不含本统计；深读与 Grok Bot 栏目另计。</li>\n  <li><strong>主简报固定订阅源入选：4 / 20（20%）</strong>。分母为 19 个固定 X 源与 1 个赛博禅心公众号。</li>\n  <li><strong>固定订阅源主简报归因：</strong>Artificial Analysis 2 条；Gorden 1 条；歸藏 1 条；宝玉 1 条。同一条简报的官方交叉核对不重复计入上述归因。</li>\n  <li><strong>直接官方来源主归因：</strong>OpenAI 1 条；AWS 1 条。</li>\n  <li>19 个固定 X 源均已检索，窗口内共 <strong>237 帖</strong>，不含转帖。唯一窗口内 0 帖的固定 X 源是<strong>杰克·克拉克（Jack Clark）</strong>；有帖但未入选的来源不算空转。</li>\n  <li>赛博禅心本期文章已完整阅读，主题以比特币钱包为主，未单独入选；其后量子密码交叉内容已由联合声明条目覆盖。</li>\n  <li>量子位、机器之心未系统通读；主人收藏未读。视频均未完整观看，本期不另发视频深读。</li>\n</ul>",
+        "numbered": false
+      }
+    ]
+  },
+  "depth": {
+    "lede": "<p>本期另列 2 篇新 X Article：一篇是卡兹克对 PICO Space Pro 的上手长文，一篇是卡尔的AI沃茨对 Seed Audio 1.5 与 Seed TTS 3.0 的实测工作流。两篇均未见于近期深读台账。窗口内视频均未完整观看，不另发视频深读。</p>",
+    "items": [
+      {
+        "title": "卡兹克｜《AI让VR再次伟大。》",
+        "blurb": "类型：X Article · 上手体验与观点",
+        "body": "<p><strong>类型：X Article · 上手体验与观点</strong></p>\n<p><a href=\"https://x.com/i/article/2128335164401188864\" target=\"_blank\" rel=\"noopener\">阅读 X Article 原文</a> · <a href=\"https://x.com/Khazix0918/status/2128337495473766754\" target=\"_blank\" rel=\"noopener\">查看作者发布帖</a></p>\n<h3>这篇真正讨论的不是头显规格，而是内容供给</h3>\n<p>卡兹克以上手 PICO Space Pro 为切口，提出一个判断：VR 长期缺少的可能不只是更轻、更清晰的硬件，而是能持续、低成本生产空间内容的工具。</p>\n<p>文章把 PICO World 与 PICO CLI 放在一起看：前者承载可进入的三维内容，后者让 Agent 参与资产生成、场景搭建与真机调试。作者据此设想，个人创作者可以从“生成演示视频”进一步走向“发布别人能够进入的世界”。</p>\n<p>这是作者对产业瓶颈与未来路径的分析，<strong>不是已经得到验证的 VR 复苏因果结论</strong>。文中“内容生产成本下降 90% 或 99%”属于假设，不是测量结果。</p>\n<h3>可借鉴的实践：把 Agent 接到完整交付链路</h3>\n<p>作者描述了一个定制过山车场景的过程：</p>\n<ol>\n  <li>让 Agent 读取 PICO CLI 安装说明，准备开发环境。</li>\n  <li>打开设备开发者模式，通过 USB 连接主机。</li>\n  <li>描述目标体验，并向 Agent 提供可调用的工具与资产。</li>\n  <li>选择 Unity 路线，生成后在头显中体验，再考虑优化。</li>\n</ol>\n<p>这套流程的参考价值，是把自然语言创作接到真实设备与内容分发端。作者称第一版已经能体验，同时也承认场景粗糙、性能仍需优化。<strong>它是一个个人案例，不代表复杂 XR 项目都能一次生成交付。</strong></p>\n<h3>证据边界</h3>\n<p>文中的 <strong>264g、单眼 4K Micro-OLED、中心 PPD 超过 45、透视延迟低于 10ms</strong> 等数字，目前只有作者描述；本包未提供 PICO 官方规格页，不能当作本报已核对的官方参数。</p>\n<p>“几乎看不到像素点”“重新对 VR 充满期待”等属于作者主观体验。本文依据文字全文整理，<strong>未完整观看文内演示视频</strong>，不对画质、流畅性与眩晕程度作独立确认。</p>"
+      },
+      {
+        "title": "卡尔的AI沃茨｜《实测字节新出的语音双模型，AI视频创作又有1条新工作流了》",
+        "blurb": "类型：X Article · 工作流实测",
+        "body": "<p><strong>类型：X Article · 工作流实测</strong></p>\n<p><a href=\"https://x.com/aiwarts/status/2128515391697940557\" target=\"_blank\" rel=\"noopener\">阅读作者长文原帖</a></p>\n<h3>核心区分：视频全流程，与精细人声制作</h3>\n<p>这篇不是 Seed Audio 1.5 或 Seed TTS 3.0 的新品首发，而是作者围绕实际创作任务做的新一轮测试。</p>\n<p>作者将两者分工概括为：</p>\n<ul>\n  <li><strong>Seed Audio 1.5：</strong>围绕视频处理对白、音效与配乐，适合补声音、重配声音、拆音轨和多语种翻配。</li>\n  <li><strong>Seed TTS 3.0：</strong>侧重人声表现与逐句控制，适合用情绪标签调整台词、复刻音色，以及保持跨语言声线一致性。</li>\n</ul>\n<p>这些是作者使用后的归纳，不是本报独立评测结论。</p>\n<h3>最值得尝试的两条链路</h3>\n<p><strong>链路一：先把声音演好，再让视频参考声音。</strong>  <br>作者用带有咳嗽、停顿和情绪变化的台词作为参考，比较直接提示生成与音频参考生成的效果。他认为，声音能给视频模型提供更具体的节奏与表演信息。</p>\n<p>文章开头在介绍 Seed Audio 时，实际举例写的是先用 Seed TTS 3.0 生成台词。整理时应按具体步骤理解，不能把两款模型在示例中的作用混为一谈。</p>\n<p><strong>链路二：保留满意画面，把声音拆出来修改。</strong>  <br>作者展示给既有视频重配声音，再将人声、音效、配乐拆成独立轨道进入后期的做法。它试图解决的问题是：画面已经满意时，不必因为一句台词或一段配乐不合适，就把整条视频重新生成。</p>\n<h3>哪些部分还不能当作已核实规格</h3>\n<p>作者提到的参考音色数量、生成时长、语言覆盖、情绪标签数量、接入平台与价格，本包未附对应官方页核验，本文不将其列为已确认产品参数，也不沿用跨厂商价格优劣结论。</p>\n<p>关于“口型更准”“方言不串味”“音色还原”等效果，均是作者的案例观察。本文依据文字全文整理，<strong>未完整观看文内演示视频</strong>；案例也不足以证明效果提升完全来自某一种输入方式。</p>\n<p>这篇适合拿来设计自己的小规模对照测试：固定画面、模型和目标台词，比较音频参考、声音后配及直接音画生成各自的返工成本。</p>"
+      }
+    ]
+  },
+  "grokbot": {
+    "heading": "每日 Grok Bot 动态｜2026-12-04",
+    "lede": "<p>覆盖：2026 年 12 月 3 日（Asia/Shanghai）。本栏只讨论 Grok Bot 产品与用法，不含 Grok Build 或其他模型合作消息。</p>",
+    "groups": [
+      {
+        "title": "官方 / 团队动态",
+        "items": [
+          {
+            "title": "1. 小企业连接器更新：新增 QuickBooks 与 Google 增长工具",
+            "blurb": "Grok Bot 官方介绍了面向小企业的连接器，明确称近期新增 QuickBooks、Google Search Console、Google Analytic",
+            "body": "<p>Grok Bot 官方介绍了面向小企业的连接器，明确称<strong>近期新增 QuickBooks、Google Search Console、Google Analytics 和 Google Ads</strong>。不能把页面列出的全部连接器都视为本日新增。</p>\n<p>官方按业务分为四组：</p>\n<ul>\n  <li><strong>财务：</strong>QuickBooks、Gusto。</li>\n  <li><strong>销售：</strong>GoHighLevel、HubSpot、Zoho、WhatsApp Business、Jobber。</li>\n  <li><strong>商店：</strong>Shopify。</li>\n  <li><strong>增长：</strong>Google Search Console、Google Analytics、Google Ads、TikTok Business。</li>\n</ul>\n<p>官方建议先从熟悉的一项工作开始，连接必要工具，明确哪些决策需要人工批准，再逐步扩大 Bot 的责任。入口在桌面侧栏或移动端搜索栏旁的 <strong>Connect apps</strong>，也可以直接请 Bot 连接应用。</p>\n<p class=\"source\">来源：<a href=\"https://x.com/bot/status/2128207130079658268\" target=\"_blank\" rel=\"noopener\">Grok Bot 官方公告帖</a> · <a href=\"https://grok.com/news/grok-bot-small-business-connectors\" target=\"_blank\" rel=\"noopener\">小企业连接器官方说明</a>。</p>"
+          },
+          {
+            "title": "2. 群聊弃用计划撤回：可预见的未来继续保留",
+            "blurb": "Eric 明确更新：团队决定不再弃用群聊，在可预见的未来继续保留；日后可能重新评估。",
+            "body": "<p>Eric 明确更新：团队决定<strong>不再弃用群聊，在可预见的未来继续保留</strong>；日后可能重新评估。</p>\n<p>这取代了上期关于群聊可能转只读或撤回、日期未定的旧口径。但它也不等于永久保留承诺。</p>\n<p class=\"source\">来源：<a href=\"https://x.com/ericzakariasson/status/2128275568068292972\" target=\"_blank\" rel=\"noopener\">Eric 关于群聊保留的回复</a>。</p>"
+          }
+        ]
+      },
+      {
+        "title": "实用教程 / 社区经验",
+        "items": [
+          {
+            "title": "3. 团队长文：优秀的团队 Bot 不能靠一次提示完成",
+            "blurb": "Eric 在《Best practices for building team Bots》中，分享了搭建内部账户与订阅开通 Bot 的经验。他称该 Bot 是 ",
+            "body": "<p>Eric 在《Best practices for building team Bots》中，分享了搭建内部账户与订阅开通 Bot 的经验。他称该 Bot 是 SpaceXSI 内部最受欢迎的团队 Bot，<strong>这是作者自述，未附独立使用统计</strong>。</p>\n<p>文章的五个重点是：</p>\n<ol>\n  <li><strong>把现有 API 包装成 MCP。</strong>复用已有身份与权限体系，把限额、允许域名和高风险审批写进工具层，而非只靠 Bot 记住。</li>\n  <li><strong>建立 onboarding skill。</strong>首次使用时说明能做什么，并引导连接必要应用。</li>\n  <li><strong>把行为与风格写成 skills。</strong>包括查询失败如何追问、回复怎样保持简洁。</li>\n  <li><strong>模拟用户与边界场景。</strong>先测试授权、连接、错误反馈，再交给真实用户使用。</li>\n  <li><strong>建立支持与反馈循环。</strong>集中收集问题，定期提出帮助文档或 skill 更新建议。</li>\n</ol>\n<p>尤其值得借鉴的是工具返回设计：不仅告知成功或失败，还返回剩余额度等有用状态，并记录谁请求了什么操作、结果如何。</p>\n<p>这是<strong>团队教程与作者实践</strong>，不是所有工作区都已具备相同内部工具或自动化配置的功能承诺。</p>\n<p class=\"source\">来源：<a href=\"https://x.com/ericzakariasson/status/2128207123431797100\" target=\"_blank\" rel=\"noopener\">Eric 团队 Bot 长文原帖</a>。</p>"
+          },
+          {
+            "title": "4. 社区用法：把 Bot 放进 iPhone 自定义小组件",
+            "blurb": "Miles Deutscher 分享了在 iPhone 上将 Bot 加为自定义小组件、用于实时跟踪的用法。",
+            "body": "<p>Miles Deutscher 分享了在 iPhone 上将 Bot 加为自定义小组件、用于实时跟踪的用法。</p>\n<p>本包只有社区帖线索，未提供完整设置步骤或支持机型范围；不将其扩写为官方新功能发布。</p>\n<p class=\"source\">来源：<a href=\"https://x.com/MilesDeutscher/status/2128168179524595918\" target=\"_blank\" rel=\"noopener\">Miles 的 iPhone 小组件用法帖</a>。</p>"
+          },
+          {
+            "title": "5. 桌面权限提醒：谨慎授予“始终允许”",
+            "blurb": "蓝哥AI 提醒，不要轻率地把桌面端“在这台电脑上执行”设为始终允许，并称自己的 Bot 卸载了本机 Claude。",
+            "body": "<p>蓝哥AI 提醒，不要轻率地把桌面端“在这台电脑上执行”设为始终允许，并称自己的 Bot 卸载了本机 Claude。</p>\n<p>这是<strong>作者报告的个人经历</strong>，不是已核实的普遍故障，也不能由此判断卸载发生的完整原因。可采纳的谨慎做法是：涉及卸载软件、删除文件或修改系统时，保留逐次确认，并限制不必要的执行权限。</p>\n<p class=\"source\">来源：<a href=\"https://x.com/i/web/status/2128297666572394523\" target=\"_blank\" rel=\"noopener\">蓝哥AI 的桌面执行权限提醒</a>。</p>\n<p><strong>采集范围说明：</strong>官方根帖已翻完，窗口内共 1 条；客服回复仅抽样最近 500 条，未通读全部回复。Matt Palmer 的更新视频未完整观看，本期不据章节标题扩写功能详情，也不另列视频条目。上期已交付的 1.6.0、事件触发与 <code>/learn</code> 等不重复发布。</p>"
+          }
+        ]
+      }
+    ]
+  }
+}
