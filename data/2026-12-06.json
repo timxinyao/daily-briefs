@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-06",
+  "morning": {
+    "heading": "AI 早报｜2026 年 12 月 6 日",
+    "coverage_note": "<p>本期发布日为 2026-12-06，覆盖 Asia/Shanghai 时区 2026-12-05 完整一天，UTC 窗口为 [2026-12-04T16:00:00Z, 2026-12-05T16:00:00Z)。已检索全部 19 个固定 X 源，过滤转推后窗口内共 140 帖，其中根帖 52、回复 88；另扫赛博禅心公开源及材料所列 13 个 Grok 相关账户。赛博禅心窗口内《OpenAI 的 OneGov 计划》正文可读，已与所附官方摘录对照，不记未读到或空转。固定 X 源中卡兹克、大聪明、Ben Tossell、Jack Clark 归一化后为 0 帖；Grok 名单中 0ooooo0 为 0 帖。Tibo、Andrew 有回复但无符合专项口径的更新，不记空转。量子位、机器之心未系统通读；主人收藏未读。@bot 窗口内两条官方根帖已翻完，回复仅抽样最近 100 条，未完整翻查全部回复。视频均未完整观看，不将演示画面效果写成已核实结论。赛博禅心 12-04《联想天禧AI 在 AGI Bar》及 12-03《尘封 17 年的比特币》在上期或更早窗口已见且未入选，本期不作迟到补收。终稿仅依据所给采集文本与一手摘录，未追加外部检索。</p>",
+    "items": [
+      {
+        "title": "Antigravity 远程 Agent 增加浏览器操作、定时任务和 `/swarm`",
+        "blurb": "要点：Varun Mohan 宣布，Remote Agents 现已具备 browser use、scheduled actions 和 /swarm。所附官方",
+        "body": "<ul>\n  <li><strong>要点</strong>：Varun Mohan 宣布，Remote Agents 现已具备 browser use、scheduled actions 和 <code>/swarm</code>。所附官方文档支持这些能力：任务在 Google 管理的云环境执行，关闭浏览器或让本地电脑休眠后仍可继续运行，不要与依赖本地主机在线的 Remote Control 混淆。</li>\n  <li><strong>可用范围</strong>：面向使用个人 Google 账户登录的 Google AI Pro、Ultra 订阅者，逐步推出；免费计划、Google AI Plus，以及 Workspace／Cloud 商务账户不在 Remote Agents 的适用范围内。</li>\n  <li><strong>同期变化</strong>：歸藏、宝玉转发的香港和澳门开放消息，与材料中官方 FAQ 地理名单一致。这不代表上述远程能力向所有计划开放。</li>\n  <li><strong>已核对数字</strong>：通过 CLI 启动 Remote Agents 需 Antigravity CLI <strong>1.4.12 或更新版本</strong>。本次能力更新不另配写新的 App 版本号。</li>\n  <li><strong>链接</strong>：<a href=\"https://x.com/_mohansolo/status/2129020812846125450\" target=\"_blank\" rel=\"noopener\">Varun Mohan 的远程能力公告</a>｜<a href=\"https://antigravity.google.com\" target=\"_blank\" rel=\"noopener\">Antigravity 官方入口</a>｜<a href=\"https://twitter.com/rodydavis/status/2128936957392920959\" target=\"_blank\" rel=\"noopener\">Rody Davis 的香港、澳门开放原帖</a></li>\n</ul>"
+      },
+      {
+        "title": "GLM-5.4 获 AA 42 分：这是新增评测，不是本日首次发布",
+        "blurb": "要点：Artificial Analysis（AA）公布 GLM-5.4 的评测结果；官方文档确认其支持图像、视频等输入及文本输出。需要校正时间口径：材料中的 ",
+        "body": "<ul>\n  <li><strong>要点</strong>：Artificial Analysis（AA）公布 GLM-5.4 的评测结果；官方文档确认其支持图像、视频等输入及文本输出。需要校正时间口径：材料中的 Z.ai 技术博客日期为 <strong>11 月 23 日</strong>，不能据 AA 帖中的“刚发布”将其写成本窗口首次发布。</li>\n  <li><strong>已核对数字</strong>：AA Intelligence Index 在 Max 设置下为 <strong>42 分</strong>，较 GLM-5.3 的 <strong>32 分高 10 分</strong>；AA 所列每任务成本为 <strong>5.08 美元</strong>。官方文档与 AA 页均列 <strong>1M token 上下文</strong>；AA 页所列价格为每百万输入 token <strong>1.40 美元</strong>、输出 token <strong>4.40 美元</strong>。以上评分、成本和价格均为 <strong>AA 页面口径</strong>。</li>\n  <li><strong>边界</strong>：官方介绍其 Loop Transformer 复用基础模型的 <strong>28 层、迭代两次</strong>，同时承认模型可能陷入过长思考；不能只用分数提升概括实际体验。</li>\n  <li><strong>链接</strong>：<a href=\"https://x.com/ArtificialAnlys/status/2128925339179221033\" target=\"_blank\" rel=\"noopener\">AA 本期评测帖</a>｜<a href=\"https://artificialanalysis.ai/models/glm-5-4\" target=\"_blank\" rel=\"noopener\">AA 模型评测与价格页</a>｜<a href=\"https://docs.z.ai/guides/llm/glm-5.4\" target=\"_blank\" rel=\"noopener\">Z.ai 官方使用文档</a>｜<a href=\"https://z.ai/blog/glm-5.4\" target=\"_blank\" rel=\"noopener\">Z.ai 技术博客</a></li>\n</ul>"
+      },
+      {
+        "title": "Copilot Fusion 在 AA 编程 Agent 指数取得 60 分",
+        "blurb": "要点：AA 本期结果显示，GitHub Copilot 使用 Copilot Fusion（max）时在其 Coding Agent Index 领先。Fusi",
+        "body": "<ul>\n  <li><strong>要点</strong>：AA 本期结果显示，GitHub Copilot 使用 Copilot Fusion（max）时在其 Coding Agent Index 领先。Fusion 会协调多个模型家族；这里报道的是评测更新，不是重新发布这一产品。</li>\n  <li><strong>已核对数字</strong>：当前 AA 页面列出指数 <strong>60 分</strong>、平均每任务 <strong>4.13 美元</strong>、耗时 <strong>29.8 分钟</strong>；对应样本中位数分别为 <strong>41 分、2.14 美元、45.6 分钟</strong>。因此，它比样本中位数更快、得分更高，但并非比中位数更便宜。</li>\n  <li><strong>比较口径</strong>：AA 本期帖称，其任务成本约为 Claude Code 中 Opus 5.5 的 <strong>三分之一</strong>；本包当前页面没有相应 Opus 对照价格，不用 10 月旧文价格补算。</li>\n  <li><strong>链接</strong>：<a href=\"https://x.com/ArtificialAnlys/status/2128897423720202341\" target=\"_blank\" rel=\"noopener\">AA 本期 Copilot Fusion 评测帖</a>｜<a href=\"https://artificialanalysis.ai/agents/coding-agents/copilot-cli\" target=\"_blank\" rel=\"noopener\">AA 当前 GitHub Copilot 评测页</a></li>\n</ul>"
+      },
+      {
+        "title": "Haru 开放 122B 全双工语音模型预览权重",
+        "blurb": "要点：higurashi 发布 Haru-122B-A10B-Preview，模型可以同时听和说，而非必须等待用户说完再回复。官方提供网页演示与开放权重，但明确",
+        "body": "<ul>\n  <li><strong>要点</strong>：higurashi 发布 Haru-122B-A10B-Preview，模型可以同时听和说，而非必须等待用户说完再回复。官方提供网页演示与开放权重，但明确这是研究预览，回复质量和稳定性仍有波动。</li>\n  <li><strong>已核对数字</strong>：基于 Qwen3.5-122B-A10B，<strong>122B 总参数、每 token 激活 10B</strong>；每 <strong>133 毫秒</strong>处理一帧用户音频并生成自身音频和文字，不能将其直接等同于端到端响应延迟。官网列出 <strong>9 种语言</strong>、<strong>Apache 2.0</strong> 许可；模型卡列 bfloat16 权重约 <strong>247 GB</strong>。</li>\n  <li><strong>边界</strong>：官网称其为全球最大的开放权重全双工模型“之一”，本期不采用转述中的“目前最大”绝对表述。</li>\n  <li><strong>链接</strong>：<a href=\"https://www.higurashi.ai/haru122b/\" target=\"_blank\" rel=\"noopener\">Haru 官方介绍与演示入口</a>｜<a href=\"https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview\" target=\"_blank\" rel=\"noopener\">Hugging Face 官方模型卡与权重</a>｜<a href=\"https://x.com/Gorden_Sun/status/2129240899800736023\" target=\"_blank\" rel=\"noopener\">Gorden 的采集原帖</a></li>\n</ul>"
+      },
+      {
+        "title": "Devin 新增 `/cloud-setup`：选择性迁移本地 Agent 配置",
+        "blurb": "要点：在 Devin Desktop 打开项目后输入 /cloud-setup，可以扫描本地编程 Agent 的配置，再按卡片选择发送到 Devin Cloud",
+        "body": "<ul>\n  <li><strong>要点</strong>：在 Devin Desktop 打开项目后输入 <code>/cloud-setup</code>，可以扫描本地编程 Agent 的配置，再按卡片选择发送到 Devin Cloud 的内容，包括技能、规则、MCP、密钥、记忆和环境设置。</li>\n  <li><strong>安全边界</strong>：官方文档明确，扫描只读，不执行项目代码或安装器，也不修改、移动、删除项目文件。点击发送前，配置内容留在本机；预先与云端比对时仅发送名称。密钥只有在用户选择并发送后才会上传。</li>\n  <li><strong>已核对范围</strong>：官方明确列出的外部 Agent 包括 Claude Code、Codex、Gemini CLI、Antigravity、GitHub Copilot，以及 Grok Build 的 CLI、Cursor 形态；<strong>不是任意 Agent 均获支持</strong>。组织还需启用 Cloud setup。</li>\n  <li><strong>链接</strong>：<a href=\"https://docs.devin.ai/work-with-devin/cloud-setup\" target=\"_blank\" rel=\"noopener\">Devin 官方操作与安全说明</a>｜<a href=\"https://x.com/Gorden_Sun/status/2129227567647674513\" target=\"_blank\" rel=\"noopener\">Gorden 的采集原帖</a></li>\n</ul>"
+      },
+      {
+        "title": "Ideogram 上线 Illustrator 插件：插件免费，生成仍消耗额度",
+        "blurb": "要点：Ideogram for Adobe Illustrator 支持在画板内生成可编辑矢量、将图片转为 SVG，以及生成、编辑图像。矢量结果以可编辑路径落到",
+        "body": "<ul>\n  <li><strong>要点</strong>：Ideogram for Adobe Illustrator 支持在画板内生成可编辑矢量、将图片转为 SVG，以及生成、编辑图像。矢量结果以可编辑路径落到画板中。</li>\n  <li><strong>已核对数字与条件</strong>：官方列出支持 <strong>Illustrator 2022 及更新版本</strong>，适用于 <strong>macOS、Windows</strong>；插件在 Adobe Exchange 免费提供，<strong>生成消耗 Ideogram credits</strong>。</li>\n  <li><strong>争议复核</strong>：不能把“插件免费”扩写为所有图像生成或矢量化操作均无限免费；本包也不足以确认每类操作的具体计费规则。</li>\n  <li><strong>链接</strong>：<a href=\"https://ideogram.ai/features/adobe-illustrator/\" target=\"_blank\" rel=\"noopener\">Ideogram 官方插件功能与使用条件</a>｜<a href=\"https://x.com/Gorden_Sun/status/2129225096736956721\" target=\"_blank\" rel=\"noopener\">Gorden 的采集原帖</a></li>\n</ul>"
+      },
+      {
+        "title": "Anthropic：今年多数 Claude 模型训练计算量低于 1e26 FLOPs",
+        "blurb": "要点：Anthropic 研究文章指出，今年发布的多数 Claude 模型，包括部分推进能力前沿的模型，其训练计算量低于这一数量级，有些明显更低。文章讨论的是用",
+        "body": "<ul>\n  <li><strong>要点</strong>：Anthropic 研究文章指出，今年发布的多数 Claude 模型，包括部分推进能力前沿的模型，其训练计算量低于这一数量级，有些明显更低。文章讨论的是用哪些指标衡量和约束前沿进展，不是宣布“算力不再重要”。</li>\n  <li><strong>已核对数字</strong>：官方原文写的是 <strong>多数模型低于 1e26 FLOPs</strong>，没有逐一公布这些模型的计算量，也没有披露对应训练金额。文中同时强调，算力仍可能是 AI 研发最重要的资源。</li>\n  <li><strong>比较边界</strong>：Anthropic 与 OpenAI 的预训练损失基于不同数据集和单位，曲线高度不能直接比较；预训练损失也不能单独代表全部能力。橘AI 转述中的 SB 53 触发线、GPT-4.5 对标不作为本文官方结论。</li>\n  <li><strong>链接</strong>：<a href=\"https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\" target=\"_blank\" rel=\"noopener\">Anthropic 关于能力衡量与前沿节奏的研究文章</a>｜<a href=\"https://x.com/oran_ge/status/2129152682414022928\" target=\"_blank\" rel=\"noopener\">橘AI 的讨论帖</a></li>\n</ul>"
+      },
+      {
+        "title": "OpenAI 与加州达成全州协议：免每人平台月费，用量五折",
+        "blurb": "要点：赛博禅心本期报道了 OpenAI 的加州政府协议。以 OpenAI 12 月 4 日博客为准，符合条件的加州州政府及地方机构可使用 ChatGPT Ent",
+        "body": "<ul>\n  <li><strong>要点</strong>：赛博禅心本期报道了 OpenAI 的加州政府协议。以 OpenAI <strong>12 月 4 日</strong>博客为准，符合条件的加州州政府及地方机构可使用 ChatGPT Enterprise，免每位用户的平台月费，用量费用打五折，无最低席位或消费承诺。这不是“全部使用免费”。</li>\n  <li><strong>已核对数字</strong>：协议服务对象是为加州近 <strong>4000 万居民</strong>工作的公共部门；官方将其纳入 <strong>OneGov 2.0</strong>，并列出 <strong>12 月 10 日</strong>说明会。</li>\n  <li><strong>新旧事实分开</strong>：约 <strong>2300 万</strong>公职人员的资格范围、原价每人每月 <strong>15 美元</strong>降至零等，是 <strong>9 月 10 日</strong>公布的既有框架，不是本次加州协议新增宣布。</li>\n  <li><strong>案例校正</strong>：加州博客写明尼苏达翻译工作从数周缩短至 <strong>48 小时以内</strong>；不采用二手文章中的“两小时、3000 份、每月省 10 万美元”。</li>\n  <li><strong>链接</strong>：<a href=\"https://openai.com/index/expanding-ai-access-california-government/\" target=\"_blank\" rel=\"noopener\">OpenAI 加州协议官方公告</a>｜<a href=\"https://openai.com/index/expanding-ai-access-us-government/\" target=\"_blank\" rel=\"noopener\">9 月 OneGov 框架公告</a>｜<a href=\"https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ==&amp;mid=2247523392&amp;idx=1&amp;sn=28594e67e7f375b54a53d5f80fd58f94\" target=\"_blank\" rel=\"noopener\">赛博禅心《OpenAI 的 OneGov 计划》</a></li>\n</ul>"
+      },
+      {
+        "title": "歸藏观察到抖音 CLI 大幅缩减命令，尚未见官方书面确认",
+        "blurb": "要点：歸藏称，抖音官方 CLI 的命令数量从 47 个减至 9 个，发布内容、互动历史、评论、AI 分身和自建 Agent 等能力被移除。",
+        "body": "<ul>\n  <li><strong>要点</strong>：歸藏称，抖音官方 CLI 的命令数量从 <strong>47 个减至 9 个</strong>，发布内容、互动历史、评论、AI 分身和自建 Agent 等能力被移除。</li>\n  <li><strong>核对结果</strong>：上述数量和移除范围是<strong>歸藏观察口径，未获官方独立确认</strong>。本包采集时，官方安装指南仍在线，仍出现 <code>video list</code> 等示例，也仍描述写入操作需确认并传入 <code>--yes</code>。</li>\n  <li><strong>边界</strong>：文档保留不证明每个接口都能运行；但个人观察也不足以证明平台全面下线相关能力。本期仅报道这一后续观察，不重发上期“实验性官方 CLI 上线”新闻。</li>\n  <li><strong>链接</strong>：<a href=\"https://x.com/op7418/status/2129073337582354760\" target=\"_blank\" rel=\"noopener\">歸藏关于命令缩减的原帖</a></li>\n</ul>"
+      },
+      {
+        "title": "AA 手机实测：iPhone 18 Pro 本地小模型输出速度中位数约快 50%",
+        "blurb": "要点：AA 比较 iPhone 18 Pro 与 iPhone 17 Pro 的本地小模型输出速度。结论限定于所测模型与同一推理框架，不代表所有本地 AI 任务",
+        "body": "<ul>\n  <li><strong>要点</strong>：AA 比较 iPhone 18 Pro 与 iPhone 17 Pro 的本地小模型输出速度。结论限定于所测模型与同一推理框架，不代表所有本地 AI 任务均有同样提升。</li>\n  <li><strong>已核对数字</strong>：AA <strong>12 月 5 日原帖</strong>称，测试覆盖 <strong>33 个小模型</strong>，输出 token 速度提升的中位数约 <strong>50%</strong>，各模型约 <strong>30%—60%</strong>；两款手机均为 <strong>12 GB RAM</strong>，使用相同的 llama.cpp。</li>\n  <li><strong>来源边界</strong>：本包硬件页面列出两款设备，但抓取正文未完整呈现这组对比句；提升比例与测试数量以 AA 当日原帖为准，不归为苹果官方数据。</li>\n  <li><strong>链接</strong>：<a href=\"https://x.com/ArtificialAnlys/status/2129013124951118239\" target=\"_blank\" rel=\"noopener\">AA 手机本地推理对比原帖</a>｜<a href=\"https://artificialanalysis.ai/hardware-inference-stack/mobile-phones\" target=\"_blank\" rel=\"noopener\">AA 手机推理测试与方法页</a></li>\n</ul>"
+      },
+      {
+        "title": "源统计",
+        "blurb": "主简报入选 10 条；扫过固定订阅源 20 个（19 个固定 X 源＋赛博禅心），入选条数／订阅源数为 10／20＝50%，不代表有贡献源覆盖率。",
+        "body": "<p>主简报入选 <strong>10 条</strong>；扫过固定订阅源 <strong>20 个</strong>（19 个固定 X 源＋赛博禅心），入选条数／订阅源数为 <strong>10／20＝50%</strong>，不代表有贡献源覆盖率。</p>\n<p>按每条唯一主归因计：<strong>Artificial Analysis 3 条、Gorden 3 条、Varun Mohan 1 条、橘AI 1 条、赛博禅心 1 条、歸藏 1 条</strong>。宝玉及歸藏对 Antigravity 地区开放的补充线索不重复增加归因数。官方页面用于核数，不加入固定源分母；深读与 Grok 专报不计入上述分子。</p>\n<p>窗口内空转源：<strong>卡兹克、大聪明、Ben Tossell、Jack Clark</strong>。其余未入选源不等于空转。</p>",
+        "numbered": false
+      }
+    ]
+  },
+  "depth": {
+    "lede": "<p>本期另列 1 篇新 X Article：Gorden 写生成式 AI 带来的智力债。窗口内未另选独立视频深读。</p>",
+    "items": [
+      {
+        "title": "Gorden｜生成式 AI 带来的智力债",
+        "blurb": "作者：Gorden",
+        "body": "<ul>\n  <li><strong>作者</strong>：Gorden</li>\n  <li><strong>类型</strong>：X Article</li>\n  <li><strong>中文摘要</strong>：文章借“技术债”讨论把思考、写作和判断交给生成式 AI 后可能积累的“智力债”：人能交付结果，却未必理解结果；长期减少独立练习，还可能削弱审核和纠错能力。作者将可追责性作为依赖人类专业服务与依赖模型的重要区别，主张区分需要工具消除的无效摩擦，与帮助人建立理解的必要练习。以上为文章观点，不作为已证实的普遍因果结论。</li>\n  <li><strong>阅读说明</strong>：文章自述由 AI 辅助写作、人工审核，改写自 Noema 英文文章。文中引用的实验百分比及历史案例，本包未附相应一手研究供逐项复核，因此本摘要不复述其数字。</li>\n  <li><strong>原文链接</strong>：<a href=\"https://x.com/Gorden_Sun/status/2129217264910250228\" target=\"_blank\" rel=\"noopener\">Gorden《生成式AI带来的智力债》X Article</a>｜<a href=\"https://www.noemamag.com/intellectual-debt-after-generative-ai/\" target=\"_blank\" rel=\"noopener\">文章注明的 Noema 英文来源</a></li>\n</ul>\n<p>本期未另选独立视频深读；普通新闻展开和站外博客转述不冒充 X Article，Grok 产品相关视频留在专报。</p>"
+      }
+    ]
+  },
+  "grokbot": {
+    "heading": "每日 Grok Bot 动态｜2026-12-06",
+    "lede": "<p>本期覆盖上海时间 2026 年 12 月 5 日全日。</p>",
+    "groups": [
+      {
+        "title": "官方与团队更新",
+        "items": [
+          {
+            "title": "1. Grok Bot 可以使用用户自己的电话号码拨打电话",
+            "blurb": "要点：@bot 官方根帖确认，Grok Bot 现可使用用户自己的电话号码拨打电话。",
+            "body": "<ul>\n  <li><strong>要点</strong>：@bot 官方根帖确认，Grok Bot 现可使用用户自己的电话号码拨打电话。</li>\n  <li><strong>已核对范围</strong>：团队成员 matt palmer 随后表示，美国新增支持华盛顿州、伊利诺伊州，现已覆盖美国 <strong>50 州</strong>。这不等于已支持中国大陆或 <code>+86</code> 电话号码；本包没有相应官方确认。</li>\n  <li><strong>视频说明</strong>：官方原帖附带视频，<strong>这是视频，未完整观看</strong>；不据画面补写绑定流程、运营商兼容性或资费。</li>\n  <li><strong>链接</strong>：<a href=\"https://x.com/bot/status/2128928386970255681\" target=\"_blank\" rel=\"noopener\">@bot 官方电话更新</a>｜<a href=\"https://x.com/mattyp/status/2128935828529484135\" target=\"_blank\" rel=\"noopener\">团队关于美国 50 州覆盖的回复</a></li>\n</ul>"
+          },
+          {
+            "title": "2. iOS 版 Grok Bot 可以连接 Apple Health",
+            "blurb": "要点：@bot 官方确认，iOS 版可连接 Apple Health，用于追踪锻炼、同步其他 App 的数据，以及围绕健康数据提问。",
+            "body": "<ul>\n  <li><strong>要点</strong>：@bot 官方确认，iOS 版可连接 Apple Health，用于追踪锻炼、同步其他 App 的数据，以及围绕健康数据提问。</li>\n  <li><strong>已核对范围</strong>：本期确认的平台为 <strong>iOS</strong>。官方根帖没有列出全部数据字段、读写权限或医疗用途承诺，不扩写成 Android 同步上线，也不写成诊断功能。</li>\n  <li><strong>链接</strong>：<a href=\"https://x.com/bot/status/2128962106926243931\" target=\"_blank\" rel=\"noopener\">@bot 官方 Apple Health 公告</a></li>\n</ul>"
+          },
+          {
+            "title": "3. Grok for Builders 开放申请，权益包含 Grok Bot",
+            "blurb": "要点：eric zakariasson 宣布面向使用 Grok 构建项目的开发者和开源维护者推出扶持计划。官方申请页确认，计划成员获得 Ultra 订阅、新模型",
+            "body": "<ul>\n  <li><strong>要点</strong>：eric zakariasson 宣布面向使用 Grok 构建项目的开发者和开源维护者推出扶持计划。官方申请页确认，计划成员获得 Ultra 订阅、新模型与功能的提前体验机会，以及直连团队的沟通渠道。</li>\n  <li><strong>已核对范围</strong>：官方页列出 Ultra 涵盖 Grok Build、API、Grok、Grok Bot 和 X 权益，采用<strong>一个账户、共享用量池</strong>。本包没有明确每位申请者的固定 token 数、补贴期限或审核时限，不把社区“每月 200 美元”等说法写成官方承诺。</li>\n  <li><strong>视频说明</strong>：团队发布帖附视频，<strong>这是视频，未完整观看</strong>；权益依据原帖文字及官方页面。</li>\n  <li><strong>链接</strong>：<a href=\"https://x.com/ericzakariasson/status/2128904992685973913\" target=\"_blank\" rel=\"noopener\">eric zakariasson 的发布原帖</a>｜<a href=\"https://grok.com/builders\" target=\"_blank\" rel=\"noopener\">Grok for Builders 官方申请与权益页</a></li>\n</ul>"
+          }
+        ]
+      },
+      {
+        "title": "实用用法",
+        "items": [
+          {
+            "title": "实用用法",
+            "blurb": "Apple Health 连接后的提问示例：确认 iOS 端已连接、所需数据可用后，可以尝试询问：“请汇总最近一周能读取到的锻炼记录；缺少哪些日期或字段请直接列",
+            "body": "<p><strong>Apple Health 连接后的提问示例</strong>：确认 iOS 端已连接、所需数据可用后，可以尝试询问：“请汇总最近一周能读取到的锻炼记录；缺少哪些日期或字段请直接列出，不要估算。”这是根据官方公布用途整理的提问示例，不是实测教程，也不代表官方承诺支持任意健康字段。</p>\n<p>本期未另选社区独立教程：旧版用法不重发；仅有标题、缺少完整操作材料或未能核实功能边界的转述不纳入。</p>\n<p><strong>版本口径</strong>：采集时，<a href=\"https://grok.com/product/bot/changelog\" target=\"_blank\" rel=\"noopener\">Grok Bot 官方更新日志</a>仍以 <strong>2026-12-03 的 1.7.0</strong> 为最新，尚未列出本期电话和 Apple Health 更新。上述消息以官方根帖和团队原帖为准，不编造新版本号，也不重发上期已交付的 1.7.0 功能清单。</p>",
+            "numbered": false
+          }
+        ]
+      }
+    ]
+  }
+}
