@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-07",
+  "morning": {
+    "heading": "AI 早报｜2026 年 12 月 7 日",
+    "coverage_note": "<p>本期发布日为 2026-12-07，覆盖 Asia/Shanghai 时区 2026-12-06 完整一天，UTC 窗口为 [2026-12-05T16:00:00Z, 2026-12-06T16:00:00Z)。材料记录已检索全部 19 个固定 X 源，排除转推后共 157 帖（根帖 49、回复 108），另扫赛博禅心，共 20 个固定订阅源；赛博禅心公开源及窗口内《闫俊杰：从 M3 到 M4，MiniMax 经历了什么》正文可读，已用于本期，不记空转。固定源空转为卡兹克、卡尔的AI沃茨、Artificial Analysis、Ben Tossell。赛博禅心此前《OpenAI 的 OneGov 计划》、12-04 和 12-03 旧文，以及已在此前站点出现的《实测 PICO Space Pro》均未迟到补收。Grok 名单 13 个账号已检索，Eric Zakariasson、0ooooo0 窗口内 0 帖；@bot 官方根帖已翻完，共 0 条，回复只抽样最近 100 条，样本时间为 2026-12-06T15:12:45Z 至 15:58:42Z，未通读全部客服回复，不把 @bot 记为空转。量子位、机器之心未系统通读；主人收藏未读；视频均未完整观看。终稿仅依据本文件的采集文字、一手摘录和去重台账编写，未以模型记忆补充链接、数字或功能边界。</p>",
+    "items": [
+      {
+        "title": "OpenAI 与 Anthropic：发现部分互联网加密的底层数学弱点，不构成即时公众威胁",
+        "blurb": "要点：两家公司在日期为 12 月 5 日的联合声明中表示，研究人员测试未发布模型时，分别发现了部分互联网加密所依赖的底层数学弱点。这些弱点一直存在，并非 AI ",
+        "body": "<ul>\n  <li><strong>要点</strong>：两家公司在日期为 <strong>12 月 5 日</strong>的联合声明中表示，研究人员测试未发布模型时，分别发现了部分互联网加密所依赖的底层数学弱点。这些弱点一直存在，并非 AI 新制造的漏洞；两家已向美国政府报告，政府 <strong>12 月 2 日</strong>的公告提及了这些发现。</li>\n  <li><strong>已核对数字</strong>：两家将自身系统迁移至后量子密码的时间，从数年之后提前至 <strong>2027 年上半年</strong>，关键系统更早完成。</li>\n  <li><strong>争议复核</strong>：官方明确称，发现<strong>不影响 NIST 后量子标准，对公众不构成即时威胁</strong>，也与 Anthropic 近期格密码论文无关。声明没有公布具体算法、方法或确切发现时间，不能据此写成“互联网加密已被破解”。</li>\n  <li><strong>去重说明</strong>：这是关于测试发现的另一份联合声明，<strong>不是此前八家公司支持迁移至 NIST 后量子密码标准的行业联署</strong>。</li>\n  <li><strong>链接</strong>：<a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\" target=\"_blank\" rel=\"noopener\">OpenAI 联合声明全文</a>｜<a href=\"https://www.anthropic.com/news/joint-statement-cryptography\" target=\"_blank\" rel=\"noopener\">Anthropic 同文声明</a>｜<a href=\"https://x.com/dotey/status/2129365734069329958\" target=\"_blank\" rel=\"noopener\">宝玉的窗口内解读帖</a></li>\n</ul>"
+      },
+      {
+        "title": "Antigravity 周活达 500 万，Varun 宣布为所有用户重置 Gemini 配额",
+        "blurb": "要点：Varun Mohan 在一手原帖中称，Antigravity 周活跃用户达到新里程碑，并宣布“Resetting Gemini quota for ev",
+        "body": "<ul>\n  <li><strong>要点</strong>：Varun Mohan 在一手原帖中称，Antigravity 周活跃用户达到新里程碑，并宣布“Resetting Gemini quota for everyone”。</li>\n  <li><strong>已核对数字</strong>：原帖披露 <strong>500 万周活跃用户</strong>。配额重置范围沿用其“所有用户”的表述，未披露具体额度或套餐明细，不补写。</li>\n  <li><strong>补充边界</strong>：Varun 在回复 SemiAnalysis 时称，AGY 上线时平均缓存命中率接近 <strong>86%</strong>；这是其纠正外部数字的<strong>回复口径</strong>，不是独立评测。他另称正优先推进移动 App、希望尽快推出，属于计划，<strong>不代表已经上线</strong>。</li>\n  <li><strong>去重说明</strong>：本条只报道用户规模与配额重置，不重发上期远程浏览器、定时任务和 <code>/swarm</code> 更新。歸藏、宝玉的转述合并至本条，主归因保留 Varun。</li>\n  <li><strong>链接</strong>：<a href=\"https://x.com/_mohansolo/status/2129336314948681895\" target=\"_blank\" rel=\"noopener\">Varun 的周活与配额重置原帖</a>｜<a href=\"https://x.com/_mohansolo/status/2129389588741542077\" target=\"_blank\" rel=\"noopener\">缓存命中率回复</a>｜<a href=\"https://x.com/_mohansolo/status/2129324167896109408\" target=\"_blank\" rel=\"noopener\">移动 App 计划回复</a></li>\n</ul>"
+      },
+      {
+        "title": "闫俊杰复盘 MiniMax 从 M3 到 M4：重构基建、集中公司目标，Harness 计划开源",
+        "blurb": "要点：赛博禅心刊出 MiniMax 伙伴日演讲实录。闫俊杰称，做 M3 时公司一度只有一个部门做语言模型，此后转向全公司围绕前沿智能协作，并重构组织与基础设施。",
+        "body": "<ul>\n  <li><strong>要点</strong>：赛博禅心刊出 MiniMax 伙伴日演讲实录。闫俊杰称，做 M3 时公司一度只有一个部门做语言模型，此后转向全公司围绕前沿智能协作，并重构组织与基础设施。他还表示，用于降低前沿模型使用成本的 Harness 将开源，<strong>材料未给出具体日期，也不能写成已经开源</strong>。</li>\n  <li><strong>已核对数字</strong>：实录逐句可核对的说法包括：过去一年重构约 <strong>80% 基建</strong>；预训练基本完成后继续做了 <strong>两个月强化学习</strong>；图中文字列出 <strong>28 个领域强化学习专家</strong>整合成 M4；强化学习系统目前使用整个算力的 <strong>20%</strong>，下一版计划提高到 <strong>50%</strong>。</li>\n  <li><strong>口径说明</strong>：以上是<strong>闫俊杰演讲自述</strong>，不是独立审计或复现实验。“内部只有 50 分”是其主观评价，不是榜单成绩；组织调整与模型进步之间的关系也是其复盘判断，不写成已证实因果。</li>\n  <li><strong>去重说明</strong>：本条选取窗口内新演讲实录，<strong>不重发 M4 发布新闻</strong>。橘AI 的摘句与正文一致，归并为补充线索。</li>\n  <li><strong>链接</strong>：<a href=\"https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ==&amp;mid=2247523425&amp;idx=1&amp;sn=1553e9b0f2bc935129351bac171043b7\" target=\"_blank\" rel=\"noopener\">赛博禅心《闫俊杰：从 M3 到 M4，MiniMax 经历了什么》全文</a>｜<a href=\"https://x.com/oran_ge/status/2129486312030003284\" target=\"_blank\" rel=\"noopener\">橘AI 的演讲摘句</a></li>\n</ul>"
+      },
+      {
+        "title": "MedGemma 2：26B 版推理激活 4B，E4B 面向离线端侧医疗辅助",
+        "blurb": "要点：Gorden 在本窗口介绍 Google MedGemma 2。官方博客实际发布于 2026 年 12 月 3 日，早于本窗口；本期作为此前站点未入选的补",
+        "body": "<ul>\n  <li><strong>要点</strong>：Gorden 在本窗口介绍 Google MedGemma 2。官方博客实际发布于 <strong>2026 年 12 月 3 日</strong>，早于本窗口；本期作为此前站点未入选的补充收录，<strong>不是本窗口首次发布</strong>。模型基于 Gemma 4，供开发者构建查询病历、计算临床评分、引用医院指南等辅助工具。</li>\n  <li><strong>已核对数字</strong>：<strong>26B 版为 MoE，推理时激活 4B 参数</strong>；<strong>E4B</strong> 则面向手机、平板和笔记本部署，可构建完全离线运行的应用。</li>\n  <li><strong>功能边界</strong>：官方明确要求临床监督与验证。计算评分的例子是生成代码、由开发者在安全环境执行，不能扩写为模型可无人值守诊断或自行完成全部医疗决策。</li>\n  <li><strong>链接</strong>：<a href=\"https://blog.google/innovation-and-ai/technology/health/medgemma-2/\" target=\"_blank\" rel=\"noopener\">Google MedGemma 2 官方介绍与部署说明</a>｜<a href=\"https://x.com/Gorden_Sun/status/2129400335311794456\" target=\"_blank\" rel=\"noopener\">Gorden 的窗口内介绍帖</a></li>\n</ul>"
+      },
+      {
+        "title": "DeltaSR 用画面变化调节超分计算量：输入限定 320×180，不是任意分辨率实时四倍放大",
+        "blurb": "要点：DeltaSR 逐帧处理视频，复用未变化区域的特征与上一帧输出，通过运行时参数 --tau 在画质与事件计算量之间取舍，无须重新训练。DeltaSR-C ",
+        "body": "<ul>\n  <li><strong>要点</strong>：DeltaSR 逐帧处理视频，复用未变化区域的特征与上一帧输出，通过运行时参数 <code>--tau</code> 在画质与事件计算量之间取舍，无须重新训练。DeltaSR-C 还利用 H.264 解码器提供的运动等信号。</li>\n  <li><strong>已核对数字</strong>：README 列出 <strong>1.8M 参数</strong>，输入 <strong>320×180</strong>、输出 <strong>1280×720</strong>，即宽高各放大 <strong>4 倍</strong>；<code>tau</code> 范围为 <strong>1—8</strong>。作者报告，在单张 RTX 2080 Ti、融合 FP16 内核与 CUDA graphs 条件下，平均每帧 <strong>21.5—23.2 毫秒</strong>，约 <strong>43—46 fps</strong>。</li>\n  <li><strong>争议复核</strong>：“只计算变化区域”不能直接等同于普通 GPU 的实际算力开销按同样比例下降。README 特别说明，常规 GPU 仍以密集方式执行约 <strong>112G／帧</strong>；较低的事件计算量对应事件驱动硬件执行口径。上述速度也是项目方报告，不是本期实测。</li>\n  <li><strong>视频说明</strong>：Gorden 原帖附演示，<strong>这是视频，未完整观看</strong>，不据画面确认效果。</li>\n  <li><strong>链接</strong>：<a href=\"https://taruntomar122.github.io/deltasr/\" target=\"_blank\" rel=\"noopener\">DeltaSR 项目交互式说明</a>｜<a href=\"https://x.com/Gorden_Sun/status/2129451304141602828\" target=\"_blank\" rel=\"noopener\">Gorden 的 DeltaSR 介绍与视频帖</a></li>\n</ul>"
+      },
+      {
+        "title": "Salesforce SOV-Omni-1-Mini 开放权重：直接理解语音，输出文本或工具调用",
+        "blurb": "要点：Gorden 在窗口内介绍 SOV-Omni-1-Mini。官方博文日期为 2026 年 12 月 3 日，本期作此前站点未入选的补充收录，不称本窗口首发",
+        "body": "<ul>\n  <li><strong>要点</strong>：Gorden 在窗口内介绍 SOV-Omni-1-Mini。官方博文日期为 <strong>2026 年 12 月 3 日</strong>，本期作此前站点未入选的补充收录，不称本窗口首发。模型将 Whisper 音频编码器与 Gemma 4 31B 结合，直接接收语音，输出文本或结构化工具调用；若要语音回复，<strong>需要另配 TTS</strong>。</li>\n  <li><strong>已核对数字</strong>：模型卡列总参数约 <strong>31.4B</strong>，采用 <strong>Apache 2.0</strong> 许可，语言为<strong>英语</strong>。按 <strong>12 月 3 日官方博文</strong>口径，Audio MultiChallenge 对话通过率为 <strong>59.69%</strong>，Big Bench Audio 为 <strong>97.0%</strong>，τ-Voice 2.0 场景解决率为 <strong>44.9%</strong>，VoiceBench 为 <strong>90.60 分</strong>。</li>\n  <li><strong>争议复核</strong>：模型卡另列的 <strong>τ-Voice 72.9%</strong> 与博文的 <strong>τ-Voice 2.0 44.9%</strong> 不是同一评测标签，本期不混用，也不据此推断成绩升降。榜单名次仅对应博文所注明的 <strong>12 月 3 日</strong>参评范围，不当作本期实时排名。</li>\n  <li><strong>视频说明</strong>：采集原帖附视频，<strong>这是视频，未完整观看</strong>；参数与输出边界依据官方文字。</li>\n  <li><strong>链接</strong>：<a href=\"https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini\" target=\"_blank\" rel=\"noopener\">Salesforce 12 月 3 日官方介绍与评测口径</a>｜<a href=\"https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini\" target=\"_blank\" rel=\"noopener\">官方模型卡与权重</a>｜<a href=\"https://x.com/Gorden_Sun/status/2129597082617180671\" target=\"_blank\" rel=\"noopener\">Gorden 的窗口内介绍帖</a></li>\n</ul>"
+      },
+      {
+        "title": "源统计",
+        "blurb": "主简报入选 6 条；扫过固定订阅源 20 个（19 个固定 X 源＋赛博禅心），入选条数／订阅源数为 6／20＝30%，不代表有贡献源覆盖率。",
+        "body": "<p>主简报入选 <strong>6 条</strong>；扫过固定订阅源 <strong>20 个</strong>（19 个固定 X 源＋赛博禅心），入选条数／订阅源数为 <strong>6／20＝30%</strong>，不代表有贡献源覆盖率。</p>\n<p>每条只计一个主归因：<strong>Gorden 3 条、宝玉 1 条、Varun Mohan 1 条、赛博禅心 1 条</strong>。歸藏、橘AI 等补充线索不重复计数；官方直接来源用于核对，不加入固定源分母。深读与 Grok 专报不计入主简报分子。</p>\n<p>窗口内空转源：<strong>卡兹克、卡尔的AI沃茨、Artificial Analysis、Ben Tossell</strong>。大聪明、Jack Clark、Tibo 和 Andrew 本期均有帖，未入选不等于空转。</p>",
+        "numbered": false
+      }
+    ]
+  },
+  "depth": {
+    "lede": "<p>本期固定 AI 源没有新的 X Article，也未另选独立视频深读。Kin 的 Orca 教程作为窗口内新 X Article，收入 Grok Bot 栏目，不在本栏重复建条。</p>",
+    "items": []
+  },
+  "grokbot": {
+    "heading": "每日 Grok Bot 动态｜2026-12-07",
+    "lede": "<p>覆盖：2026 年 12 月 6 日（北京时间）。本期选取 <strong>3 条</strong>，区分团队介绍、第三方模板与社区教程，不将用法案例写成新功能发布。</p>",
+    "groups": [
+      {
+        "title": "官方与团队动态",
+        "items": [
+          {
+            "title": "1. lauren 介绍 samwise：面向代码库维护的第三方 Bot",
+            "blurb": "本窗口 @bot 官方根帖为 0 条。根帖已翻完；客服回复只抽样最近 100 条，不能据此断言当天没有其他回复层面的说明。",
+            "body": "<p>本窗口 <strong>@bot 官方根帖为 0 条</strong>。根帖已翻完；客服回复只抽样最近 <strong>100 条</strong>，不能据此断言当天没有其他回复层面的说明。</p>\n<ul>\n  <li><strong>要点</strong>：lauren（poteto）介绍自己创建的 samwise，称其可建立定期代码维护流程，让代码库更易验证、减少 Agent 的 token 开销，并在底层使用 pstack。列表页将其描述为“代码库园丁”：检查传入 PR 或用户指定的代码库，并把清理问题的经验沉淀为规则。</li>\n  <li><strong>身份与边界</strong>：这是<strong>第三方用户创建的 Bot，非 SpaceXSI 官方 Bot</strong>。团队成员介绍个人模板，不等于 Grok Bot 平台作出安全、成本下降或维护效果保证。本包没有可核对的节省比例，不写“节省多少 token”。</li>\n  <li><strong>链接</strong>：<a href=\"https://x.com/poteto/status/2129302748898484386\" target=\"_blank\" rel=\"noopener\">lauren 的 samwise 介绍原帖</a>｜<a href=\"https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP\" target=\"_blank\" rel=\"noopener\">samwise 列表页与创建者说明</a></li>\n</ul>"
+          }
+        ]
+      },
+      {
+        "title": "实用教程与用法",
+        "items": [
+          {
+            "title": "2. Kin｜在 Grok Bot 云电脑安装 Orca，分工作区调用多个 Agent",
+            "blurb": "类型：X Article。",
+            "body": "<ul>\n  <li><strong>类型</strong>：X Article。</li>\n  <li><strong>中文摘要</strong>：Kin 记录了在 Grok Bot 的 Linux 云电脑上安装 Orca、加入 git 项目、为不同 Agent 建立独立工作区并派发同一任务，再查看差异、选择结果的流程。文章还介绍在 Orca 内建立带角色说明和模型设置的 Bot。</li>\n  <li><strong>可操作路径</strong>：按作者教程，先从下载页选择 Linux AppImage，安装并打开；用 <code>Add project</code> 加入项目；为已登录的各家 Agent 分别创建工作区；派发任务后查看文件差异，再决定提交或删除。删除前应核对未提交改动。</li>\n  <li><strong>关键边界</strong>：这是<strong>社区教程，非本期编辑实测</strong>，本包没有附 Orca 官方文档正文供独立核对其全部兼容性、计费和系统要求。选择模型发生在 <strong>Orca 及其接入的 Agent</strong> 中，不能写成 Grok Bot 原生新增模型选择器；Orca 内的 Bot 也不等同于 Grok Bot 的 Bot。作者展示的耗时与模型优劣属于单次案例，不作为通用性能结论。</li>\n  <li><strong>链接</strong>：<a href=\"https://x.com/i/article/2129495686601179136\" target=\"_blank\" rel=\"noopener\">Kin 的 X Article 全文</a>｜<a href=\"https://x.com/KinGao476942/status/2129517422050767351\" target=\"_blank\" rel=\"noopener\">教程发布原帖</a>｜<a href=\"https://orca.dev/download\" target=\"_blank\" rel=\"noopener\">文章所列 Orca 下载页</a></li>\n</ul>"
+          },
+          {
+            "title": "3. matt palmer 分享自动化案例：先把触发条件、数据来源和结果写清楚",
+            "blurb": "要点：matt palmer 在回复中列出自己的 Grok Bot 用法，包括收到 Gmail 收据后上传 QuickBooks 并查找辅助信息、用表格管理团体",
+            "body": "<ul>\n  <li><strong>要点</strong>：matt palmer 在回复中列出自己的 Grok Bot 用法，包括收到 Gmail 收据后上传 QuickBooks 并查找辅助信息、用表格管理团体健身费用，以及让团队 Bot 监测文档频道并触发 Grok Build 云端 Agent 处理问题。</li>\n  <li><strong>可操作示例</strong>：可以先从低风险任务开始：“收到指定类型的收据邮件后，把日期、商户、金额和原邮件链接记入指定表格；缺失字段留空并提醒我，不要猜测，也不要执行付款。”这是编辑据案例整理的任务示例，<strong>不是官方原文或已完成实测</strong>。</li>\n  <li><strong>使用边界</strong>：先确认账户中可用的连接器、授权与访问范围，再配置触发条件和写入位置。团队成员的个人使用案例，不代表所有账户、地区或外部网站都能完成相同流程，也不是本窗口新增功能公告。</li>\n  <li><strong>链接</strong>：<a href=\"https://x.com/mattyp/status/2129383688895111631\" target=\"_blank\" rel=\"noopener\">matt palmer 的个人与团队自动化案例</a></li>\n</ul>\n<p>本期不重发自己的电话号码拨号、Apple Health 和 Grok for Builders。Kin 教程的多条自引及蓝哥AI 转述合并至同一条；麦当mdldm 的抖音 CLI 体验长文与 Grok Bot 无关，排除。</p>"
+          }
+        ]
+      }
+    ]
+  }
+}
