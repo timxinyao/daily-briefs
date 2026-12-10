@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-10",
+  "morning": {
+    "heading": "AI 早报｜2026 年 12 月 10 日",
+    "coverage_note": "<p>本期发布日为 2026-12-10，覆盖 Asia/Shanghai 2026-12-09 全天，UTC 窗口为 [2026-12-08T16:00:00Z, 2026-12-09T16:00:00Z)。19 个固定 X 源全部翻完，排除转推后共 187 帖，其中根帖 67、回复 120；赛博禅心公开源可读，窗口内 12-09 文章全文可读，12-08 的 MFlashKV 文章按迟到补收处理。发布日 12-08、12-09 两期站点未发布，不据此推断这两天没有新闻，也不将本包视为对其相关采集窗口的完整补扫。固定 AI 源中，卡尔的AI沃茨（@aiwarts）、大聪明（@CocoSgt_twt）、Tibo（@thsottiaux）、Jack Clark（@jackclarkSF）窗口内均为 0 帖；Grok 名单中的 @0ooooo0 亦为 0 帖。@bot 窗口内官方根帖为 0，回复仅抽样最近 100 条，样本时间为上海 12-09 22:47 至 23:59，不记为空转；Pages 官方根帖另按迟到补收标明时间。视频未完整观看，涉及视频的说明仅据帖子文字，不作为完整观看后的效果评测。</p>",
+    "items": [
+      {
+        "title": "Nano Banana 3 发布：拆层、透明背景与 SVG，原生输出为 1K／2K",
+        "blurb": "新能力更侧重把成图拆成可继续编辑的素材。官方口径是原生 1K、2K，4K、8K 为放大输出；多篇实测认可编辑能力，但审美评价仍有分歧。",
+        "body": "<p>宝玉整理了 Nano Banana 3 的发布信息。对照 Google 官方模型博客，本次重点包括<strong>把图片拆成背景、物体和文字，补全被遮挡部分，以及透明背景和 SVG 输出</strong>。SVG 可通过 API 或 Google Flow 输出，文字可继续编辑。分辨率须区分：原生输出为 1K、2K，4K、8K 是放大选项，不是原生 8K。</p>\n<p>官方 API 价格页显示，gemini-nano-banana-3 没有免费层。Standard 图像输出按每百万 tokens 30 美元计费，折合单张 1K 为 0.0336 美元、2K 为 0.0504 美元、4K 为 0.113 美元、8K 为 0.3402 美元；Batch 图像输出价格减半。<strong>这些是图像输出等价价格，不是整次请求的全部费用</strong>：Standard 输入另按每百万 tokens 1.50 美元、文本与思考输出按 7.50 美元计费。分层 SVG 按适用的文本／图像输出 token 费率计费，没有单独价目。</p>\n<p>入口方面，官方 App 博客称，所有年满 18 岁的 Gemini 用户均可使用，额度随订阅不同；一次最多生成 4 张，Google AI Pro、Ultra 最多 10 张。Varun Mohan 在本窗口确认，Nano Banana 3 正向 Antigravity 所有套餐推送；这不是一次配额重置公告。</p>\n<p>实测部分合并阅读：卡兹克重点肯定拆层、透明通道和局部编辑，认为单张生图审美提升有限；铁柱AGI也更认可它的编辑与素材生产能力，并展示了含可编辑文字、未嵌入位图的 SVG 成功样本。他明确说明，对照只是同提示词首轮结果，不代表模型上限。因此，单次 SVG 失败不能概括成“SVG 都不可编辑”，作者的审美偏好也不宜写成客观排名。歸藏另有发布演示；<strong>这是视频，未完整观看</strong>，不据此补充效果结论。</p>\n<p>来源：<a href=\"https://x.com/dotey/status/2130369392919900410\" target=\"_blank\" rel=\"noopener\">宝玉</a> · <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\" target=\"_blank\" rel=\"noopener\">官方模型博客</a> · <a href=\"https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/\" target=\"_blank\" rel=\"noopener\">官方 App 博客</a> · <a href=\"https://ai.google.dev/gemini-api/docs/pricing\" target=\"_blank\" rel=\"noopener\">API 价格</a> · <a href=\"https://x.com/_mohansolo/status/2130349590910218556\" target=\"_blank\" rel=\"noopener\">Antigravity 推送说明</a> · <a href=\"https://x.com/Khazix0918/status/2130472841195995418\" target=\"_blank\" rel=\"noopener\">卡兹克实测</a> · <a href=\"https://x.com/cgnot996/status/2130481144722493815\" target=\"_blank\" rel=\"noopener\">铁柱AGI实测</a> · <a href=\"https://x.com/op7418/status/2130349507137482899\" target=\"_blank\" rel=\"noopener\">歸藏演示帖</a></p>"
+      },
+      {
+        "title": "MiniMax Code 实际开源：同模型测试中，匹配前沿得分少用 57% tokens",
+        "blurb": "这是此前开源计划的落地跟进。技术报告比较同一 M4 检查点在 8 款编程 Harness、230 项任务上的表现，节省比例仅适用于该测试对照。",
+        "body": "<p>赛博禅心 12 月 9 日文章介绍，MiniMax Code 已公开仓库与技术报告，接续此前站点刊载的 Harness 开源计划。报告在同一 M4 检查点上，对照 8 款编程 Agent Harness，运行 230 项任务；报告称，MiniMax Code 位于质量与 token 消耗的帕累托前沿，<strong>匹配 Claude Code 的前沿得分时，使用的 tokens 少 57%</strong>。</p>\n<p>“得分接近、消耗悬殊”也有统计范围：前六名得分为 56.87%—58.18%，相差 1.31 个百分点，token 消耗最多相差 2.3 倍；全部 8 款之间最多相差 2.8 倍。不能把“前六名得分接近”和“全部八款相差 2.8 倍”混写成同一组比较，更不能把 57% 当作任意模型、任务或账单的通用节省率。</p>\n<p>文章将工程思路概括为工具说明按需加载、原始结果在沙盒内处理、保持前缀缓存稳定，以及提前压缩历史并保留成功命令和失败路径。开源边界则以许可证说明为准：<strong>仓库一方代码默认 MIT，第三方组件及捆绑资产保留原许可</strong>；根目录的 MIT 许可不代表每个文件都采用 MIT，npm 包、安装器和付费服务也不属于此次源码分发范围。</p>\n<p>来源：<a href=\"https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ==&amp;mid=2247523532&amp;idx=1&amp;sn=75023ef5f7e2dae177c7dc3d415c9843\" target=\"_blank\" rel=\"noopener\">赛博禅心 12-09 文章</a> · <a href=\"https://github.com/MiniMax-AI/minimax-code\" target=\"_blank\" rel=\"noopener\">公开仓库</a> · <a href=\"https://github.com/MiniMax-AI/minimax-code/blob/main/docs/MiniMax_Code_Technical_Report.pdf\" target=\"_blank\" rel=\"noopener\">技术报告</a> · <a href=\"https://github.com/MiniMax-AI/minimax-code/blob/main/LICENSE-STATUS.md\" target=\"_blank\" rel=\"noopener\">许可证范围</a></p>"
+      },
+      {
+        "title": "迟到补收｜MFlashKV：特定 Agent 回放中，吞吐达到全 HBM 的 99.3%",
+        "blurb": "补收赛博禅心上海时间 12 月 8 日文章。论文明确支持 768 并发会话下的吞吐结果；介质单价差异不是总推理成本降幅，本次开源也不是整套推理系统。",
+        "body": "<p><strong>迟到补收：</strong>赛博禅心文章发表于上海时间 2026 年 12 月 8 日 00:47，早于本期窗口，且未见此前刊载。MFlashKV 的思路是将历史 KV 数据放在 SSD，以提前选块、显存缓存和异步 I/O 配合计算，减少读取 SSD 对生成过程的阻塞。</p>\n<p>论文的明确结果是：在 MiniMax-M4 上回放 429 个 DeepSWE 会话，使用跨 4 节点的 32 块 SSD；当并发会话为 768 时，MFlashKV 吞吐为每秒 38.5K tokens，全 HBM 对照为 38.8K，达到后者的<strong>99.3%</strong>。这是指定设备、模型和回放负载下的结果，不能概括成 SSD 在所有推理场景都与 HBM 等速。</p>\n<p>论文图示的 GPU HBM 为每 GB 220 美元，SSD 为每 GB 1.25 美元；赛博禅心说明这是按 2026 年 11 月均价估算的<strong>存储介质单价比较</strong>，不是整套推理成本降低约 99.4%。本次公开的是支持 GPU、昇腾直连读写 SSD 的底层 I/O 引擎，不应扩写为整套训练或推理系统全部开源。</p>\n<p>如准备试用，须先阅读仓库风险说明：控制器会被独占接管，写入可能覆盖文件系统元数据，不要直接在存有重要数据的磁盘上测试。</p>\n<p>来源：<a href=\"https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ==&amp;mid=2247523462&amp;idx=1&amp;sn=8fb93da31cf0266b9abf7a365f20099a\" target=\"_blank\" rel=\"noopener\">赛博禅心 12-08 文章</a> · <a href=\"https://github.com/MiniMax-AI/MFlashKV\" target=\"_blank\" rel=\"noopener\">仓库</a> · <a href=\"https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf\" target=\"_blank\" rel=\"noopener\">论文</a></p>"
+      },
+      {
+        "title": "Anthropic 密码分析防护已落地，官方预计影响不到 0.006% 的 Opus 会话",
+        "blurb": "防护覆盖 Opus 5.5、Fable 5.2 和 Mythos 5.2，是此前联合声明的执行跟进。官方承认部分不违反政策的密码学与数学研究也可能被拦截。",
+        "body": "<p>宝玉转述了 Anthropic 新的密码分析防护说明。官方日期为 12 月 8 日的 changelog 确认，扩展防护已在 Claude Opus 5.5、Fable 5.2、Mythos 5.2 上线。这是此前联合声明的落地进展，不是再次发布同一份声明。</p>\n<p>Anthropic <strong>预计</strong>新防护影响的 Opus 会话不到 0.006%；这是官方预测，不是全模型的实测拦截率。官方同时承认，部分不违反使用政策的密码学和数学研究也可能被误拦。</p>\n<p>按说明，给 App 添加加密、开发非密码学量子算法，以及在密码学代码中寻找 bug，不属于预期限制范围。政策允许的工作与实际是否遭遇误拦，需要分开理解。</p>\n<p>来源：<a href=\"https://x.com/dotey/status/2130516947401953601\" target=\"_blank\" rel=\"noopener\">宝玉</a> · <a href=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\" target=\"_blank\" rel=\"noopener\">官方更新说明</a> · <a href=\"https://www.anthropic.com/legal/aup\" target=\"_blank\" rel=\"noopener\">使用政策</a></p>"
+      },
+      {
+        "title": "Muse Ember 1.1 获 AA 41 分：任务成本下降，但幻觉率指标上升",
+        "blurb": "Artificial Analysis 的 max effort 测试中，指数较前代提高 5 分，每任务成本为 0.08 美元。知识准确率有所改善，但另一项幻觉率指标也变高。",
+        "body": "<p>Artificial Analysis 公布 Muse Ember 1.1 的新评测：在 max effort 配置下，Intelligence Index 为 <strong>41 分，较首个 Muse Ember 高 5 分</strong>。AA 称每任务约便宜 1.75 倍，任务成本为 0.08 美元，是其比较中得分超过 30 分的模型里最便宜的；同为 41 分的 GPT-6.2 Sol（low）为每任务 0.18 美元。</p>\n<p>token 标价方面，输入与输出较前代低 30%；每百万 tokens 的价格为输入 0.07 美元、缓存输入 0.002 美元、输出 0.35 美元。任务成本包含模型实际消耗，与单纯比较 token 单价不是一回事。</p>\n<p>能力变化并非所有指标同时改善：Muse Code 编程 Agent 指数为 46，前代 Muse Ember 为 40；AA-Omniscience 准确率从 21.1% 升至 25.0%，但幻觉率也从 17.4% 升至 24.2%。<strong>指数提高与成本下降，不等于事实可靠性全面提高。</strong></p>\n<p>来源：<a href=\"https://x.com/ArtificialAnlys/status/2130340799162560698\" target=\"_blank\" rel=\"noopener\">AA 主帖与评测串</a> · <a href=\"https://x.com/ArtificialAnlys/status/2130340804044656914\" target=\"_blank\" rel=\"noopener\">编程 Agent 评测</a></p>"
+      },
+      {
+        "title": "Nanbeige4.3-3B 获 AA 15 分，总参数实际为 4.17B",
+        "blurb": "AA 将其列为总参数低于 20B 的开放权重模型中指数最高者。型号里的 3B 是非 embedding 参数口径，评测还伴随较长输出。",
+        "body": "<p>Artificial Analysis 对 Nanbeige4.3-3B 的新评测给出 Intelligence Index <strong>15 分</strong>。这是一个文本输入、文本输出的 dense 模型，总参数为 4.17B，其中非 embedding 参数为 3B，不能把型号中的“3B”直接当成总参数。</p>\n<p>AA 称，它是其此次比较中<strong>总参数低于 20B 的开放权重模型</strong>里指数最高的；对照的 MiniCPM5-15B-A2.5B 为 11 分，K2 Horizon 3.7B 为 8 分。这一比较不等于“所有 3B 激活参数模型第一”。</p>\n<p>资源消耗也值得一起看：AA 报告每项指数任务输出约 121k tokens。选择小参数模型时，除了部署所需内存，也应评估长推理输出带来的时间与计算消耗。本期不补写尚未核实的权重许可细节。</p>\n<p>来源：<a href=\"https://x.com/ArtificialAnlys/status/2130592721077465270\" target=\"_blank\" rel=\"noopener\">AA 评测串</a> · <a href=\"https://x.com/ArtificialAnlys/status/2130592741646340275\" target=\"_blank\" rel=\"noopener\">模型链接所在回复</a></p>"
+      },
+      {
+        "title": "Solar Mini 4.5 获 AA 24 分，提供 512K 上下文",
+        "blurb": "这款专有推理模型在 AutomationBench-AA 取得 64%。API 标价为每百万 tokens 输入 0.10 美元、输出 0.40 美元，不能与评测任务成本混为一谈。",
+        "body": "<p>Artificial Analysis 公布 Solar Mini 4.5 新评测：这是一款专有推理模型，提供 <strong>512K 上下文、最多 128K 输出</strong>。Intelligence Index 为 24 分，Solar Pro 4 为 14 分；与 Qwen4 35B A3B（xhigh）的 25 分相差 1 分。本条报道的是新增评测，不据此认定模型在本窗口首次发布。</p>\n<p>在 AutomationBench-AA 上，Solar Mini 4.5 为 64%，对照 Solar Pro 4 的 14%、Qwen4 35B A3B 的 58%。这些是具体基准结果，不代表所有自动化任务的成功率。</p>\n<p>AA 主帖列出的 API 每百万 tokens 标价为输入 0.10 美元、输出 0.40 美元、缓存输入 0.01 美元，并称 Upstage 至 12 月 15 日提供九折优惠。这里的 token 单价与一次完整任务的花费是不同口径。</p>\n<p>来源：<a href=\"https://x.com/ArtificialAnlys/status/2130481107137409320\" target=\"_blank\" rel=\"noopener\">AA 主帖</a> · <a href=\"https://x.com/ArtificialAnlys/status/2130481116113240242\" target=\"_blank\" rel=\"noopener\">完整结果入口</a></p>"
+      },
+      {
+        "title": "Anthropic 拆解 Harness 反模式：重复验证可能增成本，却不增准确率",
+        "blurb": "官方用 support-desk 玩具基准说明，过度验证、逐次工具审查和强制专家分工都可能产生额外开销。这不是“取消 Harness”的结论。",
+        "body": "<p>Gorden Sun 推荐了 Lance Martin 撰写的 Anthropic 官方文章《Unhobbling agent harnesses》。文章考察的是 Harness 中哪些约束在模型变强后可能成为负担，而不是主张取消工具、Skill 或 Harness。</p>\n<p>在 support-desk 玩具基准中，Opus 5.5 加入额外验证流程后，44 张工单的平均单工单成本约增 23%，未带来性能收益；让审查模型逐次检查每个工具调用，成本约增 89%，准确率没有提高。强制将事实查找交给专家约增 55%，加入“be extra careful”助推语约增 11%。<strong>这些结果有明确的任务和实验设置，不能直接外推为生产系统的普遍涨幅。</strong></p>\n<p>文章还在自行植入的 8 个反模式上测试审计工具，平均单工单成本下降约 23%、准确率提高约 0.8 分；官方提醒，这组结果应视为示例。</p>\n<p>工具入口也有区别：Claude Code 会话内可用 /doctor prompt-audit；自定义 Harness 可使用 claude-api skill 中的 /claude-api prompt-audit 与 /claude-api harness-audit，不是所有客户端都内置同一组命令。</p>\n<p>来源：<a href=\"https://x.com/Gorden_Sun/status/2130491916534092279\" target=\"_blank\" rel=\"noopener\">Gorden Sun</a> · <a href=\"https://claude.dev/blog/unhobbling-agent-harnesses/\" target=\"_blank\" rel=\"noopener\">官方博客</a></p>"
+      },
+      {
+        "title": "Bun 作者称 Claude Code 已提前编译为原生代码，并公布四项性能变化",
+        "blurb": "Jarred Sumner 称内存、CPU 使用均减少 40%，启动快 20%，二进制小 22%。原帖未附版本、平台和比较基线，不宜扩展为所有环境的实测结论。",
+        "body": "<p>宝玉转述了 Bun 作者 Jarred Sumner 的 Claude Code 性能更新。Sumner 原帖明确写道，Claude Code 现已使用 Bun <strong>ahead of time 编译为 native code</strong>，并给出内存减少 40%、CPU 使用减少 40%、启动快 20%、二进制体积缩小 22% 四项数据。</p>\n<p>上述构建方式和数字均按作者原话归因。原帖未附具体版本、平台、比较基线与测量场景，本期不补写这些条件，也不进一步推断内部构建细节。读者在自己的环境中是否获得相同比例改善，仍需实际测量。</p>\n<p>来源：<a href=\"https://x.com/dotey/status/2130539386123026490\" target=\"_blank\" rel=\"noopener\">宝玉</a> · <a href=\"https://twitter.com/jarredsumner/status/2130400680649359760\" target=\"_blank\" rel=\"noopener\">Bun 作者原帖</a></p>"
+      },
+      {
+        "title": "源统计",
+        "numbered": false,
+        "blurb": "固定订阅源共 20 个，本期主简报主归因覆盖其中 4 个，来源覆盖率 20%；合计采用 9 条。",
+        "body": "<p>统计分母为<strong>19 个固定 X 源＋赛博禅心，共 20 个</strong>。仅按主简报每条的主归因计数：宝玉 3 条、赛博禅心 2 条、Artificial Analysis 3 条、Gorden Sun 1 条，合计 9 条，涉及 4 个固定源，来源覆盖率为 4／20＝20%。赛博禅心的 MiniMax Code 与迟到补收 MFlashKV 各计 1 条；同事件的合并实测、外部一手核证、深读及 Grok Bot 栏目均不另计主简报贡献。</p>"
+      }
+    ]
+  },
+  "depth": {
+    "lede": "<p>本期收录 3 篇窗口内新发布、未见此前站点及所给 DEPTH 台账收录的 X Article：团队协作访谈、多设备 Agent 管理，以及内容制作工作流。两篇 Nano Banana 3 实测已并入主简报，不重复建条；麦当与 Kin 的内容工作室文章同题，本期选择麦当一篇。未独立收录视频，视频均未完整观看。</p>",
+    "items": [
+      {
+        "title": "蓝哥AI｜WayToBot 第四场：Mira 如何理解并发与团队上下文",
+        "blurb": "新一场 Space 的 Article 回顾，重点是工作任务调度、文件化上下文与团队经验共享。40 多任务并发和数据本地存储均为受访者说法，不是独立性能或安全认证。",
+        "body": "<p>蓝哥AI整理了 WayToBot 第四场 Space，嘉宾为 Mira 联合创始人 Tong 与 Jeremy。这是不同于此前已刊第三场的新一期回顾；文章主要讨论 Mira，<strong>不是 Grok Bot 官方发布</strong>。</p>\n<p>值得读的是它对交互瓶颈的拆分：单窗口需要等待，多窗口又增加人的上下文切换负担；受访者希望用 Bot 统一接收任务、调度不同 Agent，再汇总结果。Tong 称自己可同时推进 40 多项任务，但文章没有提供独立可复现的并发评测。</p>\n<ul><li><strong>团队上下文：</strong>文章介绍 AFS 虚拟化文件系统，将对话过程、Skills 和项目材料放到统一文件环境，尝试让成员复用彼此积累。</li><li><strong>架构主张：</strong>受访者强调文件检索与“零注入”，不往底层 Harness 添加 Hooks 或改写系统提示词。这是团队的工程路线，不是对所有记忆方案或 RAG 的通用否定。</li><li><strong>安全与路线图：</strong>业务数据本地存储、私有化能力属于受访者承诺；多机群控等预告也不能当成已普遍可用的能力。</li></ul>\n<p>阅读时可把“减少人的切换”和“复用团队上下文”作为观察框架，至于效率倍数、折扣和安全边界，仍应在实际采购或部署前逐项确认。</p>\n<p>原文：<a href=\"https://x.com/i/article/2130515453235875841\" target=\"_blank\" rel=\"noopener\">WayToBot 第四场 Space 回顾</a> · <a href=\"https://x.com/0xlangeai/status/2130519067845116104\" target=\"_blank\" rel=\"noopener\">发布帖</a></p>"
+      },
+      {
+        "title": "铁柱AGI｜Orca 多设备互联：从常驻主机到手机管理与记忆迁移",
+        "blurb": "这篇新教程不同于此前的云电脑安装文，重点是本地主机组网、远程配对与旧角色迁移。默认“完全访问”和备份中的密钥风险，是上手前更应先看的部分。",
+        "body": "<p>铁柱AGI这篇 X Article 介绍如何把随身电脑、家中常驻主机与手机接入 Orca：用 Tailscale 连接设备，在常驻机开启共享，再通过配对码挂载远端工作区；手机用于查看任务、确认选项与发送指令。作者明确表示自己仍在使用 Grok Bot，文章是在比较本地维护与云端托管两种路线，不是官方迁移公告。</p>\n<p>与此前已刊的 Kin 云电脑安装教程相比，本文的新内容是<strong>本地多设备管理、手机远程操作，以及从既有备份迁移角色设定和长期记忆</strong>。它也写清了迁移并非完整复制：原聊天流水不迁移，外部服务需要重新授权。</p>\n<ul><li><strong>先隔离目录：</strong>作者提醒默认智能体权限为“完全访问”，常驻或接受外部触发的 Bot 应绑定独立项目目录，不要绑定存有核心私钥的主目录。</li><li><strong>迁移先只读：</strong>将私有备份放在临时目录，让主控 Bot 先列清单；跳过疑似密钥行，再逐个确认新角色。</li><li><strong>避免重复执行：</strong>迁入的定时任务先暂停，关闭旧端任务后再启用新端。</li><li><strong>网络优化按个案看：</strong>自建中转、延迟和服务器活动价属于作者环境，不是通用性能与报价保证；自建服务还要承担访问控制和流量维护。</li></ul>\n<p>适合已有常驻设备、愿意维护本地环境的读者。本文仅在深读收录，不在 Grok Bot 栏目重复展开；未补齐认证与插件证据的互通步骤，也不写成已验证的一键集成。</p>\n<p>原文：<a href=\"https://x.com/cgnot996/status/2130542839146914226\" target=\"_blank\" rel=\"noopener\">Orca 多设备互联指南</a> · <a href=\"https://github.com/stablyai/orca\" target=\"_blank\" rel=\"noopener\">Orca 仓库</a></p>"
+      },
+      {
+        "title": "麦当｜一人内容工作室：把剪辑、发布准备与复盘接起来",
+        "blurb": "从选题雷达到口述整理、ChatCut 剪辑与数据复盘，文章提供了一条可对照的制作流程。观点、事实核对和发布确认仍由人负责，不是“只录口播即可放手”。",
+        "body": "<p>麦当的 X Article 按选题、口述、写稿、录制、剪辑、导出、发布、复盘拆解工作流。本期选择这篇作为内容工作室主题的代表，不再为 Kin 的同主题文章或麦当的配套视频各建一条。</p>\n<p>流程前段用 Grok Bot 热点雷达提供候选，再结合个人经历确定选题；口述内容交给模型整理时，作者要求<strong>观点、例子和数据沿用自己的，不要自行添加</strong>。剪辑部分则用 ChatCut 将转录文本与时间线联动，处理重复口播、字幕和包装。这里的 ChatCut 操作是作者使用案例，不是 Grok Bot 原生功能。</p>\n<ul><li><strong>先定节奏，再做包装：</strong>作者建议先处理语速与气口，再安排字幕和弹窗，减少改速度后的重新对齐。</li><li><strong>发布按平台区分：</strong>作者描述国内平台由工具上传、填好内容后停在发布前，人来确认；YouTube 的授权定时发布是另一条路径，不能混成全部平台无人值守。</li><li><strong>留意运行条件：</strong>文中本地定时任务需要 ChatCut 保持运行、电脑不休眠。</li><li><strong>复盘仍需判断：</strong>看板可辅助比较跨平台表现，但选题、事实核查、素材权利及最终发布责任没有转交给模型。</li></ul>\n<p>文章中的播放量和制作耗时是作者案例，本期不据此承诺复现同等增长。文中也涉及模拟还原画面，使用时应避免让观众误认成真实截图或原始证据。</p>\n<p>原文：<a href=\"https://x.com/i/article/2130512268194467840\" target=\"_blank\" rel=\"noopener\">一人内容工作室</a> · <a href=\"https://x.com/czzzzzzJ_/status/2130633575120650342\" target=\"_blank\" rel=\"noopener\">发布帖</a> · <a href=\"https://chatcut.io/\" target=\"_blank\" rel=\"noopener\">文中工具入口</a></p>"
+      }
+    ]
+  },
+  "grokbot": {
+    "heading": "每日 Grok Bot 动态｜2026-12-10",
+    "lede": "<p>本栏仅收 Grok Bot 产品更新和可操作使用建议。本期包括 1.9.0 推送、迟到补收的 Pages 功能，以及 Routine 用量和 X 标记入口提醒；Grok Build 网页提速不在本栏，旧 Grok University 帖也不写成今日上线。Orca 多设备教程已放深读，不重复展开。</p>",
+    "groups": [
+      {
+        "title": "官方与团队动态",
+        "items": [
+          {
+            "title": "Grok Bot 1.9.0 正在推送：聊天购物车与航班规则卡片更新",
+            "blurb": "团队介绍了聊天内购物车、集中结账和航班行李／改签规则展示，并调整连接应用与更新日志入口。",
+            "body": "<p>Eric Zakariasson 在本窗口宣布 Grok @bot 1.9.0 正在推送。更新包括在聊天中保留购物车、集中结账，航班卡片展示行李与改签规则，连接应用页面变得更整洁，以及将更新日志移到应用菜单。</p>\n<p><strong>集中结账不等于未经确认自动付款</strong>；原帖没有提供这一扩展含义，也没有给出所有账号已完成推送的时间。</p>\n<p>来源：<a href=\"https://x.com/ericzakariasson/status/2130380212487541032\" target=\"_blank\" rel=\"noopener\">Eric 的团队更新</a></p>"
+          },
+          {
+            "title": "迟到补收｜Pages 可按评论修改，打开时读取连接应用的最新数据",
+            "blurb": "官方根帖发表于上海时间 12 月 8 日 05:58，本窗口 Lee Robinson 再次引用。数据刷新口径是“每次打开时最新”，不是持续流式刷新。",
+            "body": "<p><strong>迟到补收：</strong>@bot 官方根帖发表于上海时间 2026 年 12 月 8 日 05:58，属于上一采集窗口；发布日 12-08、12-09 两期站点未发布，该帖也未见此前刊载。本窗口 Lee Robinson 回复用户时引用这条说明，并表示已支持 live dashboards。</p>\n<p>按被引官方原文，Grok Bot 可根据评论修改 Pages；Pages 也能从已连接的应用拉取实时数据，使页面<strong>每次打开时保持最新</strong>。不要将其理解为页面一直在后台持续流式刷新，也不补写尚未列明的连接器支持清单。</p>\n<p>来源：<a href=\"https://x.com/leerob/status/2130389145914863635\" target=\"_blank\" rel=\"noopener\">Lee Robinson 回复及其引用的官方根帖</a></p>"
+          },
+          {
+            "title": "X 标记入口提醒：视频或 GIF 帖暂不能通过标记 @bot 转交",
+            "blurb": "这是官方账号抽样回复中明确提示的入口限制，不代表 Grok Bot 整体不能处理视频。",
+            "body": "<p>在上海 12 月 9 日晚间的 @bot 回复样本中，官方账号说明：在带视频或 GIF 的帖子上标记 Grok Bot 暂不受支持，因此没有接收该次请求。</p>\n<p>这条限制<strong>只针对在 X 帖子上标记 @bot 的入口</strong>。不能由此推断 Bot 的全部视频处理能力，也不能把一次抽样回复视为完整能力清单。</p>\n<p>来源：<a href=\"https://x.com/bot/status/2130675769445622236\" target=\"_blank\" rel=\"noopener\">官方账号回复</a></p>"
+          }
+        ]
+      },
+      {
+        "title": "使用建议",
+        "items": [
+          {
+            "title": "Routine 用量偏高？lauren 建议先检查例程数量",
+            "blurb": "团队成员建议借助她分享的 Bot 优化用量，称常见原因是 Routine 太多。这不是套餐扩容公告。",
+            "body": "<p>lauren（@poteto）在回复中表示，团队做了不少用量改进，并建议添加她分享的 Bot 协助优化；按她的经验，用量问题通常来自过多 Routine。</p>\n<p>可先让它梳理现有例程及其任务，再由自己确认哪些需要保留或调整。<strong>这是团队成员的使用建议，不是额度上调或保证节省某一比例的公告</strong>；本期也不把她重推的旧入门指南当作新教程首发。</p>\n<p>来源：<a href=\"https://x.com/poteto/status/2130376229849354339\" target=\"_blank\" rel=\"noopener\">lauren 回复</a> · <a href=\"https://x.ai/bot/rJW52lmFLtCvy2tSHcIag\" target=\"_blank\" rel=\"noopener\">她分享的优化 Bot</a></p>"
+          }
+        ]
+      }
+    ]
+  }
+}
