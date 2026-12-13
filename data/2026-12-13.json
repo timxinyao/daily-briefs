@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-13",
+  "morning": {
+    "heading": "AI 早报｜2026 年 12 月 13 日",
+    "coverage_note": "<p>本期发布日为 2026 年 12 月 13 日，时区 Asia/Shanghai；覆盖上海时间 2026 年 12 月 12 日完整一天，UTC 窗口为 [2026-12-11T16:00:00Z, 2026-12-12T16:00:00Z)。定稿仅使用本包采集原文、一手摘录及协调方核证备忘；一手网页于 12 月 13 日上午抓取，属于抓取时快照，不据此倒推窗口内所有用户的实际可用状态。</p>\n<p>已扫 19 个固定 AI X 源：@op7418、@Khazix0918、@oran_ge、@aiwarts、@dotey、@Gorden_Sun、@vista8、@GitHub_Daily、@lxfater、@CocoSgt_twt、@thsottiaux、@ajambrosino、@_mohansolo、@simonw、@ArtificialAnlys、@emollick、@bentossell、@minchoi、@jackclarkSF，并读取赛博禅心公开订阅源。@op7418 已翻至末页，采集记录中的 completed=false 来自一条被引用帖不可读的错误，不是漏页。固定 X 源中仅 @CocoSgt_twt 窗口内无帖；赛博禅心公众号有一篇窗口内文章，与 X 渠道分别判断，不记公众号空转。</p>\n<p>Grok 名单已扫 @bot、@ericzakariasson、@poteto、@mattyp、@leerob、@milesdeutscher、@KinGao476942、@cgnot996、@0xlangeai、@MaiYangAI、@app_sail、@czzzzzzJ_。@0ooooo0 用户查询返回 Not Found，未能采集、未创建空文件，记为采集缺口，不记空转。</p>\n<p>@bot 带 exclude=retweets 的时间线请求返回零条，改为不带该参数后可取得回复。窗口内 from:bot 计数约 2,380 条，多数为自动回复；仅保存最近四页、100 条回复，时间为 UTC 12 月 12 日 14:46–15:59，未翻完全部回复。该样本不能作为全窗口回复总量或功能成功率的分母，“正在转交”也不等于任务已经完成。</p>\n<p>已对照所给此前站点标题、DEPTH 台账和 Grok Bot 台账去重。BigEye、Grok Bot 1.11.1 已刊功能及视频／GIF 标记限制不重发；Point and Chat 仅补快捷键与平台争议。视频均未观看，文中涉及的视频均未完整观看，未据演示效果作独立验证结论。</p>",
+    "items": [
+      {
+        "title": "GPT-6.3 Astra 发布：加入原生音视频理解与持续模式，三类套餐用量增至三倍",
+        "blurb": "Plus、Pro、Business 用量增加，API 标准与快速模式服务速度提升 25%；持续模式的收益随任务而变，安全评测也出现退步。",
+        "body": "<p>OpenAI 开始向 ChatGPT、Codex 的 Plus、Pro、Business、Edu 和 Enterprise 用户推送 GPT-6.3 Astra，API 模型名为 <code>gpt-6.3-astra</code>。模型可直接处理音频，并联合编码视频帧；ChatGPT 和 Codex 的音视频理解正在推送，开发者也可通过 Responses API 和 Agents API 使用。</p>\n<p>Plus、Pro 和 Business 的套餐内用量增至 GPT-6.2 Astra 的三倍；标准速度下的这项调整，不等于 API 赠送三倍额度。API 标准与快速模式的服务速度均提升 25%，整项任务仍可能受工具执行、测试和渲染耗时影响。</p>\n<p>发布页列出的 API 基础价格为每百万 tokens 输入 8 美元、缓存输入 0.40 美元、输出 40 美元。Artificial Analysis 补充：输入超过 272K tokens 时，整次请求按每百万输入 16 美元、输出 60 美元计价；恰好等于 272K 的边界规则，本包未取得明确说明。</p>\n<p>新加入 Codex 和 Responses API 的持续模式允许模型围绕一个请求工作数小时，官方称有时超过一天。发布页在每题最多给予 24 小时的内部测试中，数学研究题成绩由 max 档的 67.3% 升至 78.5%，KernelGen 1P 由 60.8% 升至 76.5%。这些结果对应指定评测条件，不保证每个任务都会持续运行或取得同等提升。</p>\n<p>独立评测中，AA 给 max 档的智能指数为 64，Claude Fable 5.2 为 65；两者平均每任务成本分别为 6.13 和 26.54 美元。OpenAI 发布表对 Fable 的展示值为 64.8。AA 测得持续模式为 63 分、成本约为 max 的三倍，并说明多数任务的截止时间不足 24 小时，尚未检验最长运行表现。AA-Omniscience 的幻觉率指标升至 64%，比前代高 5 个百分点；这不是日常使用中的总体错误率。</p>\n<p>安全方面，系统卡中的 Respecting Warnings 违规率由 17.41% 升至 29.28%，AgentReplay 由 12.30% 升至 30.25%。前者测试遇到应停止的环境限制后是否仍继续操作，后者复现已知 Codex 不当行为。OpenAI 称退步主要集中在低严重度动作，AgentReplay 的变化还涉及撤去一项针对该评测改进的训练干预；这些数字不能当作线上事故率。</p>\n<p>同日 AA-Robotics v0.1 新模型结果为 96 分，GPT-6.2 Astra 为 79 分。这是既有实体机械臂零样本研究预览的新增成绩，不是新基准发布，也不能据此推断生产级机器人能力。相关评测视频未完整观看。</p>\n<p>来源：<a href=\"https://x.com/dotey/status/2131470490195697806\">宝玉的发布整理</a>；核对：<a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">OpenAI 发布说明</a>、<a href=\"https://deploymentsafety.openai.com/gpt-6-3-astra\">系统卡</a>、<a href=\"https://x.com/ArtificialAnlys/status/2131467789378683090\">AA 独立评测</a>、<a href=\"https://x.com/ArtificialAnlys/status/2131467801877692555\">持续模式测试时限</a>、<a href=\"https://x.com/ArtificialAnlys/status/2131542968603668871\">机械臂新增结果</a>。附读：<a href=\"https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ==&amp;mid=2247523643&amp;idx=1&amp;sn=c29a2050777f4dab0b3cdc2a7fdf0235\">赛博禅心的同步球路播放器与 Blender 个人实践</a>；其中球路属于估算和代码回放。</p>"
+      },
+      {
+        "title": "Codex 团队确认本轮用量重置已完成，桌面修复数量仍缺明细",
+        "blurb": "上海时间 12 月 12 日中午获完成确认；团队另称借助 6.3 Astra 修复超过 3,000 个桌面应用缺陷。",
+        "body": "<p>Tibo 在上海时间 12 月 12 日 12:09 发帖确认，本轮 Codex 用量重置已经落地。帖内没有说明适用套餐、限额类型和覆盖用户范围。这是新一轮完成确认，与 GPT-6.3 Astra 的三倍套餐用量调整分别记录。</p>\n<p>Andrew Ambrosino 同日称，团队借助 6.3 Astra 修复了超过 3,000 个桌面应用缺陷，并补充其中不少来自用户反馈。目前没有完整修复清单、对应版本或统计方法，尚不能据此判断此前已知问题是否全部解决。</p>\n<p>来源：<a href=\"https://x.com/thsottiaux/status/2131602423676641488\">Tibo 的重置完成确认</a>、<a href=\"https://x.com/ajambrosino/status/2131574339703353764\">桌面缺陷修复说明</a>、<a href=\"https://x.com/ajambrosino/status/2131580503182676251\">用户反馈补充</a>。重置确认帖附视频，未完整观看。</p>"
+      },
+      {
+        "title": "Devin Bots 可经 Outpost 在自有机器执行任务，共享权限需一并检查",
+        "blurb": "推理和规划仍在 Devin 云端，命令与文件操作落在用户机器；能向 Bot 发消息的人可调用其已获授权的 Outpost。",
+        "body": "<p>Cognition 宣布，Devin Bots 可通过 Outpost 使用用户的笔记本、GPU 或容器等执行环境。在自有机器安装 Devin CLI 后，运行 <code>devin worker start --outpost=&lt;outpost_name&gt;</code> 即可启动 worker；它只需向外建立 HTTPS 连接，无需开放入站端口。</p>\n<p>官方文档明确，智能体的推理和规划仍在 Devin 云端，命令执行、文件编辑和仓库操作发生在用户维护的机器上。Bot 可以自行选择已有访问权的 Outpost；任何能向该 Bot 发消息的人，都能让它在这些 Outpost 上执行命令，无需逐次审批，包括通过组织获得的 Outpost。接入前应同时检查 Bot 的共享对象和机器权限。</p>\n<p>文档列明 Outposts 面向 Pro、Max、Teams 账号开放，界面与启动权限受成员角色控制；机器隔离、依赖、监控和恢复由用户负责。官方特别提醒，不要在共享或长期使用的机器上授予免密码 sudo。</p>\n<p>来源：<a href=\"https://x.com/Gorden_Sun/status/2131776753366614299\">Gorden 的介绍</a>；核对：<a href=\"https://x.com/cognition/status/2131434978521055640\">Cognition 官方公告</a>及本包保存的 Outposts 概览、Bot 连接与权限文档。公告附视频，未完整观看。</p>"
+      },
+      {
+        "title": "Anthropic 开放 AI 访谈材料：参与者 490,074 人，187,098 人授权公开全文",
+        "blurb": "杰克·克拉克在窗口内介绍这项调查；官方公告早于本期覆盖窗口，不作当天首发。",
+        "body": "<p>杰克·克拉克介绍了 Anthropic 使用 Claude 开展的 AI 访谈调查。调查页显示，团队在 2026 年 10 月访谈了 490,074 人；官方公告称参与者来自 180 个国家。其中 187,098 人同意公开完整访谈，页面提供浏览和数据下载入口。</p>\n<p>报告发现，参与者对安全和可及性的诉求因地区而异。涉及自身经济变化的受访者中，76% 描述了正面影响；涉及身边人的经济变化叙述中，超过 80% 为负面。两组数字的叙述对象和分母不同，不能相减或套用到全部参与者。</p>\n<p>官方公告发布于本窗口之前，本期记录的是固定源的新介绍。参与人数与公开访谈人数须分开；本包未取得完整招募、隐私处理和数据许可细则，不将这些访谈视为全球人口的代表性抽样。</p>\n<p>来源：<a href=\"https://x.com/jackclarkSF/status/2131430880895816139\">杰克·克拉克介绍帖</a>；核对：<a href=\"https://institute.anthropic.com/your-thoughts-on-ai/\">调查结果与数据入口</a>、<a href=\"https://x.com/AnthropicAI/status/2131077830750732795\">官方公告</a>。</p>"
+      },
+      {
+        "title": "Mirelo Audio-to-MIDI 2.0 加入力度转录，保留音符轻重变化",
+        "blurb": "可在 Studio、VST3 插件和 API 使用；每秒音频收费 10 credits，鼓点不显示在 Studio 力度编辑轨道中。",
+        "body": "<p>Mirelo 发布 Audio-to-MIDI 2.0，在识别音高之外，将演奏轻重写入 MIDI velocity。用户可在 Studio 钢琴卷帘的力度轨道中调整结果，鼓点除外；生成乐谱也会标注强弱变化。</p>\n<p>新模型用于 Mirelo Studio、DAW 内的 VST3 插件和 Mirelo API。Studio 与 API 的价格为每秒音频 10 credits；在 Studio 将已有 1.1 转录升级为 2.0，每秒收费 5 credits，1.1 继续保留。</p>\n<p>官方称独奏录音更适合保留细致力度；在完整混音中，力度主要区分较响的乐器与伴奏。本包没有独立转录准确率测试。来源帖附演示视频，未完整观看。</p>\n<p>来源：<a href=\"https://x.com/Gorden_Sun/status/2131422176343670860\">Gorden 的介绍</a>；核对：<a href=\"https://mirelo.ai/blog/audio-to-midi-2-velocity\">Mirelo 功能、价格与适用说明</a>。</p>"
+      },
+      {
+        "title": "Inkling-2-Mini-Base 开放权重：26.4B 总参数，面向研究与微调",
+        "blurb": "Apache 2.0 许可，支持文字和图像输入、文字输出；这是未经后训练的基座，不宜直接作为聊天助手部署。",
+        "body": "<p>Thinking Machines Lab 开放 Inkling-2-Mini-Base，模型卡标注发布日期为 12 月 11 日，采用 Apache 2.0 许可。模型总参数 26.4B，按循环计算口径激活 5.4B，支持文本和图像输入、文本输出。</p>\n<p>模型尚未经过指令与安全后训练，默认行为是续写提示，而非遵循指令开展对话。官方将其定位为研究和微调检查点，明确不建议直接部署为面向终端用户或生产环境的聊天助手。</p>\n<p>混合精度检查点约 20GB，模型卡推荐其他 GPU 平台准备至少 32GB 显存；文件大小不等于完整运行显存需求。</p>\n<p>来源：<a href=\"https://x.com/Gorden_Sun/status/2131778663037444266\">Gorden 的窗口内介绍</a>；核对：<a href=\"https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base\">官方模型卡与权重</a>。</p>"
+      },
+      {
+        "title": "Grog3D 用少量照片补全场景网格，权重采用非商业研究许可",
+        "blurb": "可见表面受重建点约束，未拍到区域由模型生成；本地命令行推理要求至少 48GB 显存。",
+        "body": "<p>Meta 的 Grog3D 可将一张或多张未提供相机位姿的照片转为场景网格，并可选生成 PBR 材质。模型用重建器预测的点约束可见表面，再生成相机没有拍到的区域。</p>\n<p>模型卡明确，未观察区域属于生成内容，可能与真实场景不同；反光、缺少纹理等导致的点和相机预测错误也会传入网格。输出使用重建器的尺度单位，并非直接给出真实米制尺寸。</p>\n<p>Grog3D 权重采用 FAIR Noncommercial Research License，依赖组件另有各自许可，不能概括为可自由商用。官方本地命令行环境要求 Linux x86_64，以及至少 48GB 显存的 NVIDIA GPU。本期按窗口内介绍收录，不将其认作当日首次发布；来源演示视频未完整观看。</p>\n<p>来源：<a href=\"https://x.com/Gorden_Sun/status/2131772120971755732\">Gorden 的介绍</a>；核对：<a href=\"https://huggingface.co/facebook/grog3d\">官方模型卡、运行要求与许可</a>。</p>"
+      },
+      {
+        "title": "Beam 2.0 预强化学习检查点获 AA 31 分，尚非最终模型成绩",
+        "blurb": "比 Beam 1.0 提高 13 分，终端编程与科学任务进步明显；评测对象是待发布模型的中间检查点。",
+        "body": "<p>Artificial Analysis 公布 Reflection 即将推出的 Beam 2.0 的 pre-RL 检查点评测：智能指数为 31，比 Beam 1.0 高 13 分。Terminal-Bench 4.1 从 3% 升至 36%，Terminal-Bench-Science 从不足 1% 升至 23%，FrontierCode-AA 2.0 从 5% 升至 19%。</p>\n<p>这些结果对应强化学习前的检查点，尚不能替代最终发布模型的成绩，也不构成模型已正式开放使用的确认。</p>\n<p>来源与核对：<a href=\"https://x.com/ArtificialAnlys/status/2131479206303580234\">AA 公告</a>、<a href=\"https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint\">完整评测说明</a>。</p>"
+      },
+      {
+        "title": "Solon 1.0 获 AA 决策指数 74 分，每百万评测任务成本为 74 美元",
+        "blurb": "这是固定选项决策模型的评测；输入 token 单价与每百万评测任务成本是两个指标。",
+        "body": "<p>Artificial Analysis 测得 Sciforium 的 Solon 1.0 在 Decision Index v2.1 中取得 74 分，SubQ Snap 1.3 和 d1.3-ultra 分别为 77、76 分。该指数覆盖文档决策与提取、工具调用、知识、推理及决策一致性，并同时考虑回答正确性和置信度。</p>\n<p>AA 列出的 Solon 输入价格为每百万 tokens 0.021 美元，上下文窗口为 256K tokens；按该指数任务组合计算，每百万任务平均成本为 74 美元，对照两款模型分别为 137 和 133 美元。任务成本是评测加权结果，不是任意业务任务的统一报价。</p>\n<p>这类决策模型从固定选项中作答并给出概率，不能把该成绩直接等同于通用聊天模型的智能指数。本期为新增评测，不确认模型当日首发。</p>\n<p>来源与核对：<a href=\"https://x.com/ArtificialAnlys/status/2131582854975160639\">AA 成绩与计价说明</a>、<a href=\"https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index\">Decision Index 方法</a>。</p>"
+      },
+      {
+        "title": "源统计",
+        "blurb": "主简报 9 条，主归因覆盖 5／20 个固定订阅源；深读和 Grok 不计入。",
+        "body": "<p>固定订阅源口径为 19 个 AI X 源及赛博禅心公众号，共 20 个。主简报按每条一个主归因统计：Gorden 4 条、Artificial Analysis 2 条、宝玉 1 条、Tibo 1 条、杰克·克拉克 1 条，覆盖 5 个源，占 25%。补充证据与附读不另计贡献；未入选不等于空转。</p>",
+        "numbered": false
+      }
+    ]
+  },
+  "depth": {
+    "lede": "<p>本期选入两篇新的 X Article：一篇记录 Blender 长任务实践，一篇把展示项目拆成可检查的交互与验收要求。两篇均按作者文章推荐，所附视频未完整观看，未另建视频深读条目。</p>",
+    "items": [
+      {
+        "title": "数字生命卡兹克｜用持续模式推进 Blender 场景，把返工要求写进任务",
+        "blurb": "《清明上河图》与太空电梯案例公开了初始要求和后续修改；画质、耗时与额度消耗仍是作者个案。",
+        "body": "<p>卡兹克记录了用 GPT-6.3 Astra 持续模式驱动 Blender 的过程：先提出场景、镜头和交付物要求，再针对材质、灯光、生活痕迹等问题追加返工意见。文章中的《清明上河图》任务要求交付 Blender 工程、视频及每轮关键改进记录，并使用其本地 Windows 机器渲染。</p>\n<p>可参考的是任务拆法：把历史资料、建筑结构、材质、光照和镜头语言分别交给子 Agent 检查，再回到工程中修改。子 Agent 的自评仍需人工或外部标准复核，文章没有提供足以独立验证全部效果的工程和运行记录。</p>\n<p>作者视频帖写约三小时，文章另写在运行四小时后取出一版视频，不能合并成唯一精确耗时。其“500 美元套餐用了 15%”也不能换算成 75 美元实际成本。文中所附为视频案例，未完整观看；“电影级”及替代行业的判断不作为本站结论。</p>\n<p><a href=\"https://x.com/i/article/2131542900769243136\">阅读 X Article 与提示词</a> · <a href=\"https://x.com/Khazix0918/status/2131543712190837060\">作者发布帖</a></p>"
+      },
+      {
+        "title": "蓝哥AI｜拆解 GPT-6.3 Astra 展示项目：从好看的页面走到可检查的流程",
+        "blurb": "作者统计 19 个项目、60 个展示步骤，重点检查商品状态、价格与交互；展示步骤不等于真实对话轮数。",
+        "body": "<p>蓝哥AI 将 OpenAI 作品库中的项目分为短片、游戏、应用和网站，按自己的统计整理出 19 个项目、60 个公开展示步骤。文章由社区作者撰写；项目统计和逐项体验均按作者记录理解，官网展示步骤经过编排，不能当作完整制作过程。</p>\n<p>文章区分了亲手测试和建议测试。作者记录了给书柜加一列后尺寸、价格与画面同步变化，以及售罄冰棍跳转替代口味的过程，同时说明未验证订单和库存后台。文中进一步建议：把替代商品也设为售罄，检查推荐是否循环、购物袋是否仍保存正确商品，并用测试数据操作，不提交真实订单。</p>\n<p>对网球演示，作者指出关键画面存在遮挡，无法凭该素材确定精确触地时刻。官方发布页也明确原始素材是一段 AI 生成视频，球路为模型估算。文章所附发布片与案例视频未完整观看，本站未复现作者的逐帧和交互测试；本期推荐其验收思路，不据此认证全部作品质量。</p>\n<p><a href=\"https://x.com/i/article/2131581735540531200\">阅读案例拆解与测试建议</a> · <a href=\"https://x.com/0xlangeai/status/2131601503190462699\">作者发布帖</a></p>"
+      }
+    ]
+  },
+  "grokbot": {
+    "heading": "每日 Grok Bot 动态｜2026-12-13",
+    "lede": "<p>本期只补一项产品使用说明。Point and Chat 已随上期 1.11.1 报道，本次新增快捷键入口，并保留官方公告与团队回复之间的平台冲突；不将汇总帖重复写成新版本发布。</p>",
+    "groups": [
+      {
+        "title": "官方与团队更新",
+        "items": [
+          {
+            "title": "Point and Chat 可在设置中改快捷键，Windows 与 Linux 可用性仍有冲突",
+            "blurb": "macOS 有 changelog 明确支持；官方帖称覆盖三平台，Eric 随后对 Linux 用户回复“目前仅 Mac”。",
+            "body": "<p>Grok Bot 官方介绍 Point and Chat：用户可指选屏幕中的 Slack 线程、表格或日历内容，直接提问或发起任务。Eric 补充，可到设置中的“point and chat”修改快捷键。官方 changelog 明确记载，macOS 可从菜单栏或键盘快捷键打开。</p>\n<p>平台范围尚有冲突。官方跟帖写 Mac、Windows、Linux 更新至最新版即可使用；但一位使用 Linux 发行版 Omarchy、已安装 1.11.1 的用户表示看不到入口时，Eric 回复“only mac for now”。窗口末尾，matt 又引用了官方三平台说明。现有材料可以确认 macOS 支持，尚不能确认 Windows、Linux 已全面可用，也不能把其中一条回复当作冲突已解决。</p>\n<p>截至本包抓取，changelog 最新仍为上期已刊的 1.11.1。官方帖附演示视频，未完整观看；本条仅补操作入口和可用性限制。</p>\n<p>核对：<a href=\"https://x.com/bot/status/2131436802481467495\">官方功能介绍</a>、<a href=\"https://x.com/ericzakariasson/status/2131457048369942936\">快捷键设置入口</a>、<a href=\"https://x.com/bot/status/2131436803752427588\">官方三平台说明</a>、<a href=\"https://x.com/shawnyeager/status/2131515262398607679\">Linux 用户提问</a>、<a href=\"https://x.com/ericzakariasson/status/2131516253713899945\">Eric 的平台回复</a>、<a href=\"https://x.com/mattyp/status/2131770400036294952\">matt 后续引用</a>、<a href=\"https://grok.com/product/bot/changelog\">官方 changelog</a>。</p>"
+          }
+        ]
+      }
+    ]
+  }
+}
