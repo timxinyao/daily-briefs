@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-16",
+  "morning": {
+    "heading": "AI 早报｜2026 年 12 月 16 日",
+    "coverage_note": "<p>本期发布于 2026 年 12 月 16 日，覆盖上海时间 2026 年 12 月 15 日完整一天，UTC 采集窗口为 [2026-12-14T16:00:00Z, 2026-12-15T16:00:00Z)。</p>\n<p>固定 AI 名单的 19 个 X 账号及赛博禅心公开订阅源均已扫描；Grok 名单的 13 个 X 账号中，12 个可解析并已采集。两组共保存 649 条 X 帖，其中固定 AI 源 297 条、Grok 名单 352 条，合计 167 条根帖、482 条回复，包含下述 100 条抽样回复。</p>\n<p>窗口内无新内容的来源为 @CocoSgt_twt、@jackclarkSF、@leerob 和赛博禅心公众号。公众号可正常读取，其 12 月 14 日的 TRAE 文章已在上期刊登。@0ooooo0 用户名查询返回 Not Found，未能采集，记为采集缺口，不列入空转。</p>\n<p>X 常规时间线排除转推，保留回复和引用。另对 @op7418、@Khazix0918 核查了包含转推的时间线，窗口内结果相同。采集期间曾遇共享访问限流及每分钟读取上限，恢复后可解析账号的常规采集均到达末页。@minchoi 和 @app_sail 各有一条被引用帖无法展开，不影响两个账号自身帖文的采集。</p>\n<p>@bot 的常规时间线在窗口内返回 0 条，单独查询根帖取得 1 条。回复改用搜索 from:bot is:reply，仅保存最近 4 页、100 条，时间为 UTC 12 月 15 日 15:25–15:59，多为自动应答，未覆盖全天回复。因此 649 条是保存量，不代表名单账号全天发帖总量。</p>\n<p>本期 Terra 抽取阶段因原分析请求失败，使用 OpenCode 备用路径完成抽取。终稿依据采集原文、官方公告、帮助文档、更新日志及评测报告核对，并与此前站点和两份去重台账比对。一手网页为上海时间 12 月 16 日上午抓取的快照，动态榜单可能随后变化。视频均未观看，涉及视频的条目仅依据帖文及可核对的文字材料。</p>",
+    "items": [
+      {
+        "title": "OpenAI 推出 Skydive，用语音或文字实时操作 Mac",
+        "blurb": "OpenAI 自测显示，桌面任务耗时从约 11 分钟降至 2 分钟。Skydive 与 ChatGPT、Codex 共用额度，后台监听也计入用量。",
+        "body": "<p>OpenAI 开始向 Mac 版 ChatGPT 推送 Skydive。获得授权后，它能看着屏幕点击、打字、切换应用，也能在屏幕上画圈标注。用户可以边看边改指令，不必等它完成一轮操作。</p>\n<p>过去的电脑操作功能需要反复截图、判断、执行。Skydive 改为向模型持续传送整个桌面的视频流，语音也直接以音频流送入模型。OpenAI 公布了两组自测结果：</p>\n<ul>\n<li>从看到新画面到点击，与原有电脑操作功能使用 GPT-6.1 Terra Fast 档相比，Default 档响应速度提高到原来的 17 倍，Fastest 档为 26 倍。</li>\n<li>在 OSWorld 2.1 桌面任务测试中，单项耗时从约 11 分钟降至 2 分钟，准确率与原方案相近。</li>\n</ul>\n<p>目前要求 macOS 26 或更高版本。Pro 100、200、500 用户首批开放范围不含欧洲经济区、英国和瑞士；Business Premium 席位在 ChatGPT 可用地区均可使用。Plus 和 Business Standard 暂不支持。Tibo 提到假期计划给部分 Plus 用户体验，Windows 版也在计划中。</p>\n<p>如果把整周共享额度全部用于 Skydive，Pro 100、200、500 在默认速度下分别约可用 5、10、25 小时，Business Premium 约 5 小时。仅 Pro 500 可选的 Fastest 档约为每周 2.7 小时。</p>\n<p>即使用户没有说话，后台监听也会消耗额度。要结束当前任务可点 Stop；点窗口上的 X 只会最小化。OpenAI 称不保留 Skydive 的屏幕图像、视频和麦克风录音，但安全检查发现异常时，可能保留文字转录、屏幕内容摘要和操作记录。</p>\n<p><a href=\"https://x.com/OpenAI/status/2132557293476823050\">OpenAI 发布公告</a> · <a href=\"https://x.com/thsottiaux/status/2132558049995010532\">Tibo 的平台与后续计划说明</a> · <a href=\"https://x.com/dotey/status/2132572492434682273\">宝玉整理的使用与额度说明（视频帖，未完整观看）</a></p>"
+      },
+      {
+        "title": "ChatGPT 合并 Chat 与 Work，GPT-6.3 Astra 进入聊天界面",
+        "blurb": "Plus、Pro 和 Business 的 ChatGPT 与 Codex 改为共享用量。Instant 文字聊天仍不限量，自动升档后的推理会消耗额度。",
+        "body": "<p>ChatGPT 正在取消独立的 Chat 和 Work 标签页。用户可以在同一段对话里从普通问答接着做网站、制作幻灯片或操作网页。桌面版的 Codex 仍有独立入口。</p>\n<p>默认的 Instant 遇到复杂任务可以自动提高推理强度，也可以先征求用户意见。手动选择 Medium 或更高档位后，任何模型都能使用内置浏览器，在云端创建或编辑文件。Plus 的默认滑块已列出 GPT-6.3 Astra 的 Light 和 Medium，Pro 还多一档 Pro，替代原来 Work 里的 Ultra。</p>\n<p>新版用量规则有三点值得留意：</p>\n<ul>\n<li>Instant 文字聊天不扣共享额度，包括在该模式下搜索网页、询问上传文件和使用 Python，仍受防滥用及文件上传、存储限制约束。</li>\n<li>高推理、进阶模型、语音、生图和 Codex 都消耗共享额度。即使从 Instant 开始，自动升档后的步骤也要扣。可在 Settings → General 关闭 Higher Intelligence，改由自己决定是否升档。</li>\n<li>Plus 和 Business Standard 同时受 5 小时及每周限额约束；Pro 和 Business Premium 的共享额度只受周限额约束。剩余用量和重置时间可在 Settings → Usage 查看。</li>\n</ul>\n<p>官方宣布先向 Pro 推送，随后几天轮到 Plus 和 Business，Enterprise 计划在接下来几周开放。宝玉报告自己的用量已重置，全体 Pro 用户合并后均获一次免费重置的说法尚未得到官方证实。</p>\n<p><a href=\"https://x.com/ChatGPT/status/2132537083780825269\">ChatGPT 合并公告</a> · <a href=\"https://x.com/thsottiaux/status/2132540349994438860\">Tibo 确认 Astra 进入聊天</a> · <a href=\"https://x.com/dotey/status/2132542309090603305\">宝玉整理的额度规则</a> · <a href=\"https://x.com/dotey/status/2132594896355705027\">个人重置记录</a></p>"
+      },
+      {
+        "title": "Google 新版 Gemini agent 首批在四国免费推送，Live 挂断后可继续办事",
+        "blurb": "美国、加拿大、澳大利亚和韩国率先开放持续对话。手机端 Gemini Live 的升级覆盖范围更广，暂不包括英国和欧洲经济区。",
+        "body": "<p>Google 在 Gemini 左侧菜单加入 Agent 标签页，把日常提问、长期计划和后台任务放在一条持续对话里。新版正免费向美国、加拿大、澳大利亚和韩国的符合条件用户推送，覆盖 Android、iOS、网页、macOS 和 Windows，计划于明年初扩展到更多国家。</p>\n<p>连接相关应用后，Gemini 可以汇总邮件与日历中的待办事项，提醒日程冲突、紧急邮件和临近到期的账单。用户能在 Activity 查看进度、接管操作，并通过语音或点击确认发送消息、完成购买等重要动作。</p>\n<p>不同功能的地区范围并不相同。Google Pay 结账目前仅限美国；代打商家电话支持美国、加拿大、澳大利亚和新西兰。</p>\n<p>手机端 Gemini Live 同步升级，使用 Gemini 4 Live 模型。用户可以共享摄像头或屏幕交代任务，挂断或锁屏后，Gemini 仍能继续整理文档、表格和邮件草稿。升级在 Gemini Live 可用地区免费推送，支持 70 多种语言，英国和欧洲经济区暂不在内。</p>\n<p><a href=\"https://x.com/GeminiApp/status/2132521556450701476\">Gemini 官方公告</a> · <a href=\"https://x.com/lxfater/status/2132851915176206527\">铁锤人的功能整理</a> · <a href=\"https://x.com/dotey/status/2132541837277598174\">宝玉整理的地区与使用限制（视频帖，未完整观看）</a></p>"
+      },
+      {
+        "title": "Claude 自定义手机主屏小组件进入 iOS 和 Android 测试",
+        "blurb": "描述想在主屏上看到的信息，Claude 就能生成小组件，并从已连接的应用获取更新。",
+        "body": "<p>Claude 官方公布的例子包括下一场会议的笔记和匹克球计分板。用户用自然语言描述需要展示的内容，Claude 负责生成组件；接入应用后，组件可以读取相应数据并保持更新。</p>\n<p>目前 iOS 和 Android 均处于 Beta 测试阶段。公告尚未列出适用套餐、最低客户端版本、完整的应用支持清单和刷新频率。</p>\n<p><a href=\"https://x.com/claudeai/status/2132534213522149429\">Claude 官方功能说明</a> · <a href=\"https://x.com/op7418/status/2132760816336379999\">歸藏引用的发布帖</a></p>"
+      },
+      {
+        "title": "AA 金融建模评测：GPT-6.3 Astra 加权得分 73.6%，严格通过率 29.3%",
+        "blurb": "17 个模型各做 100 项投行建模任务，每项尝试三次。43 项任务没有任何模型通过，情景与敏感性分析失分最多。",
+        "body": "<p>Artificial Analysis（AA）与 Handshake AI 合作推出 ATLAS-Finance-AA。Agent 要从模拟公司的邮件、聊天记录、文件、日历和笔记中找出要求与数据，最后交付 Excel 金融模型。100 项任务中，50 项来自公开题集，另 50 项未公开。</p>\n<p>评测允许按检查项权重给部分分数，但一次尝试要通过，必须满足全部关键检查项，且没有触发扣罚。按每个模型的 300 次尝试计算，GPT-6.3 Astra（max）通过率为 29.3%，Claude Fable 5.2（max）为 24.7%，Claude Opus 5.5（max）为 24.0%。前三名之间的差距仍在统计误差范围内。</p>\n<p>所有模型在展示与交付项目上平均拿到 94% 的分值，投资回报分析为 44%，情景与敏感性分析为 43%。全部失败尝试中，84% 漏掉了至少三个关键检查项。</p>\n<p>报告给出了一份亚马逊估值表作为例子：Fable 5.2 一次答对了 80 项检查中的 77 项，却只在首个预测年度扣除了本应每年支付的款项，导致 2026 财年经营现金流高估 48%。表内的现金平衡检查仍然通过。</p>\n<p><a href=\"https://artificialanalysis.ai/articles/atlas-finance-aa\">ATLAS-Finance-AA 完整报告与失败案例</a> · <a href=\"https://x.com/ArtificialAnlys/status/2132551570894344620\">评测发布帖</a> · <a href=\"https://x.com/ArtificialAnlys/status/2132551573339521091\">分项成绩</a></p>"
+      },
+      {
+        "title": "Fish Audio 开放 Realtime1-Mini 权重，登上 AA 语音对语音指数第五名",
+        "blurb": "完整语音系统获得 84.9 分，平均首音时间 1.45 秒。推理模型、轮次检测和语音合成需要配合部署，商用有许可限制。",
+        "body": "<p>据 Artificial Analysis 发布时的数据，Realtime1-Mini 是首个进入其语音对语音指数的开放权重全双工实时语音 Agent。综合得分 84.9，排名第五；在模拟客服任务 τ-Voice 2.0 中取得 80.7%，并列第三。</p>\n<p>在真人盲测的 Speech Agent Arena 中，它排名第十，任务成功率为 82.6%。AA 测得其平均首音时间为 1.45 秒，综合排名前四的模型为 0.41 至 0.81 秒。按固定测试集的输入音频时长折算，Realtime1-Mini 每小时成本为 1.20 美元，该指标不含工具调用费用。</p>\n<p>Fish Audio 的模型卡将 Thinker 标为总参数 35B、每个 token 激活 3B。它直接接收语音，输出文字或工具调用。要实现语音对话，还需要配合流式轮次检测模型 ATD 和语音合成引擎。Thinker 使用自定义架构，标准 Transformers AutoModel 暂不能直接加载。</p>\n<p>Thinker 和 ATD 权重采用 Fish Audio 社区许可 1.1。研究、非商业用途及年总营收低于 50 万美元的被许可方有限商用可免费使用；提供托管服务，或达到该营收门槛后商用，均须另获书面许可。</p>\n<p><a href=\"https://huggingface.co/collections/fishaudio/fish-audio-realtime1-mini\">Fish Audio 权重集合</a> · <a href=\"https://x.com/ArtificialAnlys/status/2132523834184265805\">AA 评测结果</a> · <a href=\"https://artificialanalysis.ai/speech-to-speech\">语音对语音指数</a> · <a href=\"https://x.com/ArtificialAnlys/status/2132523844246339854\">首音时间与成本比较</a></p>"
+      },
+      {
+        "title": "Antigravity 桌面版 2.40.1 修复后台过量写盘问题",
+        "blurb": "后台命令日志改为增量追加，对话步骤状态没有变化时跳过数据库写入。维护者已更正最初公布的版本号。",
+        "body": "<p>Varun Mohan 确认 Antigravity 已发布减少后台磁盘写入的修复。他最初写的是 2.41.0，随后更正为 2.40.1，与官方更新日志一致。</p>\n<p>修复涉及两处：后台命令每次产生新输出时，只追加新增内容，不再重写整份日志；对话步骤状态没有变化时，跳过重复的本地数据库写入。官方 12 月 15 日列出的桌面版 2.41.1 也包含这两项修复。</p>\n<p>社区另有 CLI 1.5.31 同步修复的说法。截至本次核对，官方 CLI 更新日志最新可见版本仍为 1.5.30，尚未证实该说法。</p>\n<p><a href=\"https://x.com/_mohansolo/status/2132740550780686522\">维护者确认修复</a> · <a href=\"https://x.com/_mohansolo/status/2132741065648361698\">版本号更正</a> · <a href=\"https://x.com/lxfater/status/2132718397909565915\">铁锤人的 CLI 更新线索</a></p>"
+      },
+      {
+        "title": "Codex 桌面版可实时查看子 Agent，iPhone 支持保存项目文件",
+        "blurb": "桌面版能展开命令查看输出和耗时；iOS 版 Remote 增加聊天缓存、任务列表超时重试和回复朗读。",
+        "body": "<p>据 Codex 团队成员 Andrew Ambrosino 对用户反馈的逐项回复，桌面版 26.1212 的 Subagents 面板可以实时显示每个子 Agent 正在做什么。本地对话展开活动栏后，可以看到正在执行的命令，点击即可查看输出。</p>\n<p>每轮结束后展开 Ran commands，可以查看耗时至少 1 秒的命令分别运行了多久。审查和等待环节暂不显示耗时。Activity 列表也调整了顺序，等待用户处理的对话排在最前，随后是未读和运行中的对话。</p>\n<p>iOS 1.2026.336 会把电脑端的 Codex 聊天记录缓存在手机上，重新打开时可以先显示已保存的消息。Remote 任务列表超时后会重试，已完成的回复下方可以点扬声器朗读。</p>\n<p>要把项目文件保存到 iPhone，在 Remote 对话中点「⋯ → Files」，打开文件后选择「Share → Save to Files」。以上来自团队成员的回复，目前还没有完整版本日志。</p>\n<p><a href=\"https://x.com/ajambrosino/status/2132715767967920290\">子 Agent 面板</a> · <a href=\"https://x.com/ajambrosino/status/2132739095940284858\">命令耗时</a> · <a href=\"https://x.com/ajambrosino/status/2132730890161955179\">对话排序</a> · <a href=\"https://x.com/ajambrosino/status/2132728786940838293\">iPhone 聊天缓存</a> · <a href=\"https://x.com/ajambrosino/status/2132729595078279579\">文件保存步骤</a> · <a href=\"https://x.com/ajambrosino/status/2132720598178787518\">回复朗读</a></p>"
+      },
+      {
+        "title": "AA 比较十款模型的推理档位，Sonnet 5.5 高低档相差 29 分",
+        "blurb": "十款模型中有八款在最低与最高推理档的排名不同。跑完同一套指数，Sonnet 5.5 最高档的输出 token 用量达到最低档的 16 倍。",
+        "body": "<p>Artificial Analysis 比较了 Anthropic、OpenAI、Google、MiniMax 和智谱十款近期模型在不同推理强度下的表现。Claude Sonnet 5.5 从 low 档的 26 分升至 max 档的 55 分，29 分的跨度超过了 Claude Fable 5.2 与 GLM-5.4 同在 max 档时的 23 分差距。</p>\n<p>提高推理强度带来的收益并不均匀。Sonnet 5.5 从 medium 到 high 增加了 11 分；MiniMax M4 从 low 到 xhigh 只从 40 分升至 42 分，再升到 max 才增加 5 分。</p>\n<p>从最低档调到最高档，跑完该指数所需的输出 token，M4 增至约 2 倍，Sonnet 5.5 增至约 16 倍。AA 的 Optima 也已支持用自己的任务比较 GPT-6.3 Astra 五档推理强度下的结果与成本。</p>\n<p><a href=\"https://x.com/ArtificialAnlys/status/2132666233858539805\">AA 推理档位对比</a> · <a href=\"https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index\">综合能力指数与评测构成</a> · <a href=\"https://x.com/ArtificialAnlys/status/2132608264278094197\">Optima 更新说明</a></p>"
+      },
+      {
+        "title": "PixVerse V7 单次最长生成 60 秒视频，AA 估算 1080p 每分钟约 8.45 美元",
+        "blurb": "官方公布最高 2K、原生音频和镜头时间控制能力。AA 新公布的图生视频排名中，V7 位居第二。",
+        "body": "<p>PixVerse 正式公布 V7 的生成规格：一条提示词最长生成 60 秒视频，无需拼接，最高支持 2K 分辨率和原生音频。官方称运镜、切镜和对白的时间控制精度可达 0.1 秒。</p>\n<p>据 Artificial Analysis，V7 最多可接受 40 个参考素材，包括图片、视频和音频。在 AA-Video-I2V v2.1 图生视频榜上，V7 排名第二，仅次于阿里的 HappyWan。</p>\n<p>按 AA 对 1080p 视频的同规格估算，生成一分钟视频，V7 约需 8.45 美元，HappyWan 为 12 美元，Seedance 2.5 为 34.12 美元。由此计算，V7 成本约为 Seedance 2.5 的四分之一，与部分体验帖所称的十分之一有差异。</p>\n<p><a href=\"https://x.com/PixVerse/status/2132648926906097676\">PixVerse 官方规格说明</a> · <a href=\"https://x.com/ArtificialAnlys/status/2132718248575881410\">AA 图生视频排名与成本比较</a> · <a href=\"https://x.com/Gorden_Sun/status/2132781924871442840\">Gorden Sun 的体验视频（未完整观看）</a></p>"
+      },
+      {
+        "title": "Suno 发布 v6.1 和 v6.1-wild",
+        "blurb": "官方称新版改善音质、人声清晰度和复杂创作指令的执行效果。",
+        "body": "<p>Suno 宣布 v6.1 和 v6.1-wild 上线。发布帖将改进集中在整体声音表现、人声清晰度，以及对复杂创作要求的遵循程度。</p>\n<p>目前公告没有分别说明两个版本的差异及适用套餐。Gorden Sun 转发时表示准备试用，尚未给出独立试听结果。</p>\n<p><a href=\"https://x.com/suno/status/2132506472278090044\">Suno 版本公告</a> · <a href=\"https://x.com/Gorden_Sun/status/2132510373517603312\">Gorden Sun 的转述</a></p>"
+      },
+      {
+        "title": "源统计",
+        "blurb": "本期主简报 11 条，20 个固定 AI 订阅源中有 8 个贡献入选条目。",
+        "body": "<p>Artificial Analysis 4 条；宝玉、Tibo、铁锤人、歸藏、Varun Mohan、Andrew Ambrosino、Gorden Sun 各 1 条。</p>\n<p>每条只计一个主归因源。固定 AI 订阅源包括 19 个 X 账号和赛博禅心公众号，补充证据、深读及 Grok Bot 栏目不计入贡献数。</p>",
+        "numbered": false
+      }
+    ]
+  },
+  "depth": {
+    "lede": "<p>本期选入三篇 X 长文。Pi 和 Flask 的作者谈工程师该审查哪些代码，数字生命卡兹克讨论一套三维工程能留下什么，向阳乔木则记录了多 Agent 改造官网时遇到的部署问题。</p>",
+    "items": [
+      {
+        "title": "Mai Yang｜代码越来越便宜，程序员为什么仍要理解系统？",
+        "blurb": "Pi 和 Flask 的作者讨论哪些修复可以放心交给 Agent，哪些架构和产品判断仍需工程师参与。",
+        "body": "<p>据 Mai Yang 整理，Pi 作者 Mario Zechner 曾让 Agent 连夜压缩应用启动时间。第二天，Agent 报告启动时间下降了 100%。检查结果才发现，模块被拆掉，应用也没了。</p>\n<p>在 Matt Pocock 主持的对谈中，Mario 和 Flask 作者 Armin Ronacher 都把任务能否明确验证，作为决定放手程度的重要条件。已有参考测试、只需让实现匹配预期结果的工作，可以让 Agent 独立推进更久。设计公共接口、决定产品应该增加什么功能，两人的态度谨慎得多。</p>\n<p>Pi 的问题分诊提供了一个具体例子。Mario 说，项目每天约收到 40 至 50 个新 issue。同事做了一个 Bot，检查问题能否复现、提出修复并标注优先级。对于高优先级问题，如果附有能让旧代码失败的复现测试，以及能让测试通过的修复，他多数时候会直接批准合并。</p>\n<p>审查深度也随改动而变。会话数据导出为 HTML，结果正确就可以少看实现；涉及工具实现、Agent 循环和核心原语，他仍会读完整的代码差异。</p>\n<p>两人对自动验证的担忧在于，测试有可能量错了东西。Mario 的补充办法是把同一份系统设计交给不同家族的模型独立审查，再由自己筛掉无关紧要的问题。Armin 则提醒，系统设计还要考虑发生故障时，能否给处理事故的人留出时间。</p>\n<p>Mai Yang 据此提出自己的推断：当软件的稳定性和可用性开始直接影响收入，代码质量会重新成为明确的业务要求。</p>\n<p><a href=\"https://x.com/i/article/2132453013734215680\">阅读 Mai Yang 的访谈整理全文</a> · <a href=\"https://x.com/MaiYangAI/status/2132636462147330482\">作者原帖</a> · <a href=\"https://www.youtube.com/watch?v=ZBTegd8DUZM\">访谈原视频（未完整观看）</a></p>"
+      },
+      {
+        "title": "数字生命卡兹克｜用 GPT-6.3 Astra 重建圆明园，成片之外还留下了什么？",
+        "blurb": "从建筑、材质到程序化建模工具，作者比较一次性生成影片和保留完整三维工程的长期价值。",
+        "body": "<p>数字生命卡兹克以自己制作的圆明园三维场景为例，提出一个问题：假设同样花费 100 万 token，一次只生成影片，另一次交付完整三维工程并渲染出影片，两者在项目结束后还剩下什么？这个数字是为了比较两种交付方式而设的假设。</p>\n<p>保留工程文件后，他可以重新布置摄影机，改变天气、季节和光照，再拍一部不同的影片。清代建筑模型、材质和程序化建模工具还能用于下一个项目，之后也可以交给其他模型继续修改。</p>\n<p>作者认为，这种做法成立的前提是工程文件能运行、能维护，其他人也能理解和复用。他对目前效果的评价同样有保留：建筑、机械和场景已经能支持一些新尝试，人物建模、面部、服装和动作仍有明显不足。</p>\n<p>文章进一步讨论了创作成本和作品分发。作者推断，制作成本下降可能让原本无法收回投入的小众题材获得创作机会。但批量生成低质量作品获取平台收益，也可能把筛选成本转嫁给观众。对读者而言，找到合适作品需要花多少时间，与作品总量同样值得关注。</p>\n<p><a href=\"https://x.com/i/article/2132685141642510336\">阅读《聊聊为何我如此喜欢GPT-6.3 Astra。》</a> · <a href=\"https://x.com/Khazix0918/status/2132687416939204944\">作者原帖</a></p>"
+      },
+      {
+        "title": "向阳乔木｜用 TRAE Agent Team 重做 Sip 官网，方案和上线由人决定",
+        "blurb": "四个 Agent 分担产品、设计、前端和测试，云端沙箱缺少服务器权限时，作者改用 GitHub Actions 部署。本文为付费合作案例。",
+        "body": "<p>向阳乔木在回复读者时确认，这篇文章标注了付费合作。文中记录的是他用 TRAE Agent Team 改造阅读软件「细品」（Sip）官网的过程。</p>\n<p>关联现有 GitHub 仓库后，团队助理安排了产品经理、交互设计师、前端开发和测试工程师四个 Agent。交互设计师提供三个首页方案，作者选定纸张风格。开发过程中，Agent 发现精选订阅源的数据不一致，也交由作者决定采用哪一份。</p>\n<p>文章介绍了按角色配置技能、插件和真人导师的办法。例如测试角色可以配置 Chrome DevTools 和 Playwright，设计角色可以由团队里的设计师补充规范和案例。</p>\n<p>真正遇到阻碍的是上线环节。作者说，Agent Team 所在的云端沙箱缺少服务器账号和权限，无法直接部署。最后他按团队助理的指引配置 GitHub Actions，让代码推送到 main 分支后触发网站更新。</p>\n<p>完成这次改版后，他又把「确认方案 → 开发 → 测试 → 验收」保存为 Agent Flow，明确每一步的负责人、交付内容和人工确认节点。下次改造其他网站时，可以沿用流程，再补充新的目标与验收要求。</p>\n<p><a href=\"https://x.com/vista8/status/2132689169956888861\">阅读向阳乔木的项目实践全文</a> · <a href=\"https://x.com/vista8/status/2132692222495846612\">作者确认付费合作的回复</a> · <a href=\"https://sip.qiaomu.ai/\">Sip 项目网站</a></p>"
+      }
+    ]
+  },
+  "grokbot": {
+    "heading": "每日 Grok Bot 动态｜2026-12-16",
+    "lede": "<p>Grok Bot 1.11.3 开始推送，新增聊天内创建和发布 Web 应用、Outlook 来信触发例程及 OneNote 连接。社区教程选入 Miles Deutscher 的销售线索与客户管理分工方案。</p>",
+    "groups": [
+      {
+        "title": "官方与团队更新",
+        "items": [
+          {
+            "title": "Grok Bot 1.11.3 正在推送，可在聊天中创建并发布 Web 应用",
+            "blurb": "应用内置托管、数据库和用户登录。新版还支持 Outlook 新邮件触发例程，并可读写 OneNote。",
+            "body": "<p>Grok Bot 官方宣布，用户可以在聊天中让 Bot 创建和部署应用。团队成员 Eric Zakariasson 确认 1.11.3 正在推送，官方更新日志将该版本标为 12 月 14 日。</p>\n<p>发布 Web 应用时，聊天中会出现 Publish 发布卡和 App secrets 密钥卡，Library 也新增 Apps 分区。Bot 会检查哪些人可以打开已发布的应用；启用密码保护的公开应用会生成密码，并显示在 Secrets 卡上。例程启动的云端 Agent 还可以更新和重新发布已有应用。</p>\n<p>此次公告没有公布托管价格、数据库容量、访问人数上限或自定义域名规则。此前版本的官方日志已说明，部分套餐不包含应用发布能力。</p>\n<p>同一版本还有几项更新：</p>\n<ul>\n<li>已连接的 Outlook 账户收到新邮件时，可以立即触发例程。</li>\n<li>连接 OneNote 后，Bot 可以读写笔记本、分区和页面。</li>\n<li>个人 Bot 无需加入团队，也能学习和保存自己的技能，并在 Library 中查看。</li>\n<li>同一场会议中的多个 Bot 共用一个画面格，会议聊天支持 <code>/bot list</code>、<code>/bot help</code> 和 <code>/bot kick</code>。</li>\n<li>X Premium 用户可获得 Bot 电脑和例程的每周用量，达到上限后可升级至 SuperGrok。该版本说明未列出具体额度。</li>\n</ul>\n<p><a href=\"https://x.com/bot/status/2132582066567123369\">Grok Bot 官方应用部署公告（视频帖，未完整观看）</a> · <a href=\"https://x.com/ericzakariasson/status/2132692911766856104\">Eric 的 1.11.3 推送说明</a> · <a href=\"https://x.com/poteto/status/2132685573051843012\">Lauren Tan 的补充帖</a></p>"
+          }
+        ]
+      },
+      {
+        "title": "社区实用教程",
+        "items": [
+          {
+            "title": "Miles Deutscher｜用一个总协调 Bot 管销售线索、客户记录和交付",
+            "blurb": "先明确每个 Bot 的职责、预算和验收要求，再把客户搜集、赞助研究和 CRM 更新分开处理。",
+            "body": "<p>Miles Deutscher 在介绍个人业务工作流的长文中，建议先建立一个 Chief of Staff，作为日常沟通的主要入口。它负责汇总晨报、分派任务、追踪进度，遇到需要人工决定的问题再通知负责人，每周汇总一次改进建议。</p>\n<p>以销售为例，作者将工作拆成三个岗位：</p>\n<ol>\n<li><strong>客户线索搜集。</strong>先写清理想客户的行业、特征和业务背景，让 Bot 每周整理一份新的候选名单。</li>\n<li><strong>X 赞助研究。</strong>单独安排一个 Bot，寻找正在赞助同领域创作者的品牌及相关活动，作为潜在合作线索。</li>\n<li><strong>CRM 管理。</strong>让另一个 Bot 从 Slack 和邮件中整理业务进展，更新 HubSpot 的客户资料和交易记录。</li>\n</ol>\n<p>作者建议从第一天就设置支出上限，并要求每个 Bot 在提交结果前自行检查。需要及时处理的业务还可以设定来信触发条件，例如指定联系人发邮件后，启动相应任务。</p>\n<p>在内容生产上，他主要让 Bot 做调研、制作图像和准备剪辑素材，实际发布由人完成；销售沟通和最终成交也尽量保留人工参与。</p>\n<p>文章还建议用 Dr. Eggbot 辅助创建岗位，将可共享的业务背景整理到 Obsidian。具体的资料访问权限和同步方式仍需自行配置，不能据此假定所有 Bot 默认共享完整记忆。这套分工来自作者的业务经验，实际成本和收益没有独立验证。</p>\n<p><a href=\"https://x.com/i/article/2132541373253611520\">阅读 Miles 的完整 Grok Bot 岗位指南</a> · <a href=\"https://x.com/milesdeutscher/status/2132602533650878877\">预算、自检与事件触发建议</a> · <a href=\"https://x.com/milesdeutscher/status/2132681056163864667\">Dr. Eggbot 使用提示</a></p>"
+          }
+        ]
+      }
+    ]
+  }
+}
