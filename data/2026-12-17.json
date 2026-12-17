@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-17",
+  "morning": {
+    "heading": "AI 早报｜2026 年 12 月 17 日",
+    "coverage_note": "<p>本期发布于 2026 年 12 月 17 日，覆盖上海时间（Asia/Shanghai）2026 年 12 月 16 日完整一天，UTC 窗口为 [2026-12-15T16:00:00Z, 2026-12-16T16:00:00Z)。</p>\n<p>本期扫描 AI 固定名单 19 个 X 账号、Grok 名单 13 个 X 账号，分别采得 180 条和 326 条记录，合计 506 条，其中主帖 117 条、回复 389 条，含 6 篇 X Article 和 22 条视频帖。另查公众号「赛博禅心」，窗口内有 1 篇文章，单独统计。</p>\n<p>空转源为 @CocoSgt_twt，已完成扫描，窗口内无帖。@0ooooo0 未取得帖文，采集完整性未确认，列为缺口。@oran_ge、@ArtificialAnlys、@bentossell 均已翻至末页，部分被引用的原帖无法展开，不影响这三个账号自身帖文的采集。</p>\n<p>@bot 的回复仅抽样 100 条，未覆盖全天全部回复。Grok Bot 产品页返回验证页面，相关性能更新以官方原帖为据。视频均未观看，涉及视频的条目依据配文及可核实的文字资料撰写。一手网页于上海时间 12 月 17 日上午抓取，动态榜单可能与发帖时有所不同。</p>\n<p>本期 Terra 与 Sol 选题阶段的 analyze 调用均因读取超时未生成结果，两个阶段均按备用规则使用 OpenCode 备用路径完成。</p>",
+    "items": [
+      {
+        "title": "Anthropic 公布八个月内部数据：4.3 万个 Agent 同时工作，扩编主要缩短交付时间",
+        "blurb": "14 组受控实验中，100 个 Agent 达到目标分数的 95%，用时约为 10 个 Agent 的十分之一，输出 token 多消耗约 14%。",
+        "body": "<p>Anthropic Institute 发布<a href=\"https://www.anthropic.com/institute/scaling-agents\">内部 Agent 协作研究报告</a>。截至 2026 年 10 月，公司约有 5,300 名员工，使用最多的内部平台上约有 43,000 个 Agent 同时运行，72% 在至少 10 个 Agent 的团队里工作。研究团队员工每日同时使用的 Agent 峰值，中位数从 3 月的约 3 个升至 10 月的约 10 个。</p>\n<p>研究人员用 Claude Fable 5.2 做了 14 组测试，让 10、30、100 个 Agent 分别运行 180、60、18 小时，总工时相同。以百个 Agent 团队的最终得分为基准，达到 50% 时，大团队比十个 Agent 的团队快约 4 倍，输出 token 用量为后者的 2.5 倍；达到 95% 时，速度优势扩大至约 10 倍，输出 token 用量降至后者的 1.14 倍。</p>\n<p>报告还估算，10 月 Agent 完成的工作量约为 3 月的 200 倍。这个数字来自 Claude 对抽样任务所需人工时间的估计，包含模型升级、软件改进和团队扩编的共同影响，不能直接换算成科研生产率。10 月约三分之一的输出 token 用于自查和互查。</p>\n<p>来源：<a href=\"https://x.com/Gorden_Sun/status/2133025887809634487\">Gorden Sun 的整理</a>、<a href=\"https://twitter.com/AnthropicAI/status/2132907661876142081\">Anthropic 官方公告</a>。</p>"
+      },
+      {
+        "title": "Google 发布 Lyria 4，可按时间段修改歌曲，API 每次请求 0.10 美元",
+        "blurb": "支持围绕录音编曲、替换分轨和修改歌词。Gemini API 目前只接受纯器乐录音，Gemini App 的编辑功能还要等。",
+        "body": "<p>Google DeepMind 推出音乐模型 <a href=\"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\">Lyria 4</a>。模型先按时间标出歌曲结构、速度、乐器和歌词，再生成音频。用户可以指定一段时间重写副歌、替换某件乐器，保留其他部分，也可以延长歌曲或改变曲风。成品时长约 45 秒至 5 分钟，输出为 48 kHz 立体声。</p>\n<p><a href=\"https://www.flowmusic.app/\">Google Flow Music</a> 已提供创作和编辑入口，开发者可用 Google AI Studio 或 Gemini API。Gemini App 正向符合条件的 Google AI Ultra 订阅用户分批开放早期预览，先提供歌曲生成和音频上传，编辑功能及更广泛的访问权限预计在未来几个月开放。</p>\n<p><a href=\"https://ai.google.dev/gemini-api/docs/music-generation\">Gemini API 文档</a>明确，Lyria 4 仅在付费层提供，每次请求 0.10 美元，每轮编辑单独计费。上传的参考音频须为纯器乐，含唱歌、说话或哼唱的录音暂不支持；每次调用可编辑一个分轨。</p>\n<p>来源：<a href=\"https://x.com/minchoi/status/2132952638945624243\">Min Choi 的介绍视频</a>（未完整观看）、<a href=\"https://x.com/dotey/status/2132966147548983793\">宝玉的功能与计费整理</a>。</p>"
+      },
+      {
+        "title": "DeepSeek V4.1 Flash 1214 获 AA 智能指数 41 分，单任务成本上涨 43%",
+        "blurb": "API 单价不变，输出 token 增多。另一套编程 Agent 评测中，新版搭配 DeepSeek Harness 得到 49 分。",
+        "body": "<p>Artificial Analysis（AA）公布 DeepSeek V4.1 Flash 1214 的两组评测。最高推理档在<a href=\"https://artificialanalysis.ai/models/deepseek-v4-1-flash\">智能指数</a>上从 10 月版的 32 分升至 41 分。每任务输出从 13.9 万增至 20.8 万 token，加上每轮重新发送的输入增加，平均任务成本从 0.60 美元升至 0.86 美元。</p>\n<p>在<a href=\"https://artificialanalysis.ai/agents/coding-agents\">编程 Agent 指数</a>上，新版搭配 DeepSeek Harness（DSH）从 37 分升至 49 分，按 AA 公布的整数分数与 Kimi K3.1 Pro 并列开放权重模型第一。两者每任务 API 成本分别约为 0.43 美元和 2.94 美元。DeepSeek 在这套评测中的单任务成本也高于 10 月版的 0.32 美元。</p>\n<p>运行环境会影响结果。AA 在科学终端测试中使用不压缩上下文的 mini-swe-agent，约 41% 的尝试耗尽了 100 万 token 上下文；编程 Agent 评测使用会压缩长对话的 DSH，没有尝试触及这一上限。两项指数的任务组合不同，成本应分别比较。</p>\n<p>来源：AA 的<a href=\"https://x.com/ArtificialAnlys/status/2132946751778955542\">智能指数评测</a>、<a href=\"https://x.com/ArtificialAnlys/status/2133008110524805444\">编程 Agent 评测</a>及<a href=\"https://x.com/ArtificialAnlys/status/2133008115591430275\">成本明细</a>。</p>"
+      },
+      {
+        "title": "Google Workspace 团队可直接启用 Antigravity，免去 Google Cloud 配置",
+        "blurb": "管理员可购买 Team 套餐或启用预付用量。首批支持直接向 Google 购买、采用在线自动结算的 Business 和 Enterprise 客户。",
+        "body": "<p>Google DeepMind 工程负责人 <a href=\"https://x.com/_mohansolo/status/2132978458607411581\">Varun Mohan 宣布</a>，符合条件的 Workspace 团队使用 Antigravity 超出初始限额后，无需再进入 Google Cloud 控制台、创建项目或配置 IAM 权限。</p>\n<p>管理员可选择 Team Standard、Team Premium、按量付费的预付额度，或将套餐和预付额度搭配使用。Premium 的 Antigravity 配额为 Standard 的 5 倍。开通后，开发者可用现有工作账号登录，桌面版最低要求 2.41.1，CLI 最低要求 1.5.31。</p>\n<p><a href=\"https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace\">Google Workspace 官方说明</a>列明，开票结算、经销商管理及旧版 Workspace 账号暂不支持上述购买方式。第三方模型默认关闭，须由管理员启用预付额度并单独授权，Business Starter 和 Enterprise Starter 暂不支持第三方模型。</p>"
+      },
+      {
+        "title": "Claude Code 开放双向语音对话测试",
+        "blurb": "桌面端和网页端的 Pro、Max、Ultra、Team 用户可用语音讨论开发需求，再交给当前会话处理。",
+        "body": "<p>据 <a href=\"https://x.com/ClaudeDevs/status/2132951643415367772\">Claude 开发者官方公告及演示视频</a>，点击声波按钮即可口述想开发的功能或要修改的内容。Claude 会用语音回答，并把讨论结果交给当前 Claude Code 会话。</p>\n<p>这项功能仍处于 Beta 阶段，官方列出的适用范围为桌面端和网页端的 Pro、Max、Ultra、Team 四种套餐。演示视频未完整观看，操作说明依据公告正文。</p>\n<p>来源：<a href=\"https://x.com/minchoi/status/2133063299097071887\">Min Choi 引述官方发布帖</a>。</p>"
+      },
+      {
+        "title": "Codex 优化 macOS 新线程预热，启动等待从 3.34 秒降至 0.87 秒",
+        "blurb": "团队公布的约 75% 降幅，计量范围是按下回车到发出第一次模型请求。",
+        "body": "<p><a href=\"https://twitter.com/charliermarsh/status/2132941377189110236\">Charlie Marsh 公布</a>，Codex 改进了新线程的预热机制，在 macOS 上将启动延迟从 3.34 秒缩短至 0.87 秒。</p>\n<p>计时在首次模型请求发出时结束，后续等待模型返回首个 token 和生成完整回答的时间均不在内。原帖未披露具体构建版本、测试设备和样本规模。</p>\n<p>来源：<a href=\"https://x.com/simonw/status/2133049126451544567\">Simon Willison 转引的性能更新</a>。</p>"
+      },
+      {
+        "title": "Gemini Decision 2 获 AA 决策指数 79 分，单任务耗时降至 123 毫秒",
+        "blurb": "按公布的整数分数与 GLiDE v1.3 并列第一，处理速度更快，每百万评测任务成本约为后者的 2.4 倍。",
+        "body": "<p>在 Artificial Analysis 的<a href=\"https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index\">决策指数 v2.1</a>上，Gemini Decision 2 比上一代提高 13 分。进步最大的是文档分类与信息提取测试 AA-Paperclip，从 57 分升至 80 分；工具调用测试 When2Call 从 80 分升至 96 分。</p>\n<p><a href=\"https://x.com/ArtificialAnlys/status/2132957138096152716\">AA 发布评测时</a>将 Gemini Decision 2 和 GLiDE v1.3 均列为 79 分，并列第一。12 月 17 日抓取的榜单原始分数分别为 78.63 和 79.14。两者的单任务耗时约为 123 毫秒和 351 毫秒，Gemini Decision 1 为 211 毫秒。</p>\n<p>按评测任务组合折算，Gemini Decision 2 每百万任务成本为 341 美元，GLiDE v1.3 为 142 美元。Google 对 Gemini Decision 2 的付费 API 按每百万输入 token 0.10 美元计价，同一请求中的共享输入只计一次，各问题自身的指令和评判条件仍计入输入。</p>"
+      },
+      {
+        "title": "源统计",
+        "blurb": "主简报 7 条，主归因来自 5 个固定订阅源。",
+        "body": "<p>AI 固定订阅源贡献 5/19：@ArtificialAnlys、@minchoi 各 2 条，@Gorden_Sun、@_mohansolo、@simonw 各 1 条。每条只计一个主归因，同题补充来源、深读和 Grok Bot 栏目不计入。</p>",
+        "numbered": false
+      }
+    ]
+  },
+  "depth": {
+    "lede": "<p>本期选读两篇 X Article。Mai Yang 从九个月的 Git 记录追查 Orca 如何约束快速增长的代码库；Lee Robinson 从家人整理的纸质资料出发，用多种模型补查史料、辨认老照片，再把结果做成家庭网站。</p>",
+    "items": [
+      {
+        "title": "Mai Yang｜Orca 九个月的提交史：删掉约 93% 的测试之后",
+        "blurb": "作者追踪 33,051 次提交，发现测试数量在大幅删减后三周多就超过原有规模，而文件行数有专门的工具约束。",
+        "body": "<p>Mai Yang 在<a href=\"https://x.com/i/article/2132844861519007744\">《9 个月 3.3 万个 commit，Orca 是怎么长出来的？》</a>中，按月统计提交、作者和源文件数量，再逐个查找关键模块第一次出现的提交。</p>\n<p>按他的梳理，Orca 在 4 月就加入了命令行工具、终端守护进程和多 Agent 编排，10 月才引入统一的 ACP 客户端层，11 月 18 日将 Bots 合入主干。今天 Bot 调用的终端、任务编排和云端事件处理能力，早于 Bot 本身数月出现。</p>\n<p>工程管理上有一组对照。作者查到，项目在 7 月加入了限制文件行数增长的检查机制，源文件行数中位数为 96 行。11 月 21 日的 #46786 一次删掉约 93% 的测试，三周多后测试数量又超过删减前的规模。他在<a href=\"https://x.com/MaiYangAI/status/2132961052874989776\">随文说明</a>中写道，自己没有找到针对测试数量的同类检查机制。</p>\n<p>文中的数字来自作者统计。仅 11 月的提交数，GitHub API 得到 8,409 次，<code>git log</code> 得到 8,439 次。Orca 还会把一个 PR 的多次提交压成一次合并记录，跨项目比较时，提交数不能直接代表工作量。</p>\n<p>作者根据近期 PR 标题推断，Orca 下一阶段可能更重视多 Bot 协作、企业权限和模型额度调度。这部分是作者推断，尚无官方路线图确认。</p>"
+      },
+      {
+        "title": "Lee Robinson｜用 AI 整理家谱：从交叉核对史料到建成家庭网站",
+        "blurb": "先用父母整理的 PDF 建立亲属关系，再查人口普查和移民记录。老照片在本机匹配，网站则通过录屏和截图逐项验收。",
+        "body": "<p>Lee Robinson 在<a href=\"https://x.com/i/article/2132921540509351936\">《Using AI for family genealogy》</a>中记录了两次不同的尝试。早期直接让聊天机器人查询讣告和生卒日期，常得到虚构的姓名和日期。后来，他先让 Claude 读取父母整理的 PDF，列出人物、亲属关系和生卒时间，再从人口普查、报纸和法院档案中寻找佐证。</p>\n<p>遇到资料冲突时，他让模型继续查找其他记录，发现其中一处墓碑刻错了信息。之后再用 Gemini Neon 复查移民档案和船舶乘客名单，补充祖先从德国迁往美国的路线。</p>\n<p>辨认老照片时，他在本机运行人脸检测和匹配模型，再用家谱排除不合理的候选人：拍照时这个人是否已经出生？合影旁边站着的是不是他的兄弟姐妹？修复照片时，他也尽量只调整对比度、偏色和分辨率，避免生成式修复改变五官。</p>\n<p>网站需要让年长亲属在手机和旧电脑上读得舒服。由于 Agent 无法直接使用 iOS Safari，他提供了屏幕录像，让它逐帧检查动画。网站从 Astro 迁移到 Bun 后，Agent 又按桌面和手机两种尺寸对照了 15 个视图的前后截图。据作者记录，这个网站的构建时间从 33 秒降至 3.5 秒。</p>"
+      }
+    ]
+  },
+  "grokbot": {
+    "heading": "每日 Grok Bot 动态｜2026-12-17",
+    "lede": "<p>本期关注 Grok Bot 的例程执行效率，以及一套把云端任务接到桌面机器人的社区用法。官方公布了速度和 token 用量变化，硬件部分则取自作者的实际配置经验。</p>",
+    "groups": [
+      {
+        "title": "官方与团队更新",
+        "items": [
+          {
+            "title": "Grok Bot 用 code mode 将例程转成脚本，官方称运行速度翻倍",
+            "blurb": "复杂任务的 token 用量减少 30%，官方尚未公布测试基线和现有例程的迁移规则。",
+            "body": "<p><a href=\"https://x.com/bot/status/2132945446033133958\">Grok Bot 官方宣布</a>，通过 code mode 将 Routine 转成可重复运行的脚本。按官方公布的数据，例程运行速度达到原来的 2 倍，复杂任务的 token 消耗减少 30%。</p>\n<p>公告没有说明测试任务构成、适用版本、覆盖比例，或已有例程是否会自动转换。上述数字衡量的是执行效率，官方未宣布调整套餐额度或重置用量。</p>"
+          }
+        ]
+      },
+      {
+        "title": "社区实用教程",
+        "items": [
+          {
+            "title": "蓝哥AI｜让 Grok Bot 通过 Stack-chan 播报早报、接收语音任务",
+            "blurb": "用自建语音网关传递任务，把播报格式、设备动作和任务完成后的反馈分别写清楚。",
+            "body": "<p>蓝哥AI 在<a href=\"https://x.com/i/article/2133116874670129152\">桌面 AI 机器人实践长文</a>中介绍了自己的配置：Stack-chan 负责收音、播报和动作，自建网关负责语音与文字转换，并通过 Webhook 与云端 Grok Bot 通信。Bot 负责处理任务和返回结果。</p>\n<p>设备与网关接通后，作者这样安排日常任务：</p>\n<ul>\n<li>定时早报：让 Grok Bot 按时推送摘要，口播限定为 50–120 字的自然口语，跳过网址和 Markdown 符号。</li>\n<li>动作控制：把设备可用的 21 种表情、12 颗灯的调色方式及转头范围告诉 Bot，由它根据消息内容选择动作，区分普通提醒和紧急通知。</li>\n<li>语音派单：轻点屏幕后口述任务，设备先亮蓝灯表示已接收；云端完成后再切换灯色、念出结论，完整文档留在电脑上查看。</li>\n</ul>\n<p>这是作者自行搭建的方案。文中提到的 6.8 秒降至 134 毫秒，是更换网关部署地点和网络线路后的连接耗时，不代表 Grok Bot 完成任务的时间。采集材料未包含完整部署步骤图，具体接入配置仍需参照作者原文。</p>"
+          }
+        ]
+      }
+    ]
+  }
+}
