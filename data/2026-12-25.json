@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-25",
+  "morning": {
+    "heading": "AI 早报｜2026 年 12 月 25 日",
+    "coverage_note": "<p>2026 年 12 月 25 日发布，覆盖上海时间 12 月 24 日全天（Asia/Shanghai），UTC 窗口为 [2026-12-23T16:00:00Z, 2026-12-24T16:00:00Z)。20 个固定源中，19 个 X 账号采得 148 帖，卡兹克、大聪明、Jack Clark 无帖。<a href=\"https://wechat2rss.xlab.app/feed/1405b23297477005c95e422d4a82999ba376c1c7.xml\">赛博禅心 RSS</a> 窗口内无新文，可能有更新延迟。Tibo（@thsottiaux）采到 2 页共 7 帖，未确认完整。</p>\n<p>另查 Grok 名单 13 个账号，采得 511 帖。@ericzakariasson 无帖，@0ooooo0 查询失败。@bot 采到 1 条主帖，回复仅抽取 12 月 24 日 UTC 13:50:47 至 15:59:41 的最近 250 条，未覆盖全天。本期视频均未完整观看。</p>",
+    "items": [
+      {
+        "title": "ChatGPT 和 Codex 可分层生成立体声音效、环境声、器乐和语音",
+        "blurb": "OpenAI 确认，所有 ChatGPT 付费套餐都可在桌面端和网页端使用声音生成。",
+        "body": "<p>用户可以给已有项目配音，也可以从单个音效开始，逐层叠加成高保真立体声。OpenAI 特别提到，GPT-6.3 Astra 能根据画面中的动作调整声音出现的时机。<a href=\"https://x.com/OpenAIDevs/status/2135893530501685493\">声音生成演示视频</a>未完整观看，功能和范围据<a href=\"https://x.com/OpenAIDevs/status/2135893542556123305\">音画同步说明</a>及<a href=\"https://x.com/OpenAIDevs/status/2135893554274898085\">付费套餐说明</a>。</p>"
+      },
+      {
+        "title": "Claude Code 可以向另一个项目提问，再把答案带回当前对话",
+        "blurb": "各项目保留独立上下文，Pro、Max 和 Ultra 用户可用。",
+        "body": "<p>需要另一个项目里的信息时，直接在当前对话里问 Claude。它会先让用户预览将要发出的第一条消息，再向目标项目询问。用户可以在任一项目的设置里关闭消息功能。<a href=\"https://x.com/ClaudeDevs/status/2135828462955081861\">Claude 开发团队公告及演示视频</a>（视频未完整观看） · <a href=\"https://x.com/ClaudeDevs/status/2135828464267915491\">首条消息预览与关闭方法</a></p>"
+      },
+      {
+        "title": "可灵 4.5 Preview 登上 AA 文生视频和图生视频双榜首位",
+        "blurb": "据 Artificial Analysis，预览版仅支持这两种输入方式，单次最长生成 45 秒。",
+        "body": "<p>在 AA 的 v2.1 有声榜快照中，可灵文生视频 Elo 为 1269，略高于 Muse Video 2（720p）的 1262。图生视频榜上，可灵为 1246。<a href=\"https://x.com/ArtificialAnlys/status/2135801069464879230\">AA 当日图生视频排名说明</a>（附视频，未完整观看）列 PixVerse V7 为第二名。补采时，Dreamina Seedance 2.6 以 1217 分排第二，落后可灵 29 分。此前报道的 60 分是可灵与 PixVerse V7（1186）的差距。</p>\n<p>AA 测算可灵 1080p 每分钟 14.76 美元，Muse Video 2 的 720p 每分钟 4.80 美元。<a href=\"https://x.com/ArtificialAnlys/status/2135801064142385334\">预览版范围与双榜公告</a> · <a href=\"https://artificialanalysis.ai/video/leaderboard/text-to-video\">文生视频榜</a> · <a href=\"https://artificialanalysis.ai/video/leaderboard/image-to-video\">图生视频榜</a> · <a href=\"https://x.com/ArtificialAnlys/status/2135801067497803825\">分辨率与成本</a></p>"
+      },
+      {
+        "title": "OpenAI 展示人类与 GPT-Ada 合作制作的动画，角色和运镜可分开改",
+        "blurb": "艺术家能保留场景中的其他细节，单独调整灯光或角色微笑的时机。",
+        "body": "<p>GPT-Ada 用代码和专业 3D 工具搭建场景。在水下镜头里，它用 900 万个网格单元模拟水流，计算气泡如何随升降机尾流移动。OpenAI 还曾把动画里的同一个三维世界改成可探索的游戏。Voyager 目前面向部分企业和研究机构提供早期访问。<a href=\"https://x.com/OpenAI/status/2135793003688288338\">OpenAI 合作短片</a>（视频未完整观看） · <a href=\"https://openai.com/index/animating-worlds/\">官方场景拆解</a></p>"
+      },
+      {
+        "title": "AA 编程测试中，Gemini Helium 比 Hydrogen 每题少花 2.70 美元，低 2 分",
+        "blurb": "在 xhigh 档，Helium 每题约用 16 分钟，Gemini 4 Hydrogen 约用 32 分钟。",
+        "body": "<p>按 AA 编程智能体指数，xhigh 档 Helium 得 50 分，平均每题 1.72 美元，Hydrogen 得 52 分，每题 4.42 美元。两者在 Terminal-Bench 4.1 上均为 60%，但在解释代码库的 SWE-Atlas-QnA-AA 上，Helium 为 51%，Hydrogen 为 60%。</p>\n<p>两次测试用的 Antigravity CLI 版本不同，Helium 用 1.6.0，Hydrogen 用 1.5.8。<a href=\"https://x.com/ArtificialAnlys/status/2135980859253825731\">AA 同档成绩与成本</a> · <a href=\"https://x.com/ArtificialAnlys/status/2135980864878326191\">测试版本和工具调用记录</a></p>"
+      },
+      {
+        "title": "Claude Opus 5.6 以 70 分居 AA 医疗指数首位，健康题幻觉率仍高于 Neon",
+        "blurb": "Opus 5.6 比上一代高 14 分，长病历问答的通过率从 28% 升至 59%。",
+        "body": "<p>在 MLCR-AA 长病历测试中，答案必须同时准确、完整才能通过。与 Opus 5.5 相比，5.6 的回答中没有内容与病历矛盾的比例从 37% 升至 96%，完整率却从 63% 降至 60%。</p>\n<p>单看 AA-Omniscience 的健康题，Opus 5.6（max）的幻觉率下降 25 个百分点至 40%，Gemini 4 Neon（xhigh）为 22%。这些结果只衡量基准题表现。<a href=\"https://x.com/ArtificialAnlys/status/2135832027022971388\">AA 医疗指数与健康题对照</a> · <a href=\"https://x.com/ArtificialAnlys/status/2135832030420386022\">病历问答评分细项</a></p>"
+      },
+      {
+        "title": "AA 智能指数更新到 v5.1.1，工具运行中超时也按进度计分",
+        "blurb": "两项终端测试同时加入上下文压缩，重算后模型的综合指数平均增加 0.1 分。",
+        "body": "<p>FrontierPhysics 过去会把工具仍在运行时超时的任务记为零分。按新规则，GPT-6.3 Astra（persistent）从 29.9% 升至 34.5%。Terminal-Bench 4.1 和 Science 改用支持上下文压缩的 mini-SWE-agent 3.1.0，DeepSeek V4.1 Flash 1214（max）在 Science 上从 30.5% 升至 41.4%。这些变化来自测试和计分方式调整。<a href=\"https://x.com/ArtificialAnlys/status/2135920927972237477\">AA 重算结果</a> · <a href=\"https://artificialanalysis.ai/methodology/intelligence-benchmarking\">新版评测方法</a></p>"
+      },
+      {
+        "title": "Drex Max v2.5 与 Koa Decisions Preview 并列 AA 决策指数第一",
+        "blurb": "两者同得 81 分。Drex Max 从 v2 到 v2.5 的单任务耗时由 300 毫秒降至 134 毫秒。",
+        "body": "<p>在 AA 决策指数 v2.1 的 6 项测试中，Drex Max v2.5 均有提升，综合分从 77 升至 81。AA 测算，每百万项测试任务的成本从 137 美元降到 119 美元，约降 13%。</p>\n<p>模型按输入量计费，每百万输入 token 从 v2 首发时的 0.04 美元降到 0.035 美元，输出免费。<a href=\"https://x.com/ArtificialAnlys/status/2136122299883389378\">AA 决策指数成绩与耗时</a> · <a href=\"https://x.com/ArtificialAnlys/status/2136122313443876903\">任务成本与 token 单价</a></p>"
+      },
+      {
+        "title": "本期源统计",
+        "blurb": "早报入选 8 条，扫过 20 个固定源，入选条数与订阅源数之比为 8/20（40%）。",
+        "body": "<p>按每条早报的主要来源计，Artificial Analysis 5 条，Min Choi 2 条，Tibo 1 条。深读和 Grok Bot 另计。空转 4 个，分别为卡兹克、大聪明、Jack Clark 和赛博禅心公众号（RSS 快照）。</p>",
+        "numbered": false
+      }
+    ]
+  },
+  "depth": {
+    "lede": "<p>本期选读 5 篇 X Article。前两篇讨论怎样验证代码和产品原型，后三篇记录作者怎样检查模型输出、修改分镜和驱动游戏角色。</p>",
+    "items": [
+      {
+        "title": "宝玉译介 Boris Cherny 的 Claude Code 用法，怎样让模型自己验收改动？",
+        "blurb": "把端到端测试步骤写进 verify.md，下一次改动就有了可重复执行的检查方法。",
+        "body": "<p>Claude Code 创建者 Boris Cherny 建议先让 Claude 能完整跑通应用，再让它按验收步骤测试每次改动，专门检查边界情况。宝玉的译文还介绍了如何用 MCP 补充项目背景，以及怎样把持续维护交给每周例程。文中的 CI 耗时是他举例设定的目标。<a href=\"https://x.com/dotey/status/2135871874693206425\">读宝玉的中文译文</a> · <a href=\"https://x.com/bcherny/status/2135853371508814317\">Cherny 关于验收的原答</a></p>"
+      },
+      {
+        "title": "宝玉整理 Anthropic 访谈，团队怎样决定一个原型是否值得继续？",
+        "blurb": "Jared Kaplan 和 Dianne Penn 讨论了如何为下一代模型试做产品。",
+        "body": "<p>Penn 建议读真实对话，找出模型在哪一步做出了更好的判断。她举例说，可以给自己 2 小时做出原型，请同事或用户试用。Anthropic Labs 每 2 周决定一次，继续开发还是换方向。访谈于 10 月录制，Claude 频道于 12 月 22 日发布。<a href=\"https://x.com/dotey/status/2135958056261337280\">读宝玉的访谈精编</a> · <a href=\"https://www.youtube.com/watch?v=pApih-JI1hE\">官方访谈视频</a>（未完整观看）</p>"
+      },
+      {
+        "title": "卡尔的AI沃茨复测 Claude，怎样从 144 片模拟碎纸中找出错位的 14 片？",
+        "blurb": "第二轮要求模型列出最没把握的碎片，作者再按编号对照标准答案。",
+        "body": "<p>卡尔把 4 份文件做成互不遮挡的模拟碎片。按他的核对结果，Opus 5.6 摆对了其中 130 片的位置和角度。它随后列出 16 片存疑碎片，覆盖全部 14 处错位。此前 GPT-6.3 Astra 用的是真实碎纸照片，两次输入条件不同，无法据此判定胜负。<a href=\"https://x.com/i/article/2136032167595749376\">读卡尔对 Opus 5.6 和 Sonnet 5.6 的实测</a></p>"
+      },
+      {
+        "title": "卡尔的AI沃茨用可灵做动画，先定首帧，再按秒改分镜",
+        "blurb": "文章用 10 个例子展示怎样把一句话、一张图或一段剧本写成镜头提示词。",
+        "body": "<p>卡尔先让助手根据首帧安排动作和运镜，再用可灵 4.5 Preview 生成 480p 样片。某个动作不合适，就指定起止秒数，只改这段提示词。局部改稿能限制文字改动范围，重新生成后其他画面能否保持一致仍需检查。作者分享的 kling-anime 收录在采用 MIT 许可证的 carl-design 仓库中。<a href=\"https://x.com/i/article/2136085638231572480\">读动画分镜教程</a> · <a href=\"https://github.com/LearnPrompt/carl-design\">查看技能说明和许可</a></p>"
+      },
+      {
+        "title": "铁柱AGI 在 Mac 上用一个本地模型驱动 4 个游戏角色",
+        "blurb": "角色各有记忆，轮流向模型请求下一步动作，排队时显示“输入中”。",
+        "body": "<p>铁柱AGI 让每个角色通过 WebSocket 像玩家一样进入小镇。轮到谁行动，就把它的位置、附近玩家、最近的记忆和对话交给模型，再用返回的 JSON 更新动作、表情和记忆。他用的是 Qwen4-35B-A3B 的社区微调量化版。官方模型卡标注原版采用 Apache 2.0，文中衍生版的许可证未证实。<a href=\"https://x.com/i/article/2136051695448887296\">读小镇接入实录</a> · <a href=\"https://x.com/cgnot996/status/2136071738962419885\">作者配置说明</a> · <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">千问原版模型卡</a></p>"
+      }
+    ]
+  },
+  "grokbot": {
+    "heading": "每日 Grok Bot 动态｜2026-12-25",
+    "lede": "<p>本期关注 Grok Bot 如何发现待办，以及怎样从 X 对话里发起一项具体请求。</p>",
+    "groups": [
+      {
+        "title": "官方与团队更新",
+        "items": [
+          {
+            "title": "Grok Bot 会从已连接的工具里找待办，行动前先询问",
+            "blurb": "官方说明了任务从哪里来，以及用户何时能确认。",
+            "body": "<p>据<a href=\"https://x.com/bot/status/2135787538702860373\">Grok Bot 官方更新</a>，Bot 会查看用户已连接的工具，找出可以代办的工作，在采取行动前征询用户意见。公告未列出适用套餐、地区或分批推送时间。</p>"
+          }
+        ]
+      },
+      {
+        "title": "社区实用教程",
+        "items": [
+          {
+            "title": "在 X 上请 Grok Bot 把产品建议整理成 GitHub issue",
+            "blurb": "Asa 指明了目标仓库、触发操作和期望结果。是否已成功提交仍未证实。",
+            "body": "<p>按<a href=\"https://x.com/MaiYangAI/status/2135957304566800406\">Mai Yang 的建议</a>，Asa 在 X 上标记 @bot，请它向 Orca 的 GitHub 仓库提需求，希望选择“在新窗口打开”时，把 Bot 关联的项目一起带过去。<a href=\"https://x.com/app_sail/status/2135964349269409847\">Asa 的请求</a>和<a href=\"https://x.com/app_sail/status/2135965749378510948\">后续反馈</a>中未见可核验的 issue 编号或链接。</p>\n<p>想照做，可先<a href=\"https://x.com/bot/status/2136097581226684505\">确认 Grok Bot 已连接 X</a>。建议先让它起草，核对仓库和内容后再授权提交，最后打开返回的链接检查结果。</p>"
+          }
+        ]
+      }
+    ]
+  }
+}
