@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-28",
+  "morning": {
+    "heading": "AI 早报｜2026 年 12 月 28 日",
+    "coverage_note": "<p>2026 年 12 月 28 日发布，覆盖上海时间 12 月 27 日全天，UTC 窗口为 [2026-12-26T16:00:00Z, 2026-12-27T16:00:00Z)。已扫 19 个 AI 账号和赛博禅心，共 20 个固定源，7 个空转。<a href=\"https://wechat2rss.xlab.app/feed/1405b23297477005c95e422d4a82999ba376c1c7.xml\">赛博禅心公开源</a>快照确认窗口内 0 篇。另查 Grok 名单 13 个账号，4 个无帖。@bot 回复仅抽样 75 条。</p>\n<p>未取得 Antigravity 官方额度文档直链。Sip 和 Basalt 视频均未完整观看，早报依据帖文和项目说明撰写。<a href=\"https://x.com/mattyp/status/2137187285884129570\">Matt Palmer 的 Grok Build 远程控制演示</a>讲的是 <code>/remote</code> 命令，未完整观看视频不另发深读。</p>",
+    "items": [
+      {
+        "title": "Antigravity 向所有用户开放远程 Agent 直接部署应用",
+        "blurb": "应用可以从托管在 Google Cloud 上的远程 Agent 直接发布。",
+        "body": "<p><a href=\"https://x.com/_mohansolo/status/2136898716070227969\">Varun Mohan 宣布了部署功能的开放范围</a>。他在<a href=\"https://x.com/_mohansolo/status/2136903571807584688\">后续回复</a>中还提到 Cloudflare 和 Vercel 插件，以及 Google Cloud Run 的免费部署选项。具体免费名额和订阅条件尚未核实。</p>"
+      },
+      {
+        "title": "Tibo 确认 Codex Plus 用量重置已完成",
+        "blurb": "这轮重置一度卡住。下一轮节日重置也有了预计时间。",
+        "body": "<p><a href=\"https://x.com/thsottiaux/status/2136995950824673692\">Tibo 在进度更新中</a>预计，下一轮最迟在太平洋标准时间 12 月 27 日 16 时生效，换算成北京时间是 12 月 28 日早上 8 时。两个日期指同一轮预告，生效期限在本期采集窗口之后。</p>"
+      },
+      {
+        "title": "向阳乔木展示 Sip iPad 版，为离线朗读选用 M5-TTS",
+        "blurb": "作者称 Codex 累计运行了 12 小时 26 分钟，手机和 iPad 的离线语音功能仍处于选型阶段。",
+        "body": "<p>向阳乔木在<a href=\"https://x.com/vista8/status/2136981197972742645\">iPad 版演示视频帖</a>中记录了开发用时，随后在<a href=\"https://x.com/vista8/status/2137211393887855058\">语音选型帖</a>中提到试听时音调有些奇怪，尚未确认集成或上架时间。</p>\n<p><a href=\"https://github.com/ASLP-lab/M5-TTS\">M5-TTS 项目说明</a>列出 6 种语言，另支持粤语和四川话。帖中所说的 5,000 万参数只计语言模型，语音编解码器另算。代码和模型权重的许可须分别查看各自的发布条款。</p>"
+      },
+      {
+        "title": "Basalt 可把显存放不下的专家权重放进系统内存",
+        "blurb": "主 GPU 须采用 NVIDIA Blackwell 架构，具体内存需求取决于模型包和硬件配置。",
+        "body": "<p><a href=\"https://x.com/GitHub_Daily/status/2137179219943887271\">GitHubDaily 的视频帖</a>提到 12 款模型，其中 4 款可读视频。<a href=\"https://github.com/jesdga95/basalt\">Basalt 模型表</a>还列出已弃用、需手动启用的 Qwen3.6-35B-A3B，计入它共 13 款，其中 5 款可读视频。</p>\n<p>所有列出的模型都能读 PDF。Qwen4-35B-A3B 等部分模型支持 1M 上下文。项目提供低比特量化包，未给出适用于所有 35B 模型的单卡显存门槛。</p>"
+      },
+      {
+        "title": "youtube-agent-skill 把观众流失时间对回视频台词",
+        "blurb": "导入留存数据后，可以回看观众在哪句话离开，也可以从长视频里挑出适合剪成 Shorts 的片段。",
+        "body": "<p><a href=\"https://github.com/Jakeschincariol/youtube-agent-skill\">项目仓库</a>包含 11 个 Claude 技能和 6 个 Python 脚本。脚本写作技能提供 21 种开场公式，标题和缩略图可以放在一起检查，避免重复传达同一句话。开场评分供选稿参考，上传发布由用户完成。</p>\n<p><a href=\"https://x.com/GitHub_Daily/status/2137088626333003888\">GitHubDaily 推荐时</a>写的是 1.1 万多颗星，12 月 28 日北京时间 09:47 核对时为 12,077 颗。</p>"
+      },
+      {
+        "title": "Sweepy 帮你找出旧会话、开发缓存和忘关的服务器",
+        "blurb": "磁盘可用空间低于 10 GB 时会提醒一次，接入 MCP 的助手只有读取权限。",
+        "body": "<p><a href=\"https://x.com/GitHub_Daily/status/2137035785136439312\">GitHubDaily 介绍的 Sweepy</a> 支持 macOS、Windows 和 Linux，提供包括中文在内的 7 种界面语言。<a href=\"https://github.com/ankit-aglawe/sweepy\">项目说明</a>估计扫描约需 1 分钟。应用会解释删除各项的影响，只清理用户选中的内容。Claude Code、Codex 和 Pi 可通过 MCP 查看结果、协助拟订清理计划。</p>"
+      },
+      {
+        "title": "滑铁卢战场上，拿破仑从指挥所能看见普军吗？",
+        "blurb": "伊桑·莫里克用 Astra 重建战场视线，让读者移动部队位置，观察山脊遮住了哪一段路。",
+        "body": "<p>在<a href=\"https://waterloo-sightlines.netlify.app/\">滑铁卢视线交互演示</a>里，从农场附近的指挥所望去，山脊挡住了圣朗贝尔村。把普军沿来路往回移约 1 英里，队伍就可能进入视野。<a href=\"https://x.com/emollick/status/2136975538455531859\">莫里克据此推断</a>，拿破仑可能在更早时看到行军中的普军。地形模拟无法确认他当时实际看到了什么。</p>"
+      },
+      {
+        "title": "源统计",
+        "blurb": "扫过 20 个固定订阅源，早报入选 7 条，入选条数与订阅源数之比为 7/20（35%）。",
+        "body": "<p>按主来源计，GitHubDaily 贡献 3 条，Varun Mohan、Tibo、向阳乔木、伊桑·莫里克各 1 条。深读和 Grok Bot 另计。</p>\n<p>7 个源窗口内无新内容，分别为卡兹克、卡尔的AI沃茨、大聪明、Artificial Analysis、Ben Tossell、杰克·克拉克、赛博禅心。另有 8 个源有发帖但未作早报主来源，分别为歸藏、Orange AI、宝玉、Gorden Sun、铁锤人、安德鲁·安布罗西诺、Simon Willison、Min Choi。</p>",
+        "numbered": false
+      }
+    ]
+  },
+  "depth": {
+    "lede": "<p>用云端助手写代码和在笔记本上跑模型，花同一笔预算，内存该怎么选？本期深读选录铁柱AGI 的购机分析。</p>",
+    "items": [
+      {
+        "title": "为什么 AI 时代，你更需要一台 Mac？生态、续航、配置与涨价全解析",
+        "blurb": "铁柱AGI 从外出办公和本地推理两种场景出发，讨论续航、内存带宽和换系统的代价。",
+        "body": "<p>铁柱AGI 从黑客松现场找插座的经历讲起。经常带电脑出门的人，要把拔电后的性能、风扇噪声和充电器重量一起考虑。换系统前还得核对常用软件。工作依赖 Windows 专用程序或 NVIDIA CUDA 训练环境的人，他建议保留原来的平台。</p>\n<p>主要用云端订阅时，本机要同时容纳浏览器、编辑器和终端，作者建议从 16 GB 内存起步，多开应用可选 24 GB 或 32 GB。若要在本地跑 32B 量化模型，他建议留出 36 GB 或 48 GB，并关注影响生成速度的内存带宽。这些是作者的配置建议。文末关于内存供应与后续价格走势的分析属于作者推断。</p>\n<p><a href=\"https://x.com/i/article/2136106835040178177\">阅读铁柱AGI 的 Mac 选购长文</a> · <a href=\"https://x.com/cgnot996/status/2136984276541612252\">查看作者发布帖</a></p>"
+      }
+    ]
+  },
+  "grokbot": {
+    "heading": "每日 Grok Bot 动态｜2026-12-28",
+    "lede": "<p>本期没有符合收录标准的 Grok Bot 更新或教程。@bot 根帖为 0，抽样回复均为常规客服。团队预告未给出具体功能，@KinGao476942 引向旧帖，@elonmusk 重提多 Bot 分工，未增加操作步骤。</p>",
+    "groups": []
+  }
+}
