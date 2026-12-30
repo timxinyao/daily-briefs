@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-30",
+  "morning": {
+    "heading": "AI 早报｜2026 年 12 月 30 日",
+    "coverage_note": "<p>2026 年 12 月 30 日发布，覆盖上海时间 2026 年 12 月 29 日全天，UTC 窗口为 [2026-12-28T16:00:00Z, 2026-12-29T16:00:00Z)。已扫 18 个固定 X 源和赛博禅心公众号公开源，4 源空转。Min Choi 主时间线已翻至末页，个别已删除的引用帖无法回查。</p><p>另扫 Grok Bot 名单 13 个源，其中 @0ooooo0 无帖。@bot 根帖已查全，窗口内为 0 条，回复只抽样 6 页共 150 条。视频未完整观看，相关报道依据帖文、论文和产品资料。</p>",
+    "items": [
+      {
+        "title": "Codex Cloud 支持在 iPhone 上构建和预览 iOS 应用",
+        "blurb": "在聊天旁边就能试用应用，边操作边提修改要求。",
+        "body": "<p>据 <a href=\"https://x.com/oran_ge/status/2137674904611008851\">Orange AI 转引</a>的 <a href=\"https://x.com/OpenAIDevs/status/2137619257206976604\">OpenAI 开发者公告</a>，在手机或桌面端打开 Codex Cloud，描述想做的 iOS 应用后，就能操作实时预览，再回到对话里调整。这个云端构建和预览流程免配 Xcode。公告未涉及应用签名和 App Store 上架。所附演示视频未完整观看。</p>"
+      },
+      {
+        "title": "MOSS 语音模型在美国有公开 API 的模型中位列普通话榜首",
+        "blurb": "Artificial Analysis 称其普通话表现与 Seed TTS 3.0 相当，列价为每百万字符 2.99 美元。",
+        "body": "<p>据 <a href=\"https://x.com/ArtificialAnlys/status/2137710810671755584\">Artificial Analysis 的固定音色评测</a>，MOSS-TTS-2.0-Pro-Preview 的第一名限定在美国可调用公开 API 的模型中。字节跳动的 Seed TTS 3.0 当时尚未在美国开放 API。</p><p><a href=\"https://x.com/ArtificialAnlys/status/2137710815465894224\">美英英语合榜</a>中，MOSS 排第 2，分开看，美式英语第 2、英式英语第 3。按评测方的<a href=\"https://x.com/ArtificialAnlys/status/2137710817353339370\">价格对照</a>，每百万字符 MOSS 为 2.99 美元，Eleven v4 Turbo 为 40 美元，Eleven v4 为 80 美元。</p>"
+      },
+      {
+        "title": "Uspace 用同一套权重重建视频中的三维场景并回答空间问题",
+        "blurb": "Uspace-4B 在 VSI-Bench 得到 74.2 分，比 Qwen3.5-4B 高 19.8 分。",
+        "body": "<p>据<a href=\"https://huggingface.co/papers/2612.41456\">团队论文</a>，Uspace 把新画面和历史帧联系起来，逐帧估计深度与相机位姿，同时判断何时有足够信息回答问题。Stream3D-Bench 上的 96.1% 衡量的是回答时机的准确率。</p><p>论文概述的每帧约 33 毫秒是近似值。按<a href=\"https://github.com/H-EmbodVis/Uspace\">仓库测试与许可说明</a>，4B 版在单张 H100 上随视频流长度不同，每帧用时 31 至 40 毫秒，含深度和位姿预测。Apache 2.0 适用于原创代码，随附的 VGGT 组件和 G²VLM 评测扩展另有非商业许可，权重和数据集各依其许可。<a href=\"https://x.com/minchoi/status/2137583982514463068\">Min Choi 所附视频</a>未完整观看。</p>"
+      },
+      {
+        "title": "Sip 接入两款本地朗读模型，按 Shift 可单独翻译一段",
+        "blurb": "读英文网页时，把鼠标移到读不懂的段落，再按一次 Shift 即可。",
+        "body": "<p>向阳乔木说，已把 <a href=\"https://x.com/vista8/status/2137736564067451099\">NeuTTS 和 Pokka Mini</a> 接入 Sip，供文章朗读使用。他在<a href=\"https://x.com/vista8/status/2137747580637577600\">另一条帖文</a>中介绍了按段翻译的操作。<a href=\"https://sip.qiaomu.ai/\">Sip 官网</a>列有多平台下载入口，未逐端列明这两款模型及快捷键的支持情况。两帖所附视频均未完整观看。</p>"
+      },
+      {
+        "title": "Tibo 预告 Codex 用量连续两天重置",
+        "blurb": "首轮给出了截止时间，追加一轮只说了“明天”。",
+        "body": "<p>Tibo 在<a href=\"https://x.com/thsottiaux/status/2137685978311720999\">首帖</a>中说，计划最迟于太平洋标准时间 12 月 28 日 16:00 重置用量，折合上海时间 12 月 29 日 08:00。他随后<a href=\"https://x.com/thsottiaux/status/2137714741552595054\">回复用户</a>称次日还会重置，未说明具体时刻或适用套餐。两帖均未确认所有账户已完成重置。</p>"
+      },
+      {
+        "title": "Mira Live 把屏幕变化和口头指令放在一起理解",
+        "blurb": "用户说“把这儿改回刚才那样”时，助手需要结合之前的画面判断要改哪里。",
+        "body": "<p><a href=\"https://x.com/lxfater/status/2137860487299608782\">铁锤人转发</a>的 <a href=\"https://x.com/Mirasim_ADE/status/2137824785531105457\">Mira Live 发布帖</a>称，助手能同时看屏幕、听用户说话，并跨应用执行操作。<a href=\"https://x.com/sthnavy/status/2137830174397989016\">团队成员</a>用这句回退指令说明了保留前后画面的用途。发布视频未完整观看，独立光标和后台并行执行的细节尚未核实。</p>"
+      },
+      {
+        "title": "TerraWeld 把多张细节不一致的全景图拼成可反复探索的三维场景",
+        "blurb": "不同视角下的窗框和招牌可能对不上。研究团队先对齐几何结构，再逐处修复纹理。",
+        "body": "<p>据<a href=\"https://huggingface.co/papers/2612.42213\">论文</a>，TerraWeld 从少量生成式全景图出发，先对齐局部深度，再建立三维高斯场景。每到一个位置，系统就参考附近视图修复多个方向的画面，把细节写回同一个场景。</p><p>团队用 50 个场景做评测，<a href=\"https://ealicesora.github.io/TerraWeld/\">项目页</a>提供 18 个重建场景供浏览。<a href=\"https://x.com/minchoi/status/2137935371283439773\">Min Choi 帖中列举的 3 个场景</a>只是示例，所附视频未完整观看。</p>"
+      },
+      {
+        "title": "来源说明",
+        "blurb": "19 个固定订阅源中，6 个为早报贡献了 7 条，入选源占 6/19（31.6%）。",
+        "body": "<p>按早报每条的主来源计，Min Choi 2 条，Orange AI、Artificial Analysis、向阳乔木、Tibo、铁锤人各 1 条。入选条数与订阅源数之比为 7/19。深读和 Grok Bot 单独统计。</p><p>18 个 X 固定源中，大聪明、Simon Willison、Ben Tossell 窗口内无帖。赛博禅心公众号公开源已读，窗口内无新文。以上 4 源空转，另有 9 源有更新但未入选早报。</p>",
+        "numbered": false
+      }
+    ]
+  },
+  "depth": {
+    "lede": "<p>本期两篇新发的 X Article 分别记录了短视频剪辑和软件团队协作中，人在哪一步接手 AI 的工作。</p>",
+    "items": [
+      {
+        "title": "数字生命卡兹克｜先剪口播，再让 AI 按声音的节奏做动效",
+        "blurb": "团队保留了手工粗剪，用这一步重看脚本，也给后续动效定下时长。",
+        "body": "<p>数字生命卡兹克在<a href=\"https://x.com/Khazix0918/status/2137783884465201645\">短视频制作复盘</a>中写道，团队先定观点和结构，再分配哪些内容由真人讲、哪些用画面解释。录完口播，剪辑师先手工粗剪，把这一段音频连同文案、参考资料和画面设想一起交给 AI。</p><p>以铅笔手绘风格为例，他们要求镜头在画布上连续移动，讲到产品时就用同样的线条画出网页。团队先做出整段连贯的动效，精剪时再挑选需要切回真人口播的位置。这样可以在整段节奏确定后，决定观众何时看示意图、何时看讲述者。</p>"
+      },
+      {
+        "title": "宝玉｜Bending Spoons 如何让小团队接手 Evernote",
+        "blurb": "从集中招聘到代码审核，Luca Ferrari 解释了哪些工作由集团统一做，哪些决定留给产品团队。",
+        "body": "<p>宝玉新发的<a href=\"https://x.com/i/article/2137799227593961472\">中文访谈译稿</a>整理自 David Senra 在 <a href=\"https://davidsenra.com/episode/luca-ferrari/transcript\">2026 年 9 月 13 日刊出的访谈</a>。Ferrari 认为，软件工具和用户预期变化很快，招人时他更看重独立解决问题的能力。公司把招聘集中起来，让产品团队有更多自主权。</p><p>谈到 Evernote，Ferrari 将维护工作量的变化归因于代码库整理、集团共用工具和 AI 的共同作用。译稿举了一个报错处理过程。产品负责人在 Slack 里交代问题，内部助手 Alt-Spooner 按她已有的权限查资料和代码，提交修复后交给主程审核。</p>"
+      }
+    ]
+  },
+  "grokbot": {
+    "heading": "每日 Grok Bot 动态｜2026-12-30",
+    "lede": "<p>本期收录一份社区通话提纲，适合用 Grok Bot 复盘过去一年，再定下本周能开始的行动。</p>",
+    "groups": [
+      {
+        "title": "社区教程",
+        "items": [
+          {
+            "title": "用 Grok Bot 做年度复盘，让它每次只问一个问题",
+            "blurb": "Miles Deutscher 把年度计划拆成一轮轮短问答，从拖延的事聊到不愿牺牲的原则。",
+            "body": "<p>接通 Grok Bot 后，可以按 <a href=\"https://x.com/milesdeutscher/status/2137881623668642205\">Miles Deutscher 的原帖</a>发出这段指令。</p><blockquote>你是我的 2027 年规划教练。通话中请简短回答，每次只问一个问题。先问我 2026 年做得顺利的事、遇到的困难和一直拖着的事。再问我希望到 2027 年底，健康、财务、人际关系、工作和娱乐各是什么样。问清我坚持的原则和不愿牺牲的东西。指出最妨碍我的三件事，建议我放下什么。最后给每个领域定一个明确目标，再选一个这周就能开始的习惯。</blockquote><p>作者还要求把计划写进 Notion、每周日回访。原帖未展示写入结果或定时任务的执行记录。</p>"
+          }
+        ]
+      }
+    ]
+  }
+}
