@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-31",
+  "morning": {
+    "heading": "AI 早报｜2026 年 12 月 31 日",
+    "coverage_note": "<p>本期于 2026 年 12 月 31 日发布，覆盖北京时间 2026 年 12 月 30 日全天。UTC 窗口为 [2026-12-29T16:00:00Z, 2026-12-30T16:00:00Z)。18 个固定 X 账号均已完成分页采集，共 156 帖，含 49 条根帖和 107 条回复。歸藏的一条回复所引帖子已删除，无法读取被引内容。卡兹克、大聪明、Ben Tossell、杰克·克拉克零帖，赛博禅心公众号公开源已读无新文。</p>\n<p>另扫 Grok 名单 13 个账号，@ericzakariasson 和 @0ooooo0 零帖，Kin（@KinGao476942）的分页采集未完成。@bot 未见根帖，回复只抽取 8 页共 200 条，仍有后续分页。两组共 13 条视频帖，视频均未完整观看，本期未单列视频深读。</p>",
+    "items": [
+      {
+        "title": "Alphabet 披露谷歌测试环境遭入侵，两款 Gemini 4 模型的代码被复制",
+        "blurb": "谷歌已阻断入侵者的访问，暂未发现客户、用户或训练数据遭到未授权访问的迹象。",
+        "body": "<p>Alphabet 在 12 月 29 日签署的 <a href=\"https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm\">8-K 文件第 1.05 项</a>中披露，12 月 24 日和 25 日，入侵者利用涉及员工凭证的漏洞，进入运行 Gemini 模型的独立云端测试环境，取得了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 部分版本的代码副本。</p>\n<p>文件使用的措辞是“copies of code”，没有说明是否涉及模型权重。谷歌称，暂未发现模型遭到篡改或其他模型被访问的迹象。<a href=\"https://x.com/dotey/status/2137993430240219217\">宝玉的披露摘要</a></p>"
+      },
+      {
+        "title": "Tibo 更新推送进度，铁锤人称本轮 Codex 用量重置已启动",
+        "blurb": "Tibo 给出的预计生效时间是北京时间 12 月 30 日上午 10 点，覆盖哪些套餐仍未说明。",
+        "body": "<p>在此前预告连续两天重置 Codex 用量后，<a href=\"https://x.com/thsottiaux/status/2138086935554113935\">Tibo 发帖</a>称推送已经开始，预计太平洋标准时间下午 6 点前生效，接下来会暂停一段时间。<a href=\"https://x.com/lxfater/status/2138166367589388385\">铁锤人转述</a>时将这次推送称为用量重置。Tibo 当天的帖子没有点名产品，也没有确认所有账号均已生效。</p>"
+      },
+      {
+        "title": "Qwen-Image-3.5 在 AA 图像编辑榜排第五，1K 图片输出价格降七成",
+        "blurb": "与 Qwen-Image-3.0-Pro 相比，每千张 1K 输出图的价格从 40 美元降至 12 美元，编辑时的输入图片另计。",
+        "body": "<p>按 <a href=\"https://x.com/ArtificialAnlys/status/2138200904146788804\">Artificial Analysis 的评测</a>，Qwen-Image-3.5 最多接受 10 张参考图，可以生成透明背景图片。在<a href=\"https://artificialanalysis.ai/image/leaderboard/editing\">图像编辑榜</a>上，它从上一代的第 31 名升至第 5 名，其中添加、删除或替换物体这一项从第 29 名升至第 1 名。</p>\n<p>在<a href=\"https://artificialanalysis.ai/image/leaderboard/text-to-image\">文生图榜</a>上，新模型从第 28 名升至第 8 名。用它编辑已有图片时，还要按每千张输入图 8 美元另付费用。</p>"
+      },
+      {
+        "title": "Qwen-Audio-4-TTS 在 AA 两项英语语音合成榜上均排第一",
+        "blurb": "两项评测分别让模型用自家音色和相同的克隆音色朗读。普通话固定音色评测中，AA 公布的名次为第三。",
+        "body": "<p>在<a href=\"https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice\">自有音色榜</a>上，Qwen-Audio-4-TTS 的 Elo 为 1370，上一代 Qwen-Audio-3.1-TTS-Plus 为 1365。<a href=\"https://x.com/ArtificialAnlys/status/2138152556031586490\">AA 指出</a>，前五名的置信区间有重叠。换成同一组 8 种英语克隆音色后，Qwen-Audio-4-TTS 在<a href=\"https://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice\">固定音色榜</a>上以 1274 分居首。</p>\n<p>据 <a href=\"https://x.com/ArtificialAnlys/status/2138152559835791717\">AA 的普通话评测帖</a>，排在它前面的是 Seed TTS 3.0 和 MOSS-TTS-2.0-Pro-Preview，它与两者的置信区间均有重叠。<a href=\"https://x.com/ArtificialAnlys/status/2138152561588981946\">AA 暂未公布价格和速度</a>，称当时 API 仅在阿里云中国站提供。</p>"
+      },
+      {
+        "title": "Mossdive 进入 MosMos 的 macOS 测试版，能边听指令边操作电脑",
+        "blurb": "用户可以看着它点击、输入和切换应用，随时叫停操作。",
+        "body": "<p><a href=\"https://twitter.com/MOSS_Global/status/2138114091411722628\">模思智能介绍</a>，Mossdive 使用 MOSS-Live 的全双工语音能力，可以同时查看 Mac 屏幕、与用户对话并操作电脑。用户可从 <a href=\"https://shorturl.at/h5Fej\">MosMos 的桌面助手页面</a>了解操作方式。</p>\n<p><a href=\"https://x.com/lxfater/status/2138124678439022609\">铁锤人的视频帖</a>引用了官方演示。官方标注共 10 段、按原速播放，本期未完整观看这些视频。</p>"
+      },
+      {
+        "title": "翁家翌用 365 字节 Python 代码让仿真机械手接笔并连续转动一分钟",
+        "blurb": "在宇树的仿真环境里，机械手先要接住落下的笔。1024 次测试中，程序通过了 913 次，通过率为 89.2%。",
+        "body": "<p><a href=\"https://x.com/dotey/status/2138054552997798119\">宝玉介绍了翁家翌的实验</a>。据<a href=\"https://x.com/Trinkle23897/status/2137789994047852852\">翁家翌的原帖</a>和<a href=\"https://t.co/ugxKXcvtqW\">方法博客</a>，Astra 6.3 max 在仿真中反复修改控制程序，用笔的位置、朝向和旋转情况给每次尝试打分。最终程序记录了 8 个姿态，每个姿态包含 22 个关节角度。机械手在笔落下时选定起始姿态，此后每隔 120 毫秒切换一次。</p>\n<p>把笔的直径从 16 毫米加到 17.6 毫米后，原程序在同一组测试中通过 869 次，调整握姿后通过 923 次，通过率从 84.9% 升至 90.1%。作者所说的 1.3 秒用于读取原笔的仿真轨迹、计算新关节角度和写出代码。以上数据来自作者公开的仿真实验记录，原帖视频未完整观看。</p>"
+      },
+      {
+        "title": "Sip 开放 iPhone 和 iPad 内测，安卓提供标准版和墨水屏版",
+        "blurb": "向阳乔木公布了移动端测试入口和桌面端安装包，跨端同步仍在完善。",
+        "body": "<p>iPhone 和 iPad 用户可通过 <a href=\"https://t.co/HACkjrZp3g\">Apple TestFlight</a> 申请试用。<a href=\"https://t.co/MRRHsOTxg5\">Sip 下载页</a>还列出了 macOS 的 Apple 芯片版和 Intel 版、Windows x64 压缩包以及 Linux 的 AppImage 和 tar.gz 包。</p>\n<p>向阳乔木在<a href=\"https://x.com/vista8/status/2138122752800501818\">回复中说明</a>，同步功能还没做好。<a href=\"https://x.com/vista8/status/2138106016579682753\">多端介绍</a>和<a href=\"https://x.com/vista8/status/2138109133174042960\">内测入口帖</a>均含视频，本期未完整观看。</p>"
+      },
+      {
+        "title": "MAGI-2 基座权重开放下载，营利机构内部评估也需书面授权",
+        "blurb": "模型共有 4820 亿参数，每个 token 约激活 270 亿。官方提供了不同显存条件下的推理方案。",
+        "body": "<p>SandAI 于北京时间 12 月 29 日公布 MAGI-2 基座，<a href=\"https://x.com/Gorden_Sun/status/2137944430531489796\">Gorden Sun 次日介绍了运行要求</a>。<a href=\"https://huggingface.co/sand-ai/MAGI-2\">模型页</a>提供扩散 Transformer 权重，bf16 文件约 965 GB。模型能根据文字、首帧图片或多种参考素材同步生成画面和声音。</p>\n<p>帖中提到的 8 张显存各约 240 GB 的 GPU，对应<a href=\"https://github.com/SandAI-org/MAGI-2\">官方 README</a> 的 bf16 运行配置。README 还列出 vLLM-Omni 方案，配合 FP8 或 NVFP4 量化和逐层卸载，可使用单卡显存 80 GB 及以上的多卡设备。</p>\n<p>权重、推理代码和文档采用 MAGI Model Community License Agreement v1.0。许可允许符合条件的非商业用途免费使用。商业用途须单独取得书面授权，范围包括营利机构的内部评估。未经书面许可，也不能用 MAGI-2 或其输出训练、微调或蒸馏其他模型。</p>"
+      },
+      {
+        "title": "来源说明",
+        "blurb": "19 个固定订阅源中，6 个为本期早报提供主线索。入选 8 条，入选条数与订阅源数之比为 8/19（42.1%）。",
+        "body": "<p>固定订阅包括 18 个 X 账号和赛博禅心公众号公开源。按每条早报的主要来源统计，宝玉、Artificial Analysis 各 2 条，Tibo、铁锤人、向阳乔木、Gorden Sun 各 1 条。贡献源占 6/19（31.6%）。深读和 Grok Bot 单独统计。</p>\n<p>本期空转 5 个源。卡兹克、大聪明、Ben Tossell、杰克·克拉克在窗口内没有发帖，赛博禅心公众号公开源已读，窗口内无新文。</p>",
+        "numbered": false
+      }
+    ]
+  },
+  "depth": {
+    "lede": "<p>本期三篇 X 长文分别记录了播客对白微调、短片镜头返工和用户社区的组织过程。</p>",
+    "items": [
+      {
+        "title": "Orange AI 花了约 12 元，怎样判断模型学会了播客的说话方式？",
+        "blurb": "他把 Next Token 前 15 期逐字稿交给模型训练，留下最新一期，专门用来和生成的对白比较。",
+        "body": "<p>Orange AI 想让模型学会几位主播说话的口吻。第一版出现了过拟合。他把 Mind Recursive 的命令行工具交给 Astra，让它准备数据、训练和部署模型，再对照留出的那期节目评估效果，决定下一轮怎么改。</p>\n<p>据作者记录，初次训练花了 1 元，多次尝试合计约 12 元。他在连续七轮训练后做了盲测，觉得 LoRA 微调版的对白更自然。他也提到，企业若要让模型掌握业务流程，仍要花时间整理能代表实际工作的语料。<a href=\"https://x.com/i/article/2138165389590999041\">阅读 Orange AI 原文《花了 12 块钱，训了个人话大模型》</a></p>"
+      },
+      {
+        "title": "卡尔的AI沃茨如何用三维预演修好短片里的两秒钟",
+        "blurb": "一只玩偶本该先落到枕头上，再滚进宝宝怀里。生成的视频里，它直接砸到了宝宝头上。",
+        "body": "<p>卡尔的AI沃茨在 TapNow 画布上圈出床头的位置，配合语音指令，先把玩偶放进卧室参考图。这样，观众从开场就能看见它。随后他用 Seedance 2.6 生成前 30 秒，再把这段视频和角色、场景参考图一起交回模型，续写后 25 秒。</p>\n<p>问题出在第 40 秒左右。作者用一张图和一句话，让 Cinemap 1.5 生成简化的三维场景，先确定机位、运镜速度和玩偶滚落的轨迹，再把预演交给视频模型，只重做出错的两秒。<a href=\"https://x.com/aiwarts/status/2138279110355173479\">阅读卡尔的AI沃茨的制作记录</a></p>"
+      },
+      {
+        "title": "Mai Yang 写 Ben Lang 怎样把 Cursor 隔壁的咖啡馆变成社区聚会场地",
+        "blurb": "从给 Notion 用户做分享网站，到成为 Cursor 第 37 号员工，Ben Lang 一直在琢磨怎样让用户彼此认识。",
+        "body": "<p>据 Mai Yang 梳理，Cursor 的旧金山办公室和 Cafe Francisco 只隔一扇门。Ben Lang 和同事包下咖啡馆，邀请用户来喝咖啡、见团队、写代码。2025 年 9 月 15 日办完第一场，他们又把活动带到纽约和伦敦。</p>\n<p>开放社区主办后，几天内约有 1000 人来联系。Ben 把选场地和组织活动的经验写成手册，录成视频，交给各地主办人。文章记载，截至 2026 年 7 月，Cafe Cursor 已在 120 多个城市举办 176 场活动，累计约 3.7 万人次报名。<a href=\"https://x.com/i/article/2133573908435734528\">阅读 Mai Yang 原文《Ben Lang：从 Notion 的超级用户，到 Cursor 的第 37 号员工》</a></p>"
+      }
+    ]
+  },
+  "grokbot": {
+    "heading": "每日 Grok Bot 动态｜2026-12-31",
+    "lede": "<p>本期没有可确认的 Grok Bot 新功能或可复核的社区操作步骤。</p>",
+    "groups": []
+  }
+}
