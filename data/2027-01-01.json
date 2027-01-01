@@ -1,0 +1,106 @@
+{
+  "date": "2027-01-01",
+  "morning": {
+    "heading": "AI 早报｜2027 年 1 月 1 日",
+    "coverage_note": "<p>本期于 2027 年 1 月 1 日发布，覆盖上海时间 2026 年 12 月 31 日全天。UTC 窗口为 [2026-12-30T16:00:00Z, 2026-12-31T16:00:00Z)。19 个固定源均已读取，18 个 X 账号已完整分页采集。大聪明（@CocoSgt_twt）、@simonw、@bentossell、@jackclarkSF 和赛博禅心公众号公开订阅源在窗口内均无更新，共 5 个空转，固定源无采集缺口。</p>\n<p>主简报中 Gorden Sun 和 Min Choi 分享的三条演示帖均附视频，未完整观看。相关方法和数据按项目页及论文核对。</p>\n<p>Grok Bot 栏另扫 13 个 X 来源。@bot 的 1 条主帖已采全，回复只抽取最近 15 页共 375 条，未覆盖全天回复。</p>",
+    "items": [
+      {
+        "title": "马斯克称 Grok 5 测试版已向部分用户开放",
+        "blurb": "受邀用户可以试用新模型，向团队反馈还需要改进的地方。",
+        "body": "<p><a href=\"https://x.com/lxfater/status/2138532903604887612\">铁锤人转引</a>的<a href=\"https://x.com/i/status/2138440381725319215\">马斯克原帖</a>确认了 Grok 5 的名称和邀请测试进展，未列出入选条件或全面开放日期。马斯克称，新模型在特斯拉和 SpaceX 的部分实际工程测试中超过了所有已公开发布的前沿模型。帖中没有公布测试题目和分数。</p>"
+      },
+      {
+        "title": "Codex 长任务更频繁地调用 Luna 更新进度",
+        "blurb": "用量面板里的 Luna 消息增多，能看出它占了多少周额度吗？",
+        "body": "<p>Tibo 在<a href=\"https://x.com/thsottiaux/status/2138418160546218012\">回复用户时</a>说，截图显示的是消息条数。主任务运行期间，Luna 会把进展写成简短的标签，最近长任务的标签更新得更勤了。他估计这部分约占每周总用量的 0.1%。按他的<a href=\"https://x.com/thsottiaux/status/2138396989427707926\">分工说明</a>，生成标题等辅助工作独立于主智能体的运行。</p>"
+      },
+      {
+        "title": "Qwen-Audio-4-ASR 以 1.58% 的词错率登顶非流式转录榜",
+        "blurb": "排名第二的 Seed ASR 2.5 为 1.59%，两者相差 0.01 个百分点。",
+        "body": "<p>Artificial Analysis 的<a href=\"https://x.com/ArtificialAnlys/status/2138504748340740273\">这轮评测</a>用预录音频测试转写准确度，AA-WER 词错率越低越好。<a href=\"https://artificialanalysis.ai/speech-to-text/non-streaming\">榜单</a>注明，受单次音频时长限制，评测方在 Earnings22 财报电话测试中把长录音切成约 9 分钟一段，再交给 Qwen 转写。</p>"
+      },
+      {
+        "title": "Qwen Audio 4 Live 在模拟客服通话中排名第一",
+        "blurb": "阿里云 alpha 版在语音对话综合指数中得 88.9 分，排第五。",
+        "body": "<p>在需要调用工具的<a href=\"https://x.com/ArtificialAnlys/status/2138558505779073444\">τ-Voice 2.0 客服测试</a>中，Qwen Audio 4 Live 得分为 89.6%，上一代 Qwen Audio 3.1 Realtime Flash 为 76.0%。Artificial Analysis 的<a href=\"https://x.com/ArtificialAnlys/status/2138558499407749511\">综合评测</a>显示，两版分别得 88.9 分和 84.7 分。按<a href=\"https://artificialanalysis.ai/speech-to-speech\">榜单记录</a>，新版平均要等 1.76 秒才能听到回复的第一个声音。</p>"
+      },
+      {
+        "title": "Telegram TinyASR 转写议会发言和财报电话，词错率相差 9.1 个百分点",
+        "blurb": "这款约 6000 万参数的模型可在手机和浏览器上运行。",
+        "body": "<p>据 Artificial Analysis 的<a href=\"https://x.com/ArtificialAnlys/status/2138500453684142512\">分项评测</a>，TinyASR 在 VoxPopuli 议会发言上的词错率为 3.3%，低于 Whisper Large v3 Turbo 的 3.9%。换成 Earnings22 财报电话，TinyASR 的词错率升至 12.4%。在评测方当时公布的 AA-WER v2.2 测试中，它的综合词错率为 7.3%，在 72 款模型中排第 68。</p>"
+      },
+      {
+        "title": "卡内基梅隆大学团队让大模型写程序调整视频生成过程",
+        "blurb": "视频模型的权重保持不变，程序在生成途中读取和修改内部状态。",
+        "body": "<p>在 Gorden Sun <a href=\"https://x.com/Gorden_Sun/status/2138460334713377076\">介绍的潜空间编程实验</a>里，大模型先写代码，运行后检查画面，再根据结果改代码。<a href=\"https://latent-space-programming.github.io/\">项目组报告</a>，同一个 MiniMax-H3 在 Physics-IQ Verified 图生视频测试中的基线得分为 39.8%，由 Astra 6.3 编程干预后为 64.9%。实验允许 Astra 使用高推理强度，最多迭代 5 轮。采用这套方法需要能读写生成模型的内部状态。</p>"
+      },
+      {
+        "title": "NVIDIA SceneAnything 把一段视频重建成可编辑的 Blender 场景",
+        "blurb": "在厨房示例里，桌子和桌上的物件可以分别移动。",
+        "body": "<p>Min Choi 分享了<a href=\"https://x.com/minchoi/status/2138362985210925415\">重建示例</a>。据<a href=\"https://arxiv.org/abs/2611.25340\">论文</a>，负责规划的智能体把场景拆成部件，其他智能体参照相机位置、深度和分割结果编写 Blender 程序，再由独立智能体比对渲染图和原片。镜头没拍到的部分会补全并标为推断。团队评估了 100 个场景，<a href=\"https://research.nvidia.com/labs/rtr/project/sceneanything/\">项目页</a>还注明，厨房演示中的物体质量和摩擦力取自预设值。</p>"
+      },
+      {
+        "title": "SkyCUA 在街机游戏里怎样决定何时停下来推理？",
+        "blurb": "常规点击直接根据画面执行，遇到难点再由慢速模型规划后续动作。",
+        "body": "<p>Min Choi 分享了<a href=\"https://x.com/minchoi/status/2138662479706370154\">游戏演示</a>。据<a href=\"https://huggingface.co/papers/2612.48821\">论文摘要</a>，SkyCUA 的快速模型只需一次前向计算就能预测点击位置。<a href=\"https://accio-org.github.io/SkyCUA\">项目页</a>给出了 Marsh Shot 在每秒 24 帧、随机种子为 5 时的结果。打完全部 5 波，SkyCUA-9B 用了 1.25 秒，OpenAI Skydive 用了 10.88 秒。这组耗时只对应这次游戏演示。</p>"
+      },
+      {
+        "title": "本期主简报来源统计",
+        "blurb": "19 个固定订阅源中，5 个为主简报提供了 8 条消息。",
+        "body": "<p>@ArtificialAnlys 3 条，@minchoi 2 条，铁锤人（@lxfater）、Tibo（@thsottiaux）和 Gorden Sun（@Gorden_Sun）各 1 条。每条只计一个主要来源，深读和 Grok Bot 栏另计。</p>",
+        "numbered": false
+      }
+    ]
+  },
+  "depth": {
+    "lede": "<p>两篇长文分别讨论怎样尽早验证一个想法、怎样让 AI 记住工作要求。两组视频记录了一场鹈鹕母子的展览之旅和一张人类历史地图。</p>",
+    "items": [
+      {
+        "title": "数字生命卡兹克谈从想法到验证要多久",
+        "blurb": "如果造船要三年，等船下水时河可能已经干了。如果只要三天呢？",
+        "body": "<p>数字生命卡兹克在年末长文里把三种时间放在一起看。技术可能几周就变一次，人学会一门手艺往往要几年，还有一段时间可以缩短，就是从冒出念头到有人能试用作品的这段时间。</p>\n<p>他举了游戏的例子。一个人即使还没学完编程、美术和作曲，也可以先借助 AI 做出能玩的版本，看看玩法有没有意思。在他看来，降低试验成本的好处是能早点拿到反馈，决定下一次改什么。<a href=\"https://x.com/i/article/2138482305018871808\">阅读《2027，欢迎来到AI时代的乱纪元。》</a></p>"
+      },
+      {
+        "title": "宝玉整理 Remy Gaskell 的个人 AI 工作系统搭建课",
+        "blurb": "从一份短视频复盘报告开始，把任务要求、背景资料和纠错记录分开存放。",
+        "body": "<p>宝玉将 2026 年 7 月 22 日发布的 Open Residency 英文访谈整理成中文。Remy Gaskell 演示时让 Claude Code 分析 Instagram 短视频，逐条拆解选题、开场和画面标题，最后交付一份 HTML 报告。</p>\n<p>他把查资料的路径写进 <code>CLAUDE.md</code>，把品牌语气和客户画像等资料放进 <code>context/</code>。每次纠正错误，就让助手把规则记入 <code>memory.md</code>，反复使用的步骤再写进 <code>SKILL.md</code>。他建议接入工具时先给只读权限，发信和付款由人审批。<a href=\"https://x.com/i/article/2138568208772734976\">阅读宝玉整理的对谈全文</a></p>"
+      },
+      {
+        "title": "数字生命卡兹克给“鹈鹕骑车”办了一场年展",
+        "blurb": "展厅里有 11 件作品，观众是一只小鹈鹕和它的妈妈。",
+        "body": "<p>这是视频，时长 2 分 43 秒，未完整观看。据数字生命卡兹克的帖文，他用三维建模和渲染把全年不同版本的“鹈鹕骑车”串成一场展览，最后一件作品留到片尾几秒才出现。<a href=\"https://x.com/Khazix0918/status/2138549042108084612\">在原帖观看年度动画</a></p>"
+      },
+      {
+        "title": "Ethan Mollick 让 Claude 做了一张人类历史地图",
+        "blurb": "他想把历代人口放到同一张地图上，随后又要求做一个方便在手机上看的版本。",
+        "body": "<p>这是视频，两帖所附视频各长 1 分 59 秒，均未完整观看。据 Ethan Mollick 自述，地图的点子来自他夜里的一个梦，Claude 把它做成了可视化原型。原帖没有列出人口估算的数据来源和计算方法。<a href=\"https://x.com/emollick/status/2138565028135735790\">观看地图原帖</a> · <a href=\"https://x.com/emollick/status/2138597062367429015\">观看手机版后续帖</a></p>"
+      }
+    ]
+  },
+  "grokbot": {
+    "heading": "每日 Grok Bot 动态｜2027-01-01",
+    "lede": "<p>Grok Bot 公布了商户接入入口。社区里，Kin 复盘了怎样在只能播放 PPT 的会场临时改做抽奖程序。</p>",
+    "groups": [
+      {
+        "title": "官方更新",
+        "items": [
+          {
+            "title": "Grok Bot 邀请商户开放网站浏览并提交商品目录",
+            "blurb": "网站可以通过请求签名识别 Grok Bot 的访问。",
+            "body": "<p><a href=\"https://x.com/bot/status/2138395103580532913\">官方公告</a>邀请网店、商品和开发工具提供方接入。按<a href=\"https://grok.com/bot-shopping-partner\">商户合作页</a>的说明，Grok Bot 用 Web Bot Auth 为请求签名。商户可在 CDN 或机器人管理工具中允许它访问网站，再添加商品目录，供 Bot 向购物者推荐。页面未列出适用地区、审核条件或收费标准。</p>"
+          }
+        ]
+      },
+      {
+        "title": "社区实用教程",
+        "items": [
+          {
+            "title": "Kin 用 Grok Bot 把现场抽奖搬进 PPT",
+            "blurb": "酒店大屏打不开抽奖网页，名单导入、制作和测试合起来只剩不到半小时。",
+            "body": "<p>Kin 在<a href=\"https://x.com/KinGao476942/status/2138606189684678749\">活动复盘</a>里写道，他先限定输出格式为现场能播放的 PPT，再要求只用 Luma 中已签到的参会者名单，一次抽出 17 人，中奖者不能重复。按他的记录，Grok Bot 花了十多分钟生成文件，他趁中场合影把 PPT 交给中控台工作人员，测试通过后才上屏。</p>"
+          }
+        ]
+      }
+    ]
+  }
+}
