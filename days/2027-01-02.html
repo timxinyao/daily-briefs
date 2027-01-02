@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="zh-CN" class="day-page">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F6F4F0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="每日资讯站">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>每日资讯站 · 2027年1月2日</title>
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/drawer.js" defer></script>
+  <script src="../assets/tabs.js" defer></script>
+  <script src="../assets/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand bar-btn" href="../index.html" aria-label="打开目录">
+        <svg class="bar-icon" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+          <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M1 6h19M1 11h19M1 16h13"/>
+        </svg>
+      </a>
+      <div class="nav-title" aria-hidden="true">1月2日</div>
+      <div class="top-actions">
+        <button type="button" id="toggle-expand" class="bar-btn" hidden aria-label="全部展开">
+          <svg class="bar-icon icon-expand" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 8 11 3 16 8M6 14 11 19 16 14"/>
+          </svg>
+          <svg class="bar-icon icon-collapse" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" hidden>
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 5 11 10 16 5M6 17 11 12 16 17"/>
+          </svg>
+        </button>
+        <button type="button" class="bar-btn" data-action="refresh" hidden aria-label="刷新">
+          <svg class="bar-icon" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M17 7.8A7.5 7.5 0 1 0 18 12M17 3.8V8h4"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="masthead">
+      <h1 class="large-title">
+        <span class="title-year">2027年</span>
+        <span class="title-md">1月2日</span>
+      </h1>
+    </div>
+    <main>
+      <section id="morning">
+        <h2>早报</h2>
+        <div class="item-list">
+          <details class="item has-num">
+            <summary>
+              <span class="num">01</span>
+              <span class="summary-text"><span class="item-title">Codex 桌面端在关闭分析后仍上传代码改动，团队已开始批量删除</span><span class="blurb">团队已停用相关功能，按最新进度估算，删除存量数据约需 5 天。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p>据 <a href="https://github.com/openai/codex/issues/71902">GitHub 问题报告</a>和<a href="https://x.com/thsottiaux/status/2138705110570336332">团队成员 Tibo 的说明</a>，去年 6 月引入的错误让 Codex 在一轮交互结束后上传本地 Git 差异，跳过了分析开关检查。服务端现已丢弃这类新事件。Tibo 称，服务端另行执行训练设置，关闭训练的用户数据没有用于训练。</p><p>Tibo <a href="https://x.com/thsottiaux/status/2138708920264990785">最初称</a>，误传的数据曾被存储，未经处理，预计当天删完。他在北京时间 1 月 1 日 14 时 10 分<a href="https://x.com/thsottiaux/status/2138880492208574536">更新进度</a>，称批量删除刚启动，按当前速度约需 5 天。</p>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">02</span>
+              <span class="summary-text"><span class="item-title">Anthropic 工程负责人为两起隐私事件致歉</span><span class="blurb">公司正在审查供应商和内部数据采集做法，承诺公开审查发现。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p>据<a href="https://x.com/dotey/status/2138839447571669195">宝玉转引</a>的<a href="https://x.com/AnthropicAI/status/2138823724597948788">官方声明</a>，工程负责人 Rahul Patil 承认，Anthropic 过去一周披露了两起隐私事件，通知用户太迟。他说，团队正在清理不必要的采集项目，接下来会公布隐私原则，说明需要哪些数据、如何收集。声明未列出两起事件各自影响的用户范围。</p>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">03</span>
+              <span class="summary-text"><span class="item-title">Grok 5 两档推理均得 60 分，high 档单任务成本低 57%</span><span class="blurb">在 Artificial Analysis 智能指数评测中，high 档平均每项任务花费 2.98 美元，max 档为 6.97 美元。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p><a href="https://artificialanalysis.ai/models/grok-5">Artificial Analysis 模型页</a>列出四档成绩。low 和 medium 分别得 48 分和 57 分，high 和 max 同为 60 分。<a href="https://x.com/ArtificialAnlys/status/2138740975560515709">评测方的成本对比</a>以 max 档为基准，按完成一项评测任务的平均费用计算。实际调用费用还取决于任务消耗的 token 数。</p>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">04</span>
+              <span class="summary-text"><span class="item-title">Claude 5.6 的回答更短，语气更温暖</span><span class="blurb">与各自的 5.5 版相比，Opus 和 Sonnet 的信息量、组织性排名都下降了。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p><a href="https://x.com/ArtificialAnlys/status/2138783687521235232">Artificial Analysis 的对照结果</a>显示，Opus 平均每次回答从 571 词缩至 345 词，Sonnet 从 450 词缩至 320 词。温暖度方面，Opus 从第 80 百分位升至第 94，Sonnet 从第 68 升至第 96。</p><p>两款模型的信息量分别从第 92、81 百分位降至第 61、68，组织性从第 84、85 降至第 53、57。<a href="https://artificialanalysis.ai/methodology/aa-personalitybench">AA-PersonalityBench</a> 用 900 道题考察写作风格，百分位表示在<a href="https://artificialanalysis.ai/evaluations/aa-personalitybench?models=claude-opus-5-6,claude-opus-5-5,claude-sonnet-5-6,claude-sonnet-5-5">全部参评模型</a>中的相对位置。</p>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">05</span>
+              <span class="summary-text"><span class="item-title">RiverAI 公布 River-1 Base 模型，原生上下文约 100 万 token</span><span class="blurb">这款混合专家模型有 2.66 万亿个参数，发布的是预训练基础版。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p><a href="https://x.com/Gorden_Sun/status/2138847357643215061">Gorden Sun 分享</a>的<a href="https://huggingface.co/riverai-org/River-1-Base">模型卡</a>显示，River-1 Base 的上下文上限为 1,048,576 个 token。每处理一个 token，参与矩阵乘法的非嵌入层活跃参数为 528 亿。模型尚未经过指令微调，团队建议用文档或代码续写来测试。使用条款见 River Open Model License Agreement。</p>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">06</span>
+              <span class="summary-text"><span class="item-title">Tesla 展示两台 Optimus Gen 3 踢球、合搬沙发</span><span class="blurb">Tesla 称演示全程由机器人自主完成，感知和计算都在机身上进行。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p><a href="https://x.com/minchoi/status/2138730670822129784">Min Choi 的帖文</a>提到两台机器人一对一踢球、一起搬沙发。<a href="https://x.com/Tesla/status/2138675713834365309">Tesla 原帖</a>称机器人只用机载摄像头和机载 AI 算力，没有远程操控。这是视频，未完整观看，以上据两则帖文整理，自主程度未经独立验证。</p>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">07</span>
+              <span class="summary-text"><span class="item-title">TerpPilot 可用语音操作 Windows 后台窗口</span><span class="blurb">发送、购买、删除等操作通常要先确认，向指定的本机 AI 应用转述原话有例外。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p>据 <a href="https://github.com/OnlyTerp/TerpPilot">TerpPilot 项目说明</a>，用户可以先示范一次操作，再让助手重复执行。遇到只接受真实鼠标点击的软件，助手会短暂接管鼠标，随后把指针移回原位。点名让它把原话发给本机 Claude 或 Codex 等应用时，程序可以直接发送。</p><p>项目方用 0.4.0 版搭配 Claude Sonnet 5.6，在练习窗口中完成了 48 项任务中的 47 项。这是第六轮自测结果，团队用前几轮的失败案例改进过程序。<a href="https://github.com/OnlyTerp/TerpPilot/releases">版本记录</a>另列有 0.5.4.2 版。<a href="https://x.com/GitHub_Daily/status/2138900553380016239">观看 GitHubDaily 的演示原帖</a>。这是视频，未完整观看。</p>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">08</span>
+              <span class="summary-text"><span class="item-title">Tibo 发布 Codex 新年用量重置通知</span><span class="blurb">北京时间 1 月 1 日上午，Tibo 确认重置全部用量，未列出适用套餐。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p>Tibo 在<a href="https://x.com/thsottiaux/status/2138759663550452084">预告</a>中写的太平洋标准时间下午 5 点，对应北京时间 1 月 1 日上午 9 点。约 10 分钟后，他引用预告发出<a href="https://x.com/thsottiaux/status/2138805081932001443">新年重置通知</a>。帖文未说明各账户的生效时间或下次刷新时间。</p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>
+              <span class="summary-text"><span class="item-title">本期主简报来源统计</span><span class="blurb">19 个固定源中，6 个为本期 8 条主简报提供了主要线索。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p>@thsottiaux、@ArtificialAnlys 各 2 条，@dotey、@Gorden_Sun、@minchoi、@GitHub_Daily 各 1 条。每条只计一个主要来源，深读和 Grok Bot 栏目另计。</p>
+            </div>
+          </details>
+        </div>
+        <details class="coverage-note">
+          <summary>采集说明<span class="chevron" aria-hidden="true"></span></summary>
+          <p class="lede"><p>本期于 2027 年 1 月 2 日发布，覆盖上海时间 2027 年 1 月 1 日全天，UTC 窗口为 [2026-12-31T16:00:00Z, 2027-01-01T16:00:00Z)。19 个固定源均已扫描，无采集缺口。18 个 AI X 账号全部采完，赛博禅心公开订阅源已成功读取并解析。17 个源有更新，@CocoSgt_twt 和赛博禅心窗口内无新内容，记为空转。</p><p>Grok Bot 名单内 13 个账号均已扫描。@bot 无独立发帖，回复仅抽样前 20 页，共 500 条。视频摘要依据帖文和元数据整理，未完整观看。</p></p>
+        </details>
+      </section>
+
+      <section id="depth">
+        <h2>深读</h2>
+        <p class="lede"><p>橘AI 算了一笔获客账，铁柱AGI 比较了四篇帖子的阅读与收藏。两组视频帖分别讲桌面合成和短片转场。</p></p>
+        <div class="item-list">
+          <details class="item has-num">
+            <summary>
+              <span class="num">01</span>
+              <span class="summary-text"><span class="item-title">橘AI 复盘 2026 年，花一年订阅费才换来一名付费用户</span><span class="blurb">投放成本几乎吃掉首年订阅收入，团队还要承担模型调用费用。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p>橘AI 在《纪念 2026 年的 10 个决定性瞬间》里回顾 ListenHub 的经营。按他的估算，投约 100 美元广告才可能带来一名付费用户，而一年的订阅费也是 100 美元。算上 token 开销，他开始重新考虑投放规模，把注意力转向用户为什么留下、又为什么愿意推荐给别人。</p><p>他还写了团队怎样重新分工。产品、研发和设计人员合到一个叫 Builders 的部门，市场和运营试着分开做了一年后，也决定合到一起。文章最后，他把产品口碑和个人信誉放在一起谈，回看哪些合作来自过去积累的信任。<a href="https://x.com/oran_ge/status/2138788388581015859">阅读橘AI 的 X Article 原文</a></p>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">02</span>
+              <span class="summary-text"><span class="item-title">铁柱AGI 比较四篇帖子的收藏，哪种教程会让人回头看？</span><span class="blurb">开源发布帖约有 31 万次阅读，收藏数却赶不上约 23 万次阅读的订阅额度指南。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p>据铁柱AGI 自己统计，Grok App 发布帖有 401 次收藏，订阅额度指南有 1,383 次。按每千次阅读折算，两篇各约 1.3 次和 6 次收藏。另两篇写闲置安卓机部署助手、用微信转发消息，每千次阅读分别约有 4.2 次和 5.5 次收藏。</p><p>他把反复遇到的问题记下来，让 AI 整理材料，自己逐步验证，再请没看过过程的朋友照着做。朋友在哪一步卡住，他就在哪里补提示。文中提到的副业收入为个人自述，未独立核实。<a href="https://x.com/i/article/2138875712010665985">阅读铁柱AGI 的 X Article 原文</a></p>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">03</span>
+              <span class="summary-text"><span class="item-title">歸藏让两尊手办在鼠标垫上交手，临时加祝词只改了结尾</span><span class="blurb">歸藏列出了实拍素材、Blender Cycles、Python 和 OpenCV 在内的制作工具与材料。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p>这是视频，未完整观看。据帖文和元数据，歸藏用 Astra 6.3 辅助制作，把《凡人修仙传》里韩立和温天仁的对战放到了自己的桌面上。他在<a href="https://x.com/op7418/status/2138837956790206891">补充回复</a>里说，做好后临时想加一句“新年快乐”，只改了最后几帧，省去了重新渲染的步骤。<a href="https://x.com/op7418/status/2138832275664146691">到歸藏原帖观看</a></p>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">04</span>
+              <span class="summary-text"><span class="item-title">卡尔用可灵 4.5 Preview 做两部短片，水墨羊换画风，飞翼战士追红狮</span><span class="blurb">卡尔称两部短片各长 45 秒，一部串起六种艺术媒介，另一部用一张图和一条提示词安排追逐戏。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p>这是视频，未完整观看。以下据卡尔两则帖文和元数据整理。在<a href="https://x.com/aiwarts/status/2138968500303499300">水墨羊原帖视频</a>里，卡尔把路线写成一个连续镜头。小羊躲开红色画笔，从宣纸跳上青花瓷，接着穿过丝绣、皮影、剪纸，最后进入矿物颜料绘成的山水。</p><p>在<a href="https://x.com/aiwarts/status/2138998679356809357">飞翼战士原帖视频</a>里，战士追赶吞下日出的红狮，追逐场景从屋顶转到水下，再进入风暴云层。卡尔提醒观众留意最后 5 秒，帖文没有透露结局。</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section id="grokbot">
+        <h2>Grok Bot</h2>
+        <p class="lede"><p>SpaceX 公布了在 Grok Bot 中测试 Grok 5 的早期结果。社区分享了播客年报模板和 Windows 语音操作方法。</p></p>
+        <p class="group-title">官方与团队</p>
+        <div class="item-list">
+          <details class="item has-num">
+            <summary>
+              <span class="num">01</span>
+              <span class="summary-text"><span class="item-title">SpaceX 披露 Grok 5 在 Grok Bot 中的测试方式</span><span class="blurb">主助手与用户对话，分派任务时可为不同助手选择模型和推理强度。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p>在<a href="https://x.com/SpaceXSI/status/2138737888007487986">发布帖</a>所涉的 <a href="https://spacexsi.com/news/grok-5">Grok 5 公告</a>中，SpaceX 称团队用实际工作任务测试了 Grok 5 在 Bot 中的表现，早期测试中用户发消息后能更快收到首次回复。公告没有列出这项速度对比的基准模型，也未说明哪些 Bot 账户已启用 Grok 5。</p>
+            </div>
+          </details>
+        </div>
+        <p class="group-title">社区教程与分享</p>
+        <div class="item-list">
+          <details class="item has-num">
+            <summary>
+              <span class="num">02</span>
+              <span class="summary-text"><span class="item-title">用 Mai Yang 的 Grok Bot 模板把播客收听记录做成年报</span><span class="blurb">提交收听记录截图或粘贴节目清单，默认可生成深色年报和浅色手绘图。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p>打开<a href="https://x.ai/bot/LxpNxf5ucFF_EXIPap326">年度播客图模板</a>，安装后上传小宇宙、CastMind、Apple Podcasts 或 Spotify 的收听记录截图。按<a href="https://x.com/MaiYangAI/status/2138789610251850188">作者说明</a>，模板会从截图提取节目名、时长和封面，用脚本计算总时长和占比，再把内容分为四个主题。想去掉或更换底部的 CastMind 标识和二维码，可以直接告诉 Bot。</p>
+            </div>
+          </details>
+          <details class="item has-num">
+            <summary>
+              <span class="num">03</span>
+              <span class="summary-text"><span class="item-title">Kin 发布 VoiceDive Windows 试用版，可用语音向 Grok Bot 传话</span><span class="blurb">这款第三方工具会把口述内容填入目标应用并按回车，安装包尚未签名。</span></span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p>据<a href="https://github.com/KinGao294/voicedive/releases">版本记录</a>和<a href="https://github.com/KinGao294/voicedive">使用说明</a>，Windows 试用版为 0.2.0。安装后按提示连接 OpenRouter，按住 Q 再轻点空格，说“打开 Grok Bot”。核对蓝色光圈标出的窗口后，再口述要转交的任务。若应用名经常被识别成“古罗伯”，可把这个别名记到本地。</p><p>工具会实际输入和点击，初次使用宜先在无关紧要的窗口测试。<a href="https://x.com/KinGao476942/status/2138997074670895404">观看 Kin 的 Windows 演示原帖</a>。这是视频，未完整观看，操作步骤据作者说明整理，未经实测。</p>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">正文为当日交付原文，未改写。</footer>
+  </div>
+
+  <nav class="tabbar" aria-label="板块">
+    <a href="#morning">
+      <svg class="tab-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 5.5h14v14H5zM8 9h8M8 12.5h8M8 16h5"/>
+      </svg>
+      <span class="tab-label">早报</span>
+    </a>
+    <a href="#depth">
+      <svg class="tab-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 6.5c2.2-.8 4.2-1 6.5-1v13c-2.3 0-4.3.2-6.5 1-2.2-.8-4.2-1-6.5-1v-13c2.3 0 4.3.2 6.5 1zM12 6.5v13"/>
+      </svg>
+      <span class="tab-label">深读</span>
+    </a>
+    <a href="#grokbot">
+      <svg class="tab-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3.5 13.4 9l5.6 1.5-5.6 1.5L12 17.5 10.6 12 5 10.5 10.6 9z"/>
+      </svg>
+      <span class="tab-label">Grok Bot</span>
+    </a>
+  </nav>
+</body>
+</html>
